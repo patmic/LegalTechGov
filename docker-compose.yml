@@ -31,12 +31,17 @@ services:
       - ./frontend:/frontend:ro
       # Backend mounted too → edit main.py without rebuild (uvicorn --reload)
       - ./backend/main.py:/app/main.py:ro
+      # Componente XAI (hub + adaptador + frontera) — hot-reload igual que main.py
+      - ./backend/xai:/app/xai:ro
     # Override image CMD to enable hot-reload on backend edits
     command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8080", "--reload"]
     restart: unless-stopped
     environment:
       - PYTHONUNBUFFERED=1
       - DASHBOARD_STYLE=glassmorphism
+      # XAI: la clave NUNCA va en este archivo; expórtala en el host antes de `docker compose up`
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - XAI_MODEL=${XAI_MODEL:-}
     healthcheck:
       test: ["CMD", "python", "-c",
              "import urllib.request; urllib.request.urlopen('http://localhost:8080/api/health')"]

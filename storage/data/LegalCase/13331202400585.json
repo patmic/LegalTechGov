@@ -1,0 +1,100 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "13331202400585",
+ "cabecera": {
+  "Juicio": "13331202400585",
+  "IdMovimientoJuicioIncidente": "27046493",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-29 11:56:30.303",
+  "IdJudicatura": "13331",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "13331202400585",
+   "IdMovimientoJuicioIncidente": "27046493",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-29 11:56:30.303",
+   "IdJudicatura": "13331",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 3,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "13331202400585",
+   "IdProvidencia": "222810842",
+   "FechaProvidencia": "2024-12-09 10:15:36.240",
+   "HoraProvidencia": "2024-12-09 10:15:36.240",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "13331",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "maria.indacochea",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27046493",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"color:#000000\"><span style=\"font-family:Bookman Old Style,serif\"><span style=\"background-color:#ffffff\">VISTOS: Como Jueza de la Unidad Judicial Multicompetente Civil de Jipijapa y por el sorteo legal avoco conocimiento de la presente causa. Incorp&oacute;rese al expediente la demanda y anexos que anteceden. En lo principal, y observando</span></span></span></strong><strong><span style=\"color:#000000\"><span style=\"font-family:Bookman Old Style,serif\"><span style=\"background-color:#ffffff\"> lo se&ntilde;alado en las reformas al C&oacute;digo Org&aacute;nico General de Procesos en su art. 19 que reforma el art.146 de dicho cuerpo legal, en la que atribuye al juzgador(a) la obligaci&oacute;n de examinar si la demanda cumple con los requisitos legales generales y especiales que sean aplicables al caso, a fin de que puedan merecer su admisibilidad o no. Revisada la demanda de los accionantes, se observa que no cumple los requisitos se&ntilde;alado en los art&iacute;culos 142 numerales 4, 5, 6, 7, 9 y 13 del C&oacute;digo Org&aacute;nico General de Procesos, ante lo cual, y previo a admitir la demanda a tr&aacute;mite se dispone que dentro del t&eacute;rmino de cinco d&iacute;as, los demandantes la aclaren y completen la demanda espec&iacute;ficamente en lo siguiente: a) Los nombres y apellidos completos del demandado y la direcci&ograve;n donde debe ser citado el demandado. be) La narracion de los hechos pormenorizados que sirvan de fundamento a su pretensi&oacute;n, aclarando desde que fecha comenzaron los actos perturbadores en su posesi&oacute;n por la parte demandada y cuales fueron esos actos perturbadores. c) Los fundamentos de derechos. d) El anuncio de sus medios probatorios indicando la pertinencia, utilidad y conducencia de las mismas, ademas de acompa&ntilde;ar la prueba documental en original cumpliendo las exigencias del art.194 COGEP, asi mismo, indicar porque pide la prueba pericial a caso no esta en posesion del bien inmueble que desea se le ampare, porque si esta en posesion del bien debe elegir un perito registrado en el Consejo de la Judicatura y presentar el informe siguiendo los lineamientos del Reglamento del sistema pericial, y asi mismo indique porque requiere acceso judicial en que se oficie a otra autoridad judicial cuando las pruebas deben ser acompa&ntilde;adas a la demanda observando lo dispuesto en el articulo 231.4 del C&ograve;digo Org&agrave;nico de la Funcion Judicial. De igual manera, los accionantes indique en forma suscinta los hechos sobre los cuales declararan los testigos como lo exige el art. 190 del COGEP. e) La pretension clara y precisa que exige y dem&aacute;s requisitos legales propios de una acci&oacute;n. Consid&eacute;rese la autorizaci&oacute;n legal y el correo electr&oacute;nico que indica el demandante. Actue como secretario encargado el Ab. Jorge Merch&agrave;n. CUMPLASE Y NOTIFIQUESE.</span></span></span></strong></p>",
+   "ProvidenciaTexto": "VISTOS: Como Jueza de la Unidad Judicial Multicompetente Civil de Jipijapa y por el sorteo legal avoco conocimiento de la presente causa. Incorpórese al expediente la demanda y anexos que anteceden. En lo principal, y observando lo señalado en las reformas al Código Orgánico General de Procesos en su art. 19 que reforma el art.146 de dicho cuerpo legal, en la que atribuye al juzgador(a) la obligación de examinar si la demanda cumple con los requisitos legales generales y especiales que sean aplicables al caso, a fin de que puedan merecer su admisibilidad o no. Revisada la demanda de los accionantes, se observa que no cumple los requisitos señalado en los artículos 142 numerales 4, 5, 6, 7, 9 y 13 del Código Orgánico General de Procesos, ante lo cual, y previo a admitir la demanda a trámite se dispone que dentro del término de cinco días, los demandantes la aclaren y completen la demanda específicamente en lo siguiente: a) Los nombres y apellidos completos del demandado y la direcciòn donde debe ser citado el demandado. be) La narracion de los hechos pormenorizados que sirvan de fundamento a su pretensión, aclarando desde que fecha comenzaron los actos perturbadores en su posesión por la parte demandada y cuales fueron esos actos perturbadores. c) Los fundamentos de derechos. d) El anuncio de sus medios probatorios indicando la pertinencia, utilidad y conducencia de las mismas, ademas de acompañar la prueba documental en original cumpliendo las exigencias del art.194 COGEP, asi mismo, indicar porque pide la prueba pericial a caso no esta en posesion del bien inmueble que desea se le ampare, porque si esta en posesion del bien debe elegir un perito registrado en el Consejo de la Judicatura y presentar el informe siguiendo los lineamientos del Reglamento del sistema pericial, y asi mismo indique porque requiere acceso judicial en que se oficie a otra autoridad judicial cuando las pruebas deben ser acompañadas a la demanda observando lo dispuesto en el articulo 231.4 del Còdigo Orgànico de la Funcion Judicial. De igual manera, los accionantes indique en forma suscinta los hechos sobre los cuales declararan los testigos como lo exige el art. 190 del COGEP. e) La pretension clara y precisa que exige y demás requisitos legales propios de una acción. Considérese la autorización legal y el correo electrónico que indica el demandante. Actue como secretario encargado el Ab. Jorge Merchàn. CUMPLASE Y NOTIFIQUESE."
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "13331202400585",
+   "IdProvidencia": "223370476",
+   "FechaProvidencia": "2024-12-20 16:31:52.660",
+   "HoraProvidencia": "2024-12-20 16:31:52.660",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "13331",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "maria.indacochea",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27046493",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-family:Bookman Old Style,serif\">VISTOS: Como Jueza de la Unidad Judicial Multicompetente Civil de Jipijapa, avoco conocimiento de la presente causa. En lo principal y revisado el expediente como el sistema SATJE se constata que el demandante no complet&oacute; su demanda&nbsp; dentro del t&eacute;rmino de los cinco d&iacute;as acorde a lo dispuesto en auto de fojas 22 del proceso; adem&aacute;s es necesario tambi&eacute;n resaltar lo que la doctrina del Dr. Manuel Tama en su libro &ldquo;la demanda&rdquo;,&nbsp; enfatiza en que el Juez para poder calificar la demanda&nbsp;&nbsp; debe conocer: &ldquo;quien pide, quien es la parte demandada, cual es la cosa que se pide en forma concreta, con qu&eacute; derecho,&nbsp; donde se debe citar a la otra parte, procedimiento, ante qu&eacute; juez y exigir dem&aacute;s requisitos legales, estas&nbsp;exigencias deben guardar sind&eacute;resis en la demanda en sus fundamentos de hechos como los de derechos, pues el demandante&nbsp;&nbsp; debe se&ntilde;alar en forma clara, completa y suficientemente&nbsp;desde el inicio de la litis, todo lo que pretende. A las partes no les est&aacute; permitido&nbsp; ir mostrando, a lo largo del proceso su pretensi&oacute;n; ni les es posible ir planteando&nbsp; durante el tr&aacute;mite del mismo nuevas pretensiones en sus peticiones, tiene un solo momento procesal para hacerlo,&nbsp; de modo que solo dentro de &eacute;l deben formular lo que pretenden, so pena de que si no lo hacen, no pueda luego el juez desestimarlas&rdquo;, correlacionado con la jurisprudencia que infiere que la claridad de la demanda constituye la base esencial para el conocimiento del juez&nbsp; de los puntos&nbsp; materia de la discusi&oacute;n,&nbsp; y para que el demandado, pueda oponer a la demanda los medios de defensa&hellip;&rdquo;. gjs.xi, no. 15, p&aacute;g. 2360, Gaceta Judicial. A&ntilde;o cv. Serie xvii. no. 15. p&aacute;gina 5025, R.O. no.11, 30/enero/2003, pag.26; en consecuencia,&nbsp; y en&nbsp; aplicaci&oacute;n del principio de la debida diligencia, el derecho a la defensa, a la seguridad jur&iacute;dica tipificado en los art&iacute;culos 82 y 76 de la constituci&oacute;n, y al existir normas jur&iacute;dicas previas, claras p&uacute;blicas y aplicadas por las autoridades competentes(&hellip;)&nbsp; como es el art&iacute;culo 146 p&aacute;rrafo dos del C&oacute;digo Org&aacute;nico General de Procesos, el cual se&ntilde;ala que si la demanda no re&uacute;ne con los requisitos previstos en el c&oacute;digo, ordenara la complete o aclare en el t&eacute;rmino de cinco d&iacute;as. Si no lo hace, el Juez ordenar&aacute; el archivo, y puesto que en el presente caso se han configurado las circunstancias para hacerlo,&nbsp; la suscrita Jueza&nbsp; dispone el archivo de la causa por no haberse completado la demanda&nbsp; y as&iacute; mismo se ordena la devoluci&oacute;n de los documentos adjuntados a la demanda, sin necesidad de dejar copias.&nbsp; Que el se&ntilde;or actuario del despacho deje constancia de &eacute;ste particular&nbsp; en los libros correspondientes. Act&uacute;e como secretario del despacho el ab. Jos&eacute; Bravo Soledispa. C&ugrave;mplase y Notif&iacute;quese.</span></p>",
+   "ProvidenciaTexto": "VISTOS: Como Jueza de la Unidad Judicial Multicompetente Civil de Jipijapa, avoco conocimiento de la presente causa. En lo principal y revisado el expediente como el sistema SATJE se constata que el demandante no completó su demanda dentro del término de los cinco días acorde a lo dispuesto en auto de fojas 22 del proceso; además es necesario también resaltar lo que la doctrina del Dr. Manuel Tama en su libro “la demanda”, enfatiza en que el Juez para poder calificar la demanda debe conocer: “quien pide, quien es la parte demandada, cual es la cosa que se pide en forma concreta, con qué derecho, donde se debe citar a la otra parte, procedimiento, ante qué juez y exigir demás requisitos legales, estas exigencias deben guardar sindéresis en la demanda en sus fundamentos de hechos como los de derechos, pues el demandante debe señalar en forma clara, completa y suficientemente desde el inicio de la litis, todo lo que pretende. A las partes no les está permitido ir mostrando, a lo largo del proceso su pretensión; ni les es posible ir planteando durante el trámite del mismo nuevas pretensiones en sus peticiones, tiene un solo momento procesal para hacerlo, de modo que solo dentro de él deben formular lo que pretenden, so pena de que si no lo hacen, no pueda luego el juez desestimarlas”, correlacionado con la jurisprudencia que infiere que la claridad de la demanda constituye la base esencial para el conocimiento del juez de los puntos materia de la discusión, y para que el demandado, pueda oponer a la demanda los medios de defensa…”. gjs.xi, no. 15, pág. 2360, Gaceta Judicial. Año cv. Serie xvii. no. 15. página 5025, R.O. no.11, 30/enero/2003, pag.26; en consecuencia, y en aplicación del principio de la debida diligencia, el derecho a la defensa, a la seguridad jurídica tipificado en los artículos 82 y 76 de la constitución, y al existir normas jurídicas previas, claras públicas y aplicadas por las autoridades competentes(…) como es el artículo 146 párrafo dos del Código Orgánico General de Procesos, el cual señala que si la demanda no reúne con los requisitos previstos en el código, ordenara la complete o aclare en el término de cinco días. Si no lo hace, el Juez ordenará el archivo, y puesto que en el presente caso se han configurado las circunstancias para hacerlo, la suscrita Jueza dispone el archivo de la causa por no haberse completado la demanda y así mismo se ordena la devolución de los documentos adjuntados a la demanda, sin necesidad de dejar copias. Que el señor actuario del despacho deje constancia de éste particular en los libros correspondientes. Actúe como secretario del despacho el ab. José Bravo Soledispa. Cùmplase y Notifíquese."
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "13331202400585",
+   "IdProvidencia": "224020703",
+   "FechaProvidencia": "2025-01-15 14:42:47.637",
+   "HoraProvidencia": "2025-01-15 14:42:47.637",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "13331",
+   "NombreProvidencia": "RAZON DE EJECUTORIA",
+   "Login": "jorge.merchan",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-92a44937-ce3c-4c9f-b24a-9fce458e7cf5",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27046493",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-family:Times New Roman,serif\">RAZ&Oacute;N: En cumplimiento a lo dispuesto en Auto de </span><span style=\"font-family:Times New Roman,serif\">Interlocutorio</span><span style=\"font-family:Times New Roman,serif\">, dictado con fecha </span><span style=\"font-family:Times New Roman,serif\">viernes</span> <span style=\"font-family:Times New Roman,serif\">20</span><span style=\"font-family:Times New Roman,serif\"> </span><span style=\"font-family:Times New Roman,serif\">de </span><span style=\"font-family:Times New Roman,serif\">diciembre</span><span style=\"font-family:Times New Roman,serif\"> del 202</span><span style=\"font-family:Times New Roman,serif\">4</span><span style=\"font-family:Times New Roman,serif\">, a las </span><span style=\"font-family:Times New Roman,serif\">16</span><span style=\"font-family:Times New Roman,serif\">h</span><span style=\"font-family:Times New Roman,serif\">31</span><span style=\"font-family:Times New Roman,serif\">, en el proceso 13331-2024-</span><span style=\"font-family:Times New Roman,serif\">00585</span><span style=\"font-family:Times New Roman,serif\"> por el cual se encuentra debidamente ejecutoriado; Siento por tal, que se procede al desglose para su devoluci&oacute;n al actor del proceso, de los documentos adjuntados a la demanda que constan de fojas 1 a </span><span style=\"font-family:Times New Roman,serif\">14</span><span style=\"font-family:Times New Roman,serif\"> de los autos, sin dejar copias de los mismos, tal como est&aacute; ordenado en el auto aludido y se ordena el archivo de la causa. Documentos que reposar&aacute;n en el expediente hasta que el actor o su patrocinador debidamente autorizado en autos se acerquen a la ventanilla de atenci&oacute;n al usuario de este Complejo Judicial a retirar los mismos, y que para constancia de su recibido firma al pie de la presente la persona que retira los documentos referidos. LO CERTIFICO. Jipijapa, </span><span style=\"font-family:Times New Roman,serif\">15</span><span style=\"font-family:Times New Roman,serif\"> de </span><span style=\"font-family:Times New Roman,serif\">Enero</span><span style=\"font-family:Times New Roman,serif\"> de 202</span><span style=\"font-family:Times New Roman,serif\">5</span><span style=\"font-family:Times New Roman,serif\">.</span></p>  <p style=\"text-align:justify\">&nbsp;</p>  <p style=\"text-align:left\">&nbsp;</p>  <p style=\"text-align:left\">&nbsp;</p>  <p style=\"text-align:left\">&nbsp;</p>  <p style=\"text-align:left\">&nbsp;</p>  <p style=\"text-align:center\"><span style=\"font-family:Times New Roman,serif\"><strong>AB. JOSE BRAVO SOLEDISPA<br /> SECRETARIO</strong></span></p>  <p style=\"text-align:center\"><span style=\"font-family:Times New Roman,serif\">UNIDAD JUDICIAL MULTICOMPETENTE CIVIL CON SEDE EN EL CANTON JIPIJAPA PROVINCIA DE MANABI</span></p>  <p style=\"text-align:center\">&nbsp;</p>  <p style=\"text-align:center\">&nbsp;</p>  <p style=\"text-align:center\">&nbsp;</p>  <p style=\"text-align:center\"><span style=\"font-family:Times New Roman,serif\">RECIBI CONFORME</span></p>  <p style=\"text-align:center\">&nbsp;</p>  <p style=\"text-align:center\">&nbsp;</p>  <p style=\"text-align:center\">&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;<span style=\"font-family:Times New Roman,serif\">..</span></p>  <p style=\"text-align:center\"><span style=\"font-family:Times New Roman,serif\">ACTOR/PATROCINADOR</span></p>  <p style=\"text-align:center\">&nbsp;</p>  <p style=\"text-align:left\">&nbsp;</p>",
+   "ProvidenciaTexto": "RAZÓN: En cumplimiento a lo dispuesto en Auto de Interlocutorio, dictado con fecha viernes 20 de diciembre del 2024, a las 16h31, en el proceso 13331-2024-00585 por el cual se encuentra debidamente ejecutoriado; Siento por tal, que se procede al desglose para su devolución al actor del proceso, de los documentos adjuntados a la demanda que constan de fojas 1 a 14 de los autos, sin dejar copias de los mismos, tal como está ordenado en el auto aludido y se ordena el archivo de la causa. Documentos que reposarán en el expediente hasta que el actor o su patrocinador debidamente autorizado en autos se acerquen a la ventanilla de atención al usuario de este Complejo Judicial a retirar los mismos, y que para constancia de su recibido firma al pie de la presente la persona que retira los documentos referidos. LO CERTIFICO. Jipijapa, 15 de Enero de 2025.\n\nAB. JOSE BRAVO SOLEDISPA\nSECRETARIO\nUNIDAD JUDICIAL MULTICOMPETENTE CIVIL CON SEDE EN EL CANTON JIPIJAPA PROVINCIA DE MANABI\n\nRECIBI CONFORME\n\n………………………………………………..\nACTOR/PATROCINADOR"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

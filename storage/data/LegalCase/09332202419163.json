@@ -1,0 +1,117 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "09332202419163",
+ "cabecera": {
+  "Juicio": "09332202419163",
+  "IdMovimientoJuicioIncidente": "27045357",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-29 10:32:39.150",
+  "IdJudicatura": "09332",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "09332202419163",
+   "IdMovimientoJuicioIncidente": "27045357",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-29 10:32:39.150",
+   "IdJudicatura": "09332",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 4,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "09332202419163",
+   "IdProvidencia": "222689428",
+   "FechaProvidencia": "2024-12-04 17:54:15.137",
+   "HoraProvidencia": "2024-12-04 17:54:15.137",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "RECEPCION DEL PROCESO",
+   "Login": "carmen.medranda",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-cb1b1f8b-1a21-449c-ab56-c2687aa21815",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27045357",
+   "Providencia": "<p style=\"text-align:justify\">Siento como tal, que en mi calidad de Secretaria de la Unidad Judicial Civil con sede en el Cant&oacute;n Guayaquil, mediante <span style=\"font-family:Calibri,sans-serif\">Acci&oacute;n de Personal No.11369-DP09-2024-JM</span>, emitida por Direcci&oacute;n Nacional de Talento Humano, de fecha 02 de diciembre del 2024, pongo a conocimiento del se&ntilde;or Juez, el presente proceso No.09332-2024-19163, el cual fue sorteado el 29 de noviembre del 2024 a las 10h32, y recibido en esta secretaria el 4 de diciembre del 2024, Lo Certifico. &ndash; Guayaquil 4 de diciembre del 2024</p>",
+   "ProvidenciaTexto": "Siento como tal, que en mi calidad de Secretaria de la Unidad Judicial Civil con sede en el Cantón Guayaquil, mediante Acción de Personal No.11369-DP09-2024-JM, emitida por Dirección Nacional de Talento Humano, de fecha 02 de diciembre del 2024, pongo a conocimiento del señor Juez, el presente proceso No.09332-2024-19163, el cual fue sorteado el 29 de noviembre del 2024 a las 10h32, y recibido en esta secretaria el 4 de diciembre del 2024, Lo Certifico. – Guayaquil 4 de diciembre del 2024"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "09332202419163",
+   "IdProvidencia": "222783505",
+   "FechaProvidencia": "2024-12-06 16:02:28.833",
+   "HoraProvidencia": "2024-12-06 16:02:28.833",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "danny.castro",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27045357",
+   "Providencia": "<p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><strong>VISTOS:</strong> Avoco conocimiento de la presente causa en legal y debida forma en calidad de Juez Titular de esta Unidad Judicial Civil y Mercantil de Guayaquil.- En lo principal, dentro t&eacute;rmino improrrogable de CINCO d&iacute;as; y, bajo las prevenciones previstas en el inciso segundo del Art. 146 del C&oacute;digo Org&aacute;nico General de Procesos (COGEP), dispongo que la parte accionante:<strong> MARCOS GUSTAVO GUERRERO ALB&Aacute;N</strong>, complete, aclare y cumpla en su demanda lo siguiente: <strong>1).-</strong> Adjunte el contrato de arrendamiento debidamente inscrito ante Notario P&uacute;blico, por cuanto la reproducci&oacute;n aparejada no contiene la inscripci&oacute;n requerida. <strong>2).-</strong> Los requisitos exigidos por la ley, esto es, acompa&ntilde;e EL CERTIFICADO DE FIJACI&Oacute;N DE CANON DE ARRENDAMIENTO, conforme lo exige el Art. 47 de la Ley de Inquilinato. <strong>3).-</strong> Determine la cuant&iacute;a conforme lo previsto en el Art. 144, numeral 3 del Cogep. <strong>4).-</strong> Aclare en legal y debida forma el procedimiento a sustanciar la causa.- Requisitos previstos en los Arts. 142.7.10.11.13 y 143.5.7 Ib&iacute;dem.-<strong> Intervenga la Ab. Carmen del Roc&iacute;o Medranda Velasco, en calidad de Secretaria Titular de este Despacho.- Expide esta providencia Ab. Danny Castro Mendoza, Juez Civil y Mercantil.- NOTIF&Iacute;QUESE Y C&Uacute;MPLASE.-</strong></p>",
+   "ProvidenciaTexto": "VISTOS: Avoco conocimiento de la presente causa en legal y debida forma en calidad de Juez Titular de esta Unidad Judicial Civil y Mercantil de Guayaquil.- En lo principal, dentro término improrrogable de CINCO días; y, bajo las prevenciones previstas en el inciso segundo del Art. 146 del Código Orgánico General de Procesos (COGEP), dispongo que la parte accionante: MARCOS GUSTAVO GUERRERO ALBÁN, complete, aclare y cumpla en su demanda lo siguiente: 1).- Adjunte el contrato de arrendamiento debidamente inscrito ante Notario Público, por cuanto la reproducción aparejada no contiene la inscripción requerida. 2).- Los requisitos exigidos por la ley, esto es, acompañe EL CERTIFICADO DE FIJACIÓN DE CANON DE ARRENDAMIENTO, conforme lo exige el Art. 47 de la Ley de Inquilinato. 3).- Determine la cuantía conforme lo previsto en el Art. 144, numeral 3 del Cogep. 4).- Aclare en legal y debida forma el procedimiento a sustanciar la causa.- Requisitos previstos en los Arts. 142.7.10.11.13 y 143.5.7 Ibídem.- Intervenga la Ab. Carmen del Rocío Medranda Velasco, en calidad de Secretaria Titular de este Despacho.- Expide esta providencia Ab. Danny Castro Mendoza, Juez Civil y Mercantil.- NOTIFÍQUESE Y CÚMPLASE.-"
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "09332202419163",
+   "IdProvidencia": "223722799",
+   "FechaProvidencia": "2025-01-08 15:47:28.597",
+   "HoraProvidencia": "2025-01-08 15:47:28.597",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "danny.castro",
+   "Estado": "ELIMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27045357",
+   "Providencia": "<p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><strong>AUTO INTERLOCUTORIO ARCHIVO DE LA DEMANDA No. 09332-2024-19163-UJCG-DC. </strong></p>  <p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><strong>VISTOS:</strong> Este juzgador dicta Auto Interlocutorio de archivo de la demanda, por los siguientes motivos:</p>  <p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><strong>PRIMERO.- Antecedentes.-</strong> A fojas (9 a 10) del expediente, comparece el ciudadano <strong>MARCOS GUSTAVO GUERRERO ALBAN</strong>, con c&eacute;dula de ciudadan&iacute;a No. <strong>0908848385.</strong> Por lo que esta Autoridad, habiendo revisado prolijamente la demanda orden&oacute; que dicha accionante la complete en el t&eacute;rmino improrrogable de cinco d&iacute;as, mediante auto de sustanciaci&oacute;n expedido el d&iacute;a VIERNES 6 DE DICIEMBRE DEL 2024, A LAS 16H02.</p>  <p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><strong>SEGUNDO: Motivaci&oacute;n y Argumentos Jur&iacute;dicos de la decisi&oacute;n.</strong> Por mandato Constitucional se establece que: <strong><em>&ldquo;&hellip;Las resoluciones de los poderes p&uacute;blicos deber&aacute;n ser motivadas. No habr&aacute; motivaci&oacute;n si en la resoluci&oacute;n no se enuncian las normas o principios jur&iacute;dicos en que se funda y no se explica la pertinencia de su aplicaci&oacute;n a los antecedentes de hecho...&rdquo;</em></strong>, conforme as&iacute; lo establece el Art. 76.7 letra l) de la Carta Suprema. Ahora bien, cabe se&ntilde;alar que la disposici&oacute;n contenida en el Art. 146 inciso segundo del C&oacute;digo de Org&aacute;nico General de Procesos, es IMPERATIVA al establecer que si no se completa o aclara la demanda/petici&oacute;n dentro del t&eacute;rmino legal all&iacute; previsto, es obligaci&oacute;n del juez ordenar el archivo de la misma sin m&aacute;s tr&aacute;mite, por cuanto esta no es una facultad discrecional, disposici&oacute;n legal que dice: <strong><em>&ldquo;...Si la demanda no cumple con los requisitos previstos en este C&oacute;digo, la o el juzgador dispondr&aacute; que la o el actor la complete o aclare en el t&eacute;rmino de tres d&iacute;as, si no lo hace, ORDENAR&Aacute; EL ARCHIVO Y LA DEVOLUCI&Oacute;N DE LOS DOCUMENTOS ADJUNTADOS A ELLA, SIN NECESIDAD DE DEJAR COPIAS...&rdquo;</em></strong> (Las may&uacute;sculas son de este juzgador). Del expediente se desprende que el ciudadano <strong>MARCOS GUSTAVO GUERRERO ALBAN</strong>, con c&eacute;dula de ciudadan&iacute;a No. <strong>0908848385</strong>, NO CUMPLI&Oacute; dentro del t&eacute;rmino legal concedido con lo ordenado en el auto de sustanciaci&oacute;n expedido el d&iacute;a (VIERNES 6 DE DICIEMBRE DEL 2024, A LAS 16H02&ndash; Notificado el 12/12/2024). De tal suerte que la parte accionante ha hecho caso omiso al mandato judicial al no haber dado cumplimiento con lo ordenado en dicho mandato judicial.</p>  <p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><strong>TERCERO:</strong> <strong>Decisi&oacute;n:</strong> Por las consideraciones antes expuestas; y, argumentos jur&iacute;dicos que justifican este auto interlocutorio, <strong>ESTA AUTORIDAD</strong> <strong>EN VIRTUD DE LAS ATRIBUCIONES QUE LE CONFIERE LA CONSTITUCI&Oacute;N Y LEY</strong>, resuelve ARCHIVAR LA DEMANDA, por cuanto la accionante no la complet&oacute; dentro del t&eacute;rmino legal concedido.- En consecuencia, dispongo lo siguiente: <strong>a).-</strong> La devoluci&oacute;n de los documentos aparejados a la demanda, por lo que se advierte a la parte interesada que debe concurrir a esta Unidad Judicial a retirar dichos documento, ya que en caso de no hacerlo en el t&eacute;rmino de treinta d&iacute;as, estos ser&aacute;n destruidos, conforme lo se&ntilde;ala el inciso final del Art. 196 del C&oacute;digo Org&aacute;nico General de Procesos; y, <strong>b).-</strong> El archivo definitivo de los antecedentes.- <strong><span style=\"background-color:white\">Intervenga la </span></strong><strong>Ab. Carmen del Roc&iacute;o Medranda Velasco, en calidad de Secretaria Titular de este Despacho.- Expide esta providencia Ab. Danny Castro Mendoza, Juez Civil y Mercantil.- NOTIF&Iacute;QUESE y ARCH&Iacute;VESE.-</strong></p>",
+   "ProvidenciaTexto": "AUTO INTERLOCUTORIO ARCHIVO DE LA DEMANDA No. 09332-2024-19163-UJCG-DC.\nVISTOS: Este juzgador dicta Auto Interlocutorio de archivo de la demanda, por los siguientes motivos:\nPRIMERO.- Antecedentes.- A fojas (9 a 10) del expediente, comparece el ciudadano MARCOS GUSTAVO GUERRERO ALBAN, con cédula de ciudadanía No. 0908848385. Por lo que esta Autoridad, habiendo revisado prolijamente la demanda ordenó que dicha accionante la complete en el término improrrogable de cinco días, mediante auto de sustanciación expedido el día VIERNES 6 DE DICIEMBRE DEL 2024, A LAS 16H02.\nSEGUNDO: Motivación y Argumentos Jurídicos de la decisión. Por mandato Constitucional se establece que: “…Las resoluciones de los poderes públicos deberán ser motivadas. No habrá motivación si en la resolución no se enuncian las normas o principios jurídicos en que se funda y no se explica la pertinencia de su aplicación a los antecedentes de hecho...”, conforme así lo establece el Art. 76.7 letra l) de la Carta Suprema. Ahora bien, cabe señalar que la disposición contenida en el Art. 146 inciso segundo del Código de Orgánico General de Procesos, es IMPERATIVA al establecer que si no se completa o aclara la demanda/petición dentro del término legal allí previsto, es obligación del juez ordenar el archivo de la misma sin más trámite, por cuanto esta no es una facultad discrecional, disposición legal que dice: “...Si la demanda no cumple con los requisitos previstos en este Código, la o el juzgador dispondrá que la o el actor la complete o aclare en el término de tres días, si no lo hace, ORDENARÁ EL ARCHIVO Y LA DEVOLUCIÓN DE LOS DOCUMENTOS ADJUNTADOS A ELLA, SIN NECESIDAD DE DEJAR COPIAS...” (Las mayúsculas son de este juzgador). Del expediente se desprende que el ciudadano MARCOS GUSTAVO GUERRERO ALBAN, con cédula de ciudadanía No. 0908848385, NO CUMPLIÓ dentro del término legal concedido con lo ordenado en el auto de sustanciación expedido el día (VIERNES 6 DE DICIEMBRE DEL 2024, A LAS 16H02– Notificado el 12/12/2024). De tal suerte que la parte accionante ha hecho caso omiso al mandato judicial al no haber dado cumplimiento con lo ordenado en dicho mandato judicial.\nTERCERO: Decisión: Por las consideraciones antes expuestas; y, argumentos jurídicos que justifican este auto interlocutorio, ESTA AUTORIDAD EN VIRTUD DE LAS ATRIBUCIONES QUE LE CONFIERE LA CONSTITUCIÓN Y LEY, resuelve ARCHIVAR LA DEMANDA, por cuanto la accionante no la completó dentro del término legal concedido.- En consecuencia, dispongo lo siguiente: a).- La devolución de los documentos aparejados a la demanda, por lo que se advierte a la parte interesada que debe concurrir a esta Unidad Judicial a retirar dichos documento, ya que en caso de no hacerlo en el término de treinta días, estos serán destruidos, conforme lo señala el inciso final del Art. 196 del Código Orgánico General de Procesos; y, b).- El archivo definitivo de los antecedentes.- Intervenga la Ab. Carmen del Rocío Medranda Velasco, en calidad de Secretaria Titular de este Despacho.- Expide esta providencia Ab. Danny Castro Mendoza, Juez Civil y Mercantil.- NOTIFÍQUESE y ARCHÍVESE.-"
+  },
+  {
+   "Secuencia": "4",
+   "IdJuicio": "09332202419163",
+   "IdProvidencia": "223826586",
+   "FechaProvidencia": "2025-01-10 17:09:12.027",
+   "HoraProvidencia": "2025-01-10 17:09:12.027",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "danny.castro",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27045357",
+   "Providencia": "<p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><strong>AUTO INTERLOCUTORIO ARCHIVO DE LA DEMANDA No. 09332-2024-19163-UJCG-DC. VISTOS:</strong> Este juzgador dicta Auto Interlocutorio de archivo de la demanda, por los siguientes motivos: <strong>PRIMERO.- Antecedentes.-</strong> A fojas (9 a 11) del expediente, comparece: <strong>MARCOS GUSTAVO GUERRERO ALB&Aacute;N</strong>. Por lo que esta Autoridad, habiendo revisado prolijamente la demanda orden&oacute; que dicha accionante la complete el en t&eacute;rmino improrrogable de cinco d&iacute;as, mediante auto de sustanciaci&oacute;n expedido el d&iacute;a VIERNES 6 DE DICIEMBRE DEL 2024, A LAS 16H02. <strong>SEGUNDO: Motivaci&oacute;n y Argumentos Jur&iacute;dicos de la decisi&oacute;n.</strong> Por mandato Constitucional se establece que: <strong><em>&ldquo;&hellip;Las resoluciones de los poderes p&uacute;blicos deber&aacute;n ser motivadas. No habr&aacute; motivaci&oacute;n si en la resoluci&oacute;n no se enuncian las normas o principios jur&iacute;dicos en que se funda y no se explica la pertinencia de su aplicaci&oacute;n a los antecedentes de hecho...&rdquo;</em></strong>, conforme as&iacute; lo establece el Art. 76.7 letra l) de la Carta Suprema. Ahora bien, cabe se&ntilde;alar que la disposici&oacute;n contenida en el Art. 146 inciso segundo del C&oacute;digo de Org&aacute;nico General de Procesos, es IMPERATIVA al establecer que si no se completa o aclara la demanda/petici&oacute;n dentro del t&eacute;rmino legal all&iacute; previsto, es obligaci&oacute;n del juez ordenar el archivo de la misma sin m&aacute;s tr&aacute;mite, por cuanto esta no es una facultad discrecional, disposici&oacute;n legal que dice: <strong><em>&ldquo;...Si la demanda no cumple con los requisitos formales previstos en este C&oacute;digo, la o el juzgador dispondr&aacute; que la o el actor la complete o aclare en el t&eacute;rmino de cinco d&iacute;as, determinando expl&iacute;citamente el o los defectos. Si no lo hace, ORDENAR&Aacute; EL ARCHIVO Y LA DEVOLUCI&Oacute;N DE LOS DOCUMENTOS ADJUNTADOS A ELLA, SIN NECESIDAD DE DEJAR COPIAS...&rdquo;</em></strong><strong><em> </em></strong>(Las may&uacute;sculas son de este juzgador). Del expediente se desprende que el se&ntilde;or <strong>MARCOS GUSTAVO GUERRERO ALB&Aacute;N</strong>, NO CUMPLI&Oacute; dentro del t&eacute;rmino legal concedido con lo ordenado auto expedido el d&iacute;a (VIERNES 6 DE DICIEMBRE DEL 2024, A LAS 16H02 &ndash; Notificado el 12/12/2024). De tal suerte que la parte accionante ha hecho caso omiso al mandato judicial al no haber dado cumplimiento con lo ordenado en los numerales 1, 2, 3 y 4 de dicho mandato judicial. <strong>TERCERO:</strong> <strong>Decisi&oacute;n:</strong> Por las consideraciones antes expuestas; y, argumentos jur&iacute;dicos que justifican este auto interlocutorio, <strong>ESTA AUTORIDAD</strong> <strong>EN VIRTUD DE LAS ATRIBUCIONES QUE LE CONFIERE LA CONSTITUCI&Oacute;N Y LEY</strong>, resuelve ARCHIVAR LA DEMANDA, por cuanto la accionante no la complet&oacute; dentro del t&eacute;rmino legal concedido.- En consecuencia, dispongo lo siguiente: <strong>a).-</strong> La devoluci&oacute;n de los documentos aparejados a la demanda, por lo que se advierte a la parte interesada que debe concurrir a esta Unidad Judicial a retirar dichos documento, ya que en caso de no hacerlo en el t&eacute;rmino de treinta d&iacute;as, estos ser&aacute;n destruidos, conforme lo se&ntilde;ala el inciso final del Art. 196 del C&oacute;digo Org&aacute;nico General de Procesos; y, <strong>b).-</strong> El archivo definitivo de los antecedentes.- <strong>Intervenga la </strong><strong>Ab. Carmen del Roc&iacute;o Medranda Velasco, en calidad de Secretaria Titular de este Despacho.- Expide esta providencia Ab. Danny Castro Mendoza, Juez Civil y Mercantil.- NOTIF&Iacute;QUESE y ARCH&Iacute;VESE.-</strong></p>",
+   "ProvidenciaTexto": "AUTO INTERLOCUTORIO ARCHIVO DE LA DEMANDA No. 09332-2024-19163-UJCG-DC. VISTOS: Este juzgador dicta Auto Interlocutorio de archivo de la demanda, por los siguientes motivos: PRIMERO.- Antecedentes.- A fojas (9 a 11) del expediente, comparece: MARCOS GUSTAVO GUERRERO ALBÁN. Por lo que esta Autoridad, habiendo revisado prolijamente la demanda ordenó que dicha accionante la complete el en término improrrogable de cinco días, mediante auto de sustanciación expedido el día VIERNES 6 DE DICIEMBRE DEL 2024, A LAS 16H02. SEGUNDO: Motivación y Argumentos Jurídicos de la decisión. Por mandato Constitucional se establece que: “…Las resoluciones de los poderes públicos deberán ser motivadas. No habrá motivación si en la resolución no se enuncian las normas o principios jurídicos en que se funda y no se explica la pertinencia de su aplicación a los antecedentes de hecho...”, conforme así lo establece el Art. 76.7 letra l) de la Carta Suprema. Ahora bien, cabe señalar que la disposición contenida en el Art. 146 inciso segundo del Código de Orgánico General de Procesos, es IMPERATIVA al establecer que si no se completa o aclara la demanda/petición dentro del término legal allí previsto, es obligación del juez ordenar el archivo de la misma sin más trámite, por cuanto esta no es una facultad discrecional, disposición legal que dice: “...Si la demanda no cumple con los requisitos formales previstos en este Código, la o el juzgador dispondrá que la o el actor la complete o aclare en el término de cinco días, determinando explícitamente el o los defectos. Si no lo hace, ORDENARÁ EL ARCHIVO Y LA DEVOLUCIÓN DE LOS DOCUMENTOS ADJUNTADOS A ELLA, SIN NECESIDAD DE DEJAR COPIAS...” (Las mayúsculas son de este juzgador). Del expediente se desprende que el señor MARCOS GUSTAVO GUERRERO ALBÁN, NO CUMPLIÓ dentro del término legal concedido con lo ordenado auto expedido el día (VIERNES 6 DE DICIEMBRE DEL 2024, A LAS 16H02 – Notificado el 12/12/2024). De tal suerte que la parte accionante ha hecho caso omiso al mandato judicial al no haber dado cumplimiento con lo ordenado en los numerales 1, 2, 3 y 4 de dicho mandato judicial. TERCERO: Decisión: Por las consideraciones antes expuestas; y, argumentos jurídicos que justifican este auto interlocutorio, ESTA AUTORIDAD EN VIRTUD DE LAS ATRIBUCIONES QUE LE CONFIERE LA CONSTITUCIÓN Y LEY, resuelve ARCHIVAR LA DEMANDA, por cuanto la accionante no la completó dentro del término legal concedido.- En consecuencia, dispongo lo siguiente: a).- La devolución de los documentos aparejados a la demanda, por lo que se advierte a la parte interesada que debe concurrir a esta Unidad Judicial a retirar dichos documento, ya que en caso de no hacerlo en el término de treinta días, estos serán destruidos, conforme lo señala el inciso final del Art. 196 del Código Orgánico General de Procesos; y, b).- El archivo definitivo de los antecedentes.- Intervenga la Ab. Carmen del Rocío Medranda Velasco, en calidad de Secretaria Titular de este Despacho.- Expide esta providencia Ab. Danny Castro Mendoza, Juez Civil y Mercantil.- NOTIFÍQUESE y ARCHÍVESE.-"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

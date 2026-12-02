@@ -1,0 +1,100 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "23331202405209",
+ "cabecera": {
+  "Juicio": "23331202405209",
+  "IdMovimientoJuicioIncidente": "27041311",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-28 12:42:55.270",
+  "IdJudicatura": "23331",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "23331202405209",
+   "IdMovimientoJuicioIncidente": "27041311",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-28 12:42:55.270",
+   "IdJudicatura": "23331",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 3,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "23331202405209",
+   "IdProvidencia": "222552561",
+   "FechaProvidencia": "2024-12-02 14:41:39.710",
+   "HoraProvidencia": "2024-12-02 14:41:39.710",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "23331",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "alejandro.leon",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27041311",
+   "Providencia": "<p style=\"text-align:justify\"><strong><strong>VISTOS:</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> Ab. Alejandro Le&oacute;n Zapata, Juez de la Unidad Judicial Civil del cant&oacute;n Santo Domingo, en virtud del sorteo electr&oacute;nico avoco conocimiento de la presente causa en legal y debida forma. Revisada la demanda, se observa que no cumple los requisitos se&ntilde;alados en los art&iacute;culos 142 numerales 2 y 13; y, 143 numeral 7 del C&oacute;digo Org&aacute;nico General de Procesos. Por lo expuesto, previo a admitir la demanda a tr&aacute;mite, de acuerdo a lo establecido en el art&iacute;culo 146 del COGEP, inciso segundo, se dispone que, dentro del t&eacute;rmino de </span><strong>CINCO D&Iacute;AS</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\">, el accionante la complete/aclare, espec&iacute;ficamente en los siguientes requisitos: </span><strong>1.</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> La casilla electr&oacute;nica de cada uno de los actores; </span><strong>2. </strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\">Adjunte los documentos enunciados en el numeral 8 desde el 8.1 a 8.6. De manera que se d&eacute; cumpliendo a lo previsto en las normas antes indicadas, bajo las prevenciones de ley. Act&uacute;e en la presente causa la Ab. Priscila Cazar, en calidad de Secretaria de esta Unidad Judicial. - NOTIF&Iacute;QUESE Y C&Uacute;MPLASE. -</span></strong></p>  <p style=\"text-align:justify\">&nbsp;</p>",
+   "ProvidenciaTexto": "VISTOS: Ab. Alejandro León Zapata, Juez de la Unidad Judicial Civil del cantón Santo Domingo, en virtud del sorteo electrónico avoco conocimiento de la presente causa en legal y debida forma. Revisada la demanda, se observa que no cumple los requisitos señalados en los artículos 142 numerales 2 y 13; y, 143 numeral 7 del Código Orgánico General de Procesos. Por lo expuesto, previo a admitir la demanda a trámite, de acuerdo a lo establecido en el artículo 146 del COGEP, inciso segundo, se dispone que, dentro del término de CINCO DÍAS, el accionante la complete/aclare, específicamente en los siguientes requisitos: 1. La casilla electrónica de cada uno de los actores; 2. Adjunte los documentos enunciados en el numeral 8 desde el 8.1 a 8.6. De manera que se dé cumpliendo a lo previsto en las normas antes indicadas, bajo las prevenciones de ley. Actúe en la presente causa la Ab. Priscila Cazar, en calidad de Secretaria de esta Unidad Judicial. - NOTIFÍQUESE Y CÚMPLASE. -"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "23331202405209",
+   "IdProvidencia": "222875434",
+   "FechaProvidencia": "2024-12-10 10:49:24.587",
+   "HoraProvidencia": "2024-12-10 10:49:24.587",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "23331",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "alejandro.leon",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27041311",
+   "Providencia": "<p style=\"text-align:justify\"><strong><strong>VISTOS:</strong></strong></p>  <p style=\"text-align:justify\"><strong><strong>1.- ENUNCIACI&Oacute;N RESUMIDA DE LOS ANTECEDENTES DE HECHO</strong></strong></p>  <p style=\"text-align:justify\"><strong><strong>1.1.-</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> En el presente caso se aprecia que en auto del d&iacute;a lunes 02 de diciembre de 2024 a las 14h41, se dispuso que la parte accionante complete/aclare su petici&oacute;n en el t&eacute;rmino de cinco d&iacute;as.</span></strong></p>  <p style=\"text-align:justify\"><strong><strong>2.- MOTIVACI&Oacute;N DE LA DECISI&Oacute;N</strong></strong></p>  <p style=\"text-align:justify\"><strong><strong>2.1.-</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> En la demanda presentada, se observ&oacute; que no cumpl&iacute;a los requisitos se&ntilde;alados en los art&iacute;culos 142 numerales 2 y 13; y, 143 numeral 7 del C&oacute;digo Org&aacute;nico General de Procesos (COGEP).</span></strong></p>  <p style=\"text-align:justify\"><strong><strong>2.2.-</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> De la revisi&oacute;n del expediente f&iacute;sico y electr&oacute;nico se verifica que no existe escrito pendiente de despacho.</span></strong></p>  <p style=\"text-align:justify\"><strong><strong>3.- DECISI&Oacute;N ADOPTADA</strong></strong></p>  <p style=\"text-align:justify\"><strong><strong>3.1.-</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> Por todo lo expuesto, tomando en consideraci&oacute;n la tutela judicial, la seguridad jur&iacute;dica y la motivaci&oacute;n previstas en el Art. 75, 82, el literal l) del numeral 7 del art&iacute;culo 76 de la Constituci&oacute;n de la Rep&uacute;blica del Ecuador respectivamente, el Art. 9 del C&oacute;digo Org&aacute;nico de la Funci&oacute;n Judicial, que nos habla del principio de imparcialidad; y, Art. 26 y 27 ib&iacute;dem, sobre los principios lealtad y verdad procesal se determina que:</span></strong></p>  <p style=\"text-align:justify\"><strong><strong>3.2.-</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> La parte demandante no ha completado la demanda dentro del t&eacute;rmino concedido. De conformidad a lo se&ntilde;alado en el Art. 146, inciso segundo del C&oacute;digo Org&aacute;nico General de Procesos (COGEP), se dispone el archivo de la presente demanda y la devoluci&oacute;n de los documentos adjuntados, sin necesidad de dejar copias.</span></strong></p>  <p style=\"text-align:justify\"><strong><strong>3.3.- </strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\">Se deja a salvo, que puede volver a presentar una nueva demanda una vez que cumpla con todos los requisitos.</span></strong></p>  <p style=\"text-align:justify\"><strong><strong>3.4.-</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> En virtud de lo prescrito en el Art. 14 de la Ley de Comercio Electr&oacute;nico, Firmas Electr&oacute;nicas y Mensajes de Datos, la firma electr&oacute;nica contenida en el presente auto tiene igual validez y genera los mismos efectos jur&iacute;dicos que la firma realizada en forma manuscrita, por ello, no ser&aacute; necesario consignar la firma manuscrita en la presente actuaci&oacute;n judicial que se notifica.</span></strong></p>  <p style=\"text-align:justify\"><strong><strong>3.5.-</strong><span style=\"background-color:transparent; color:#000000; font-family:Arial,sans-serif; font-size:12pt\"> Act&uacute;e la Ab. Priscila Cazar, en calidad de Secretaria de esta Unidad Judicial. NOTIF&Iacute;QUESE Y C&Uacute;MPLASE. -</span></strong></p>",
+   "ProvidenciaTexto": "VISTOS:\n1.- ENUNCIACIÓN RESUMIDA DE LOS ANTECEDENTES DE HECHO\n1.1.- En el presente caso se aprecia que en auto del día lunes 02 de diciembre de 2024 a las 14h41, se dispuso que la parte accionante complete/aclare su petición en el término de cinco días.\n2.- MOTIVACIÓN DE LA DECISIÓN\n2.1.- En la demanda presentada, se observó que no cumplía los requisitos señalados en los artículos 142 numerales 2 y 13; y, 143 numeral 7 del Código Orgánico General de Procesos (COGEP).\n2.2.- De la revisión del expediente físico y electrónico se verifica que no existe escrito pendiente de despacho.\n3.- DECISIÓN ADOPTADA\n3.1.- Por todo lo expuesto, tomando en consideración la tutela judicial, la seguridad jurídica y la motivación previstas en el Art. 75, 82, el literal l) del numeral 7 del artículo 76 de la Constitución de la República del Ecuador respectivamente, el Art. 9 del Código Orgánico de la Función Judicial, que nos habla del principio de imparcialidad; y, Art. 26 y 27 ibídem, sobre los principios lealtad y verdad procesal se determina que:\n3.2.- La parte demandante no ha completado la demanda dentro del término concedido. De conformidad a lo señalado en el Art. 146, inciso segundo del Código Orgánico General de Procesos (COGEP), se dispone el archivo de la presente demanda y la devolución de los documentos adjuntados, sin necesidad de dejar copias.\n3.3.- Se deja a salvo, que puede volver a presentar una nueva demanda una vez que cumpla con todos los requisitos.\n3.4.- En virtud de lo prescrito en el Art. 14 de la Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos, la firma electrónica contenida en el presente auto tiene igual validez y genera los mismos efectos jurídicos que la firma realizada en forma manuscrita, por ello, no será necesario consignar la firma manuscrita en la presente actuación judicial que se notifica.\n3.5.- Actúe la Ab. Priscila Cazar, en calidad de Secretaria de esta Unidad Judicial. NOTIFÍQUESE Y CÚMPLASE. -"
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "23331202405209",
+   "IdProvidencia": "224383946",
+   "FechaProvidencia": "2025-01-23 11:46:49.907",
+   "HoraProvidencia": "2025-01-23 11:46:49.907",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "23331",
+   "NombreProvidencia": "RAZON DE EJECUTORIA",
+   "Login": "priscila.cazar",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-92a44937-ce3c-4c9f-b24a-9fce458e7cf5",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27041311",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:13pt\">RAZ&Oacute;N: Siento como tal que de la revisi&oacute;n del expediente consta el auto judicial que antecede mismo que no ha sido apelado en el t&eacute;rmino de ley. Se deja constancia que el presente auto judicial se encuentra en firme.- Raz&oacute;n que siento para los fines legales pertinentes.- Santo Domingo, 23 de enero del 2025.- CERTIFICO.</span></p>",
+   "ProvidenciaTexto": "RAZÓN: Siento como tal que de la revisión del expediente consta el auto judicial que antecede mismo que no ha sido apelado en el término de ley. Se deja constancia que el presente auto judicial se encuentra en firme.- Razón que siento para los fines legales pertinentes.- Santo Domingo, 23 de enero del 2025.- CERTIFICO."
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

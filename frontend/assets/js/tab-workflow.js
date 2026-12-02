@@ -424,6 +424,20 @@ function wfOpenActivity(nodeId){
         <div id="wf-mod-result-${uid}" style="display:none;margin-top:.6rem;font-size:.68rem;line-height:1.55;padding:.6rem .8rem;border-radius:8px;border:1px solid var(--bdr)"></div>
         <div id="wf-mod-hallazgos-${uid}" style="display:none;margin-top:.6rem;flex-direction:column;gap:.45rem"></div>
       </div>`;
+    // XAI · Frontera Ontológica directamente sobre el texto que ya consta en el expediente
+    const tieneTexto = !!((p.ProvidenciaTexto||'').trim() || (p.Providencia||'').trim());
+    const xaiBlock = tieneTexto ? `
+      <div style="margin-top:.6rem;padding:.7rem .75rem;border:1px solid var(--bdr2);border-radius:8px;background:var(--card-bg)">
+        <div style="font-size:.62rem;color:var(--t2);margin-bottom:.45rem;text-transform:uppercase;letter-spacing:.08em">
+          🛡 XAI · Frontera Ontológica — clasificar el texto de esta providencia (sin subir archivo)
+        </div>
+        <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap">
+          <button class="vis-ctrl-btn" onclick="wfXaiActuacion('${uid}', ${p.seq})">🛡 Clasificar esta actuación</button>
+          <span style="font-size:.58rem;color:var(--t3)">${((p.ProvidenciaTexto||p.Providencia||'').length)} caracteres en el expediente</span>
+          <span id="wf-xai-status-${uid}" style="font-size:.62rem;color:var(--t3)"></span>
+        </div>
+        <div id="wf-xai-result-${uid}" style="display:none;margin-top:.6rem;font-size:.68rem;line-height:1.55;padding:.6rem .8rem;border-radius:8px;border:1px solid var(--bdr)"></div>
+      </div>` : '';
     return `<div style="margin-bottom:1.3rem">
         <div style="display:inline-flex;align-items:center;gap:.5rem;margin-bottom:.4rem">
           <span style="background:#000;color:#fff;font-weight:700;border-radius:12px;padding:.12rem .6rem;font-family:var(--font-mono);font-size:.66rem">Paso ${p.seq}</span>
@@ -432,6 +446,7 @@ function wfOpenActivity(nodeId){
         ${rows}
         ${dictHtml}
         ${analisis}
+        ${xaiBlock}
       </div>`;
   }).join('');
   modal.style.display='flex';
@@ -914,3 +929,255 @@ window.pageBoot = function () {
     step('s3', 'done');
   });
 };
+
+// ── XAI · Frontera Ontológica (backend/xai + /data/encuadre/*.md) ──
+//    Proponente LLM (API) → verificación determinista V1-V3 → traza.
+//    Sin clave de API el chip lo indica y el backend opera en fallback.
+async function wfXaiEstado(){
+  const chip=document.getElementById('xai-chip'); if(!chip) return;
+  try{
+    const e=await (await fetch('/api/xai/estado?_='+Date.now())).json();
+    if(e.error){ chip.textContent='· no disponible'; chip.title=e.error; return; }
+    wfState.xai=e;
+    chip.textContent = e.api_key ? ('· modelo '+e.modelo) : '· sin clave API — modo fallback simbólico';
+    chip.title='config '+(e.config_hash||'').slice(0,12)+' · kb '+(e.kb_hash||'').slice(0,12);
+  }catch(err){ chip.textContent='· sin conexión'; }
+}
+async function wfXaiClasificar(){
+  const inp=document.getElementById('xai-file'), st=document.getElementById('xai-status'),
+        box=document.getElementById('xai-result');
+  if(!inp||!inp.files||!inp.files[0]){ if(st) st.textContent='Seleccione un PDF o TXT.'; return; }
+  st.textContent='Clasificando…'; box.style.display='none';
+  try{
+    const fd=new FormData(); fd.append('file', inp.files[0]);
+    const causa=(document.getElementById('wf-causa')||{}).value||'';
+    if(causa) fd.append('expediente', causa);              // contexto para V3
+    const j=await (await fetch('/api/xai/clasificar',{method:'POST',body:fd})).json();
+    st.textContent='';
+    if(j.error){ box.style.display='block'; box.innerHTML='<b style="color:#ff5470">'+wfEsc(j.error)+'</b>'; return; }
+    wfXaiRender(j, box);
+  }catch(err){ st.textContent='Error: '+err; }
+}
+function wfXaiRender(j, box){
+  const vcol={ACEPTADO:'#10e98c',RECHAZADO:'#ff5470',SIN_PROPONENTE:'#ff9a3c'}[j.veredicto]||'var(--t2)';
+  const sym=c=> c.ok===true?'<span style="color:#10e98c">✓</span>'
+            :(c.ok===false?'<span style="color:#ff5470">✗</span>'
+            :'<span style="color:var(--t3)">—</span>');
+  let h='<div style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.5rem">'
+      +'<b style="color:'+vcol+'">FRONTERA: '+wfEsc(j.veredicto)+'</b>'
+      +(j.acto_final
+          ? '<span>acto: <b>'+wfEsc(j.acto_final.nombre||j.acto_final.acto_id)+'</b> '
+            +'<code>'+wfEsc(j.acto_final.acto_id)+'</code> '+wfEsc(j.acto_final.articulo||'')+'</span>'
+          : '<span>acto: <b>ninguno</b></span>')
+      +(j.fuente_acto?('<span class="pbadge">'+(j.fuente_acto==='xai'?'proponente IA validado':'respaldo léxico determinista')+'</span>'):'')
+      +'</div>';
+  if(j.propuesta){
+    h+='<div style="margin-bottom:.45rem"><b>Propuesta del modelo:</b> <code>'+wfEsc(j.propuesta.acto_id||'')+'</code>'
+      +' · confianza '+wfEsc(String(j.propuesta.confianza))
+      +(j.propuesta.cita_textual?('<br>cita: «'+wfEsc(j.propuesta.cita_textual).slice(0,260)+'»'):'')
+      +(j.propuesta.justificacion?('<br><i>'+wfEsc(j.propuesta.justificacion)+'</i>'):'')+'</div>';
+  }
+  (j.verificaciones||[]).forEach(c=>{
+    h+='<div>'+sym(c)+' <b>'+wfEsc(c.id)+' '+wfEsc(c.nombre)+':</b> '+wfEsc(c.detalle)+'</div>';
+  });
+  if(j.error_api) h+='<div style="color:#ff9a3c;margin-top:.4rem">API: '+wfEsc(j.error_api)+'</div>';
+  h+='<div style="margin-top:.55rem;white-space:pre-wrap;border-top:1px dashed var(--bdr);padding-top:.5rem">'
+    +wfEsc(j.explicacion||'')+'</div>';
+  const c=j.config||{};
+  h+='<div style="margin-top:.5rem;font-size:.58rem;color:var(--t3)">'+wfEsc(j.motor||'')
+    +'<br>modelo '+wfEsc(c.modelo||'—')+' · config_hash '+wfEsc((c.config_hash||'').slice(0,16))
+    +' · kb_hash '+wfEsc((c.kb_hash||'').slice(0,16))
+    +' · explicación: '+wfEsc(j.explicacion_fuente||'')+'</div>';
+  box.style.display='block'; box.innerHTML=h;
+}
+wfXaiEstado();
+
+// Clasificación XAI de una actuación del expediente (modal del diagrama):
+// usa el texto de providencia que ya consta en la causa, sin subir archivo.
+async function wfXaiActuacion(uid, seq){
+  const st=document.getElementById('wf-xai-status-'+uid),
+        box=document.getElementById('wf-xai-result-'+uid),
+        file=(wfState.causa&&wfState.causa.file)||'';
+  if(!file){ if(st) st.textContent='Seleccione una causa.'; return; }
+  if(st) st.textContent='Clasificando…'; if(box) box.style.display='none';
+  try{
+    const r=await fetch('/api/xai/clasificar-actuacion',{method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({file:file, seq:seq})});
+    const j=await r.json();
+    if(st) st.textContent='';
+    if(j.error){ box.style.display='block';
+      box.innerHTML='<b style="color:#ff9a3c">'+wfEsc(j.error)+'</b>'; return; }
+    wfXaiRender(j, box);
+    const a=j.actuacion||{}, lb=j.linea_base_lexica||{};
+    box.insertAdjacentHTML('beforeend',
+      '<div style="margin-top:.5rem;font-size:.58rem;color:var(--t3);border-top:1px dashed var(--bdr);padding-top:.4rem">'
+      +'actuación seq '+wfEsc(String(a.seq))+' · '+wfEsc(a.NombreProvidencia||'')
+      +' · texto desde <code>'+wfEsc(a.origen_texto||'')+'</code> ('+wfEsc(String(a.caracteres))+' ch)'
+      +'<br>línea base léxica (condición A del experimento): <code>'+wfEsc(String(lb.acto_id))+'</code></div>');
+  }catch(err){ if(st) st.textContent='Error: '+err; }
+}
+
+// ── Análisis Procesal con IA (lote XAI sobre la causa) ─────────────
+async function wfXaiProcesal(){
+  const st=document.getElementById('wf-xai-proc-status'),
+        box=document.getElementById('wf-xai-proc-result'),
+        file=(wfState.causa&&wfState.causa.file)||'';
+  if(!file){ if(st) st.textContent='Seleccione primero una causa en «Causa / Expediente».'; return; }
+  st.textContent='Analizando las providencias de la causa…'; box.style.display='none';
+  try{
+    const j=await (await fetch('/api/xai/analisis-procesal',{method:'POST',
+      headers:{'Content-Type':'application/json'}, body:JSON.stringify({file:file})})).json();
+    st.textContent='';
+    if(j.error){ box.style.display='block';
+      box.innerHTML='<b style="color:#ff9a3c">'+wfEsc(j.error)+'</b>'; return; }
+    wfXaiProcRender(j, box);
+    // El Razonador Jurídico procede según ESTA causa analizada: usa la
+    // evidencia embebida en la respuesta del análisis (no la línea base)
+    if(j.razonador_juridico) wfRJRender(j.razonador_juridico);
+    else wfRazonadorJuridico();
+  }catch(e){ st.textContent='Error: '+e; }
+}
+function wfXaiProcRender(j, box){
+  const r=j.resumen||{}, pf=r.por_fuente||{};
+  const chip=(txt,col)=>'<span style="border:1px solid '+col+';color:'+col
+    +';border-radius:12px;padding:.14rem .55rem;font-size:.58rem;font-weight:700">'+txt+'</span>';
+  let h='<div style="font-size:.6rem;color:var(--t2);margin:.15rem 0 .5rem;text-transform:uppercase;letter-spacing:.08em">'
+    +'🛡 Clasificación XAI de las providencias — mismo expediente, texto ya en el corpus</div>';
+  h+='<div style="display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.55rem">'
+    +chip((j.modo==='xai'?'PROPONENTE IA ACTIVO':'MODO FALLBACK SIMBÓLICO'), j.modo==='xai'?'#10e98c':'#ff9a3c')
+    +chip(j.analizadas+'/'+j.con_texto+' actuaciones con texto','var(--t2)')
+    +(j.modo==='xai'
+       ? chip('✓ '+r.aceptadas+' aceptadas','#10e98c')+chip('✗ '+r.rechazadas+' rechazadas por la frontera','#ff5470')
+         +chip(r.citas_verificadas+' citas verificadas (V2)','#60a5fa')
+       : chip(pf.keywords+' por léxico · '+pf.ninguno+' fuera de vocabulario','#60a5fa'))
+    +'</div>';
+  if(j.error_api) h+='<div style="color:#ff9a3c;margin-bottom:.5rem;font-size:.6rem">API: '+wfEsc(j.error_api)+'</div>';
+  if(j.sin_texto>0) h+='<div style="color:var(--t3);font-size:.58rem;margin-bottom:.45rem">'
+    +j.sin_texto+' actuación(es) del volcado histórico sin texto de providencia: no clasificables aquí.</div>';
+  h+='<div style="display:flex;flex-direction:column;gap:.45rem">';
+  h+=(j.actuaciones||[]).map((a,i)=>{
+    const fc = a.veredicto==='RECHAZADO' ? '#ff5470'
+             : a.fuente==='xai'      ? '#10e98c'
+             : a.fuente==='keywords' ? '#60a5fa' : '#64748b';
+    const tag = a.veredicto==='RECHAZADO' ? 'RECHAZADA · respaldo'
+              : a.fuente==='xai'      ? 'IA VALIDADA'
+              : a.fuente==='keywords' ? 'LÉXICO' : 'FUERA DE VOCAB.';
+    const vs=(a.verificaciones||[]).map(c=>{
+      const col=c.ok===true?'#10e98c':(c.ok===false?'#ff5470':'#64748b');
+      return '<span style="color:'+col+';font-weight:700">'+c.id+(c.ok===true?'✓':(c.ok===false?'✗':'—'))+'</span>';
+    }).join(' ');
+    return `<div class="salud-chip" onclick="const d=document.getElementById('xaiproc-det-${i}');d.style.display=d.style.display==='none'?'block':'none'">
+        <span class="salud-dot" style="background:${fc};box-shadow:0 0 8px ${fc}"></span>
+        <span style="font-size:.64rem;color:var(--t1);flex:1"><b>s${wfEsc(String(a.seq))}</b> · ${wfEsc(a.nombre||'')}</span>
+        <span style="font-family:var(--font-mono);font-size:.6rem;color:${a.acto?'var(--t1)':'var(--t3)'}">${wfEsc(a.acto||'ninguno')}</span>
+        <span style="font-size:.55rem;color:${fc};min-width:96px;text-align:right;font-weight:700">${tag}</span>
+      </div>
+      <div id="xaiproc-det-${i}" style="display:none;font-size:.6rem;color:var(--t2);line-height:1.55;padding:.4rem .7rem .45rem 1.5rem;border-left:2px solid ${fc}">
+        ${a.acto_nombre?('<b>'+wfEsc(a.acto_nombre)+'</b> '+(a.articulo?('('+wfEsc(a.articulo)+' COGEP)'):'')+'<br>'):''}
+        ${vs?('Verificaciones de la frontera: '+vs+'<br>'):''}
+        ${a.confianza!=null?('Confianza declarada por el modelo: '+wfEsc(String(a.confianza))+'<br>'):''}
+        ${a.cita?('Cita verificada: «'+wfEsc(a.cita).slice(0,200)+'»<br>'):''}
+        ${wfEsc(String(a.caracteres))} caracteres de providencia · ${wfEsc(a.fecha||'')}
+      </div>`;
+  }).join('');
+  h+='</div>';
+  const c=j.config||{};
+  h+='<div style="margin-top:.55rem;font-size:.56rem;color:var(--t3)">'+wfEsc(j.motor||'')
+    +' · modelo '+wfEsc(c.modelo||'—')+' · config '+wfEsc((c.config_hash||'').slice(0,12))
+    +' · kb '+wfEsc((c.kb_hash||'').slice(0,12))+' · asiento en bitácora</div>';
+  box.style.display='block'; box.innerHTML=h;
+}
+
+// ── Razonador Jurídico: 6 garantías XAI con evidencia real ─────────
+function wfRJRender(j){
+  const cards=document.getElementById('wf-rj-cards'); if(!cards||!j) return;
+  if(j.error){ cards.innerHTML='<span style="color:#ff9a3c">'+wfEsc(j.error)+'</span>'; return; }
+  const badge=document.getElementById('wf-rj-badge'), intro=document.getElementById('wf-rj-intro');
+  const cnt=j.conteo||{};
+  if(badge) badge.textContent=(cnt.implementado||0)+' implementadas · '+(cnt.parcial||0)+' parciales · '+(cnt.no_implementado||0)+' futura';
+  if(intro) intro.textContent='Contexto de la evidencia: '+(j.contexto||'')+' — '+(j.nota||'');
+  const COL={implementado:'#10e98c', parcial:'#ffc947', no_implementado:'#64748b'};
+  const TXT={implementado:'implementado', parcial:'parcial', no_implementado:'trabajo futuro'};
+  cards.innerHTML=(j.dimensiones||[]).map(d=>{
+    const c=COL[d.estado]||'#64748b';
+    return '<div style="border:1px solid var(--bdr);border-left:3px solid '+c
+      +';border-radius:10px;padding:.7rem .8rem;background:var(--card-bg)">'
+      +'<div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem">'
+      +'<b style="font-size:.66rem;color:var(--t1);flex:1">'+d.n+'. '+wfEsc(d.titulo)+'</b>'
+      +'<span style="font-size:.54rem;color:'+c+';font-weight:700;text-transform:uppercase;white-space:nowrap">'+TXT[d.estado]+'</span></div>'
+      +'<div style="font-size:.6rem;color:var(--t2);line-height:1.5;margin-bottom:.35rem">'+wfEsc(d.aporta)+'</div>'
+      +'<div style="font-size:.6rem;color:var(--t1);line-height:1.5"><b>En este sistema:</b> '+wfEsc(d.en_este_sistema)+'</div>'
+      +'<div style="font-size:.58rem;color:#60a5fa;margin-top:.35rem">📎 '+wfEsc(d.evidencia)+'</div>'
+      +'<div style="font-size:.56rem;color:var(--t3);margin-top:.3rem">Limitación declarada: '+wfEsc(d.limitacion)+'</div>'
+      +'</div>';
+  }).join('');
+}
+async function wfRazonadorJuridico(){
+  const cards=document.getElementById('wf-rj-cards'); if(!cards) return;
+  const file=(wfState.causa&&wfState.causa.file)||'';
+  try{
+    const qs=(file?('file='+encodeURIComponent(file)+'&'):'')+'_='+Date.now();
+    const j=await (await fetch('/api/xai/razonador-juridico?'+qs)).json();
+    wfRJRender(j);
+  }catch(e){ cards.innerHTML='<span style="color:var(--t3)">Razonador Jurídico no disponible: '+wfEsc(String(e))+'</span>'; }
+}
+// La evidencia del panel se re-contextualiza cada vez que se carga una causa
+const _wfRenderSaludOriginal = renderSaludPanel;
+renderSaludPanel = function(j){ _wfRenderSaludOriginal(j); try{ wfRazonadorJuridico(); }catch(e){} };
+wfRazonadorJuridico();
+
+// ── Proyección de la providencia siguiente (Razonador Jurídico) ────
+async function wfRJProvidencia(){
+  const st=document.getElementById('wf-rj-prov-status'),
+        box=document.getElementById('wf-rj-prov-result'),
+        file=(wfState.causa&&wfState.causa.file)||'';
+  if(!file){ if(st) st.textContent='Seleccione primero una causa en «Causa / Expediente».'; return; }
+  st.textContent='Proyectando el siguiente acto procesal…'; box.style.display='none';
+  try{
+    const j=await (await fetch('/api/xai/providencia-siguiente',{method:'POST',
+      headers:{'Content-Type':'application/json'}, body:JSON.stringify({file:file})})).json();
+    st.textContent='';
+    if(j.error){ box.style.display='block';
+      box.innerHTML='<b style="color:#ff9a3c">'+wfEsc(j.error)+'</b>'; return; }
+    wfState.rjProv=j;
+    wfRJProvRender(j, box);
+  }catch(e){ st.textContent='Error: '+e; }
+}
+function wfRJProvCopiar(){
+  const j=wfState.rjProv; if(!j) return;
+  const st=document.getElementById('wf-rj-prov-status');
+  try{ navigator.clipboard.writeText(j.borrador||'');
+       if(st) st.textContent='Borrador copiado al portapapeles.'; }
+  catch(e){ if(st) st.textContent='No se pudo copiar: '+e; }
+}
+function wfRJProvRender(j, box){
+  const sig=j.siguiente_acto, term=j.acto_terminal;
+  const ecol = term ? '#64748b'
+             : sig ? ({CUMPLE:'#10e98c',ALERTA:'#ffc947',INCUMPLE:'#ff5470'}[sig.estado_termino]||'var(--t2)')
+             : '#64748b';
+  let h='<div style="border:1px solid #ff9a3c;border-radius:8px;padding:.5rem .7rem;margin-bottom:.6rem;'
+    +'font-size:.6rem;color:#ff9a3c;font-weight:700;line-height:1.5">⚠ '+wfEsc(j.aviso||'')+'</div>';
+  h+='<div style="display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.6rem;align-items:center">'
+    +'<span style="border:1px solid '+ecol+';color:'+ecol+';border-radius:12px;padding:.14rem .55rem;font-size:.58rem;font-weight:700">'
+    +(term?('CAUSA TERMINAL · '+wfEsc(term.nombre)):(sig?('SIGUIENTE: '+wfEsc(sig.nombre)+' ('+wfEsc(sig.articulo)+') · '
+       +wfEsc(String(sig.dias_transcurridos))+'/'+wfEsc(String(sig.termino_dias))+' días → '+wfEsc(sig.estado_termino))
+       :'SIN TÉRMINO PENDIENTE PARAMETRIZADO'))+'</span>'
+    +'<span style="font-size:.56rem;color:var(--t3)">'+wfEsc(j.fuente_redaccion||'')+'</span>'
+    +'<button class="vis-ctrl-btn" style="margin-left:auto" onclick="wfRJProvCopiar()">⧉ Copiar borrador</button>'
+    +'</div>';
+  h+=(j.secciones||[]).map(s=>{
+    const dchips=(s.guiadas_por||[]).map(n=>'<span style="border:1px solid #60a5fa;color:#60a5fa;'
+      +'border-radius:10px;padding:.05rem .4rem;font-size:.52rem;font-weight:700">D'+n+'</span>').join(' ');
+    return '<div style="margin-bottom:.55rem">'
+      +'<div style="display:flex;gap:.45rem;align-items:center;margin-bottom:.2rem">'
+      +'<b style="font-size:.62rem;color:var(--t1);letter-spacing:.05em">'+wfEsc(s.titulo)+'</b>'+dchips+'</div>'
+      +'<div style="font-size:.64rem;color:var(--t2);line-height:1.6;padding:.45rem .65rem;'
+      +'border-left:2px solid var(--bdr);white-space:pre-wrap">'+wfEsc(s.texto)+'</div></div>';
+  }).join('');
+  const c=j.config||{};
+  h+='<div style="font-size:.56rem;color:var(--t3);margin-top:.4rem">'+wfEsc(j.motor||'')
+    +' · modelo '+wfEsc(c.modelo||'—')+' · config '+wfEsc((c.config_hash||'').slice(0,12))
+    +' · kb '+wfEsc((c.kb_hash||'').slice(0,12))+' · asiento en bitácora</div>';
+  box.style.display='block'; box.innerHTML=h;
+}

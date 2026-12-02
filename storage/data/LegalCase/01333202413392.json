@@ -1,0 +1,100 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "01333202413392",
+ "cabecera": {
+  "Juicio": "01333202413392",
+  "IdMovimientoJuicioIncidente": "27041358",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-28 12:49:34.907",
+  "IdJudicatura": "01333",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "01333202413392",
+   "IdMovimientoJuicioIncidente": "27041358",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-28 12:49:34.907",
+   "IdJudicatura": "01333",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 3,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "01333202413392",
+   "IdProvidencia": "222528616",
+   "FechaProvidencia": "2024-12-02 10:13:44.633",
+   "HoraProvidencia": "2024-12-02 10:13:44.633",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "01333",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "sonia.rodal",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27041358",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">JUEZA PONENTE DRA. SONIA PATRICIA RODAL ARBITO<br /> La parte actora en el t&eacute;rmino de cinco dias aclare y compete su demanda de acuerdo al contenido del Art. 142. 4 del COGEP e relaci&ograve;n con el Art. 143.7 ibidem, esto es ajduntando la documentaci&ograve;n aludida en su petitoreio con la respectiva negativa, de igual como manifesta haber realziado todas las gestiones necesarias prenete certificados del Tribuanl Electoral del iess, del Sri y otras, por cuanto las que adjunta no son suficientes; bajo prevenciones legales. Notif&iacute;quese.</span></span></p>",
+   "ProvidenciaTexto": "JUEZA PONENTE DRA. SONIA PATRICIA RODAL ARBITO\nLa parte actora en el término de cinco dias aclare y compete su demanda de acuerdo al contenido del Art. 142. 4 del COGEP e relaciòn con el Art. 143.7 ibidem, esto es ajduntando la documentaciòn aludida en su petitoreio con la respectiva negativa, de igual como manifesta haber realziado todas las gestiones necesarias prenete certificados del Tribuanl Electoral del iess, del Sri y otras, por cuanto las que adjunta no son suficientes; bajo prevenciones legales. Notifíquese."
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "01333202413392",
+   "IdProvidencia": "222696008",
+   "FechaProvidencia": "2024-12-05 08:54:19.010",
+   "HoraProvidencia": "2024-12-05 08:54:19.010",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "01333",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "sonia.rodal",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27041358",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:17px\"><span style=\"font-family:Times New Roman,Times,serif\">JUEZA DRA. SONIA RODAL ARBITO<br /> VISTOS: La constituci&oacute;n de la rep&uacute;blica garantiza en los art&iacute;culos 75 y 76 el derecho al debido proceso y la tutela judicial efectiva, en &iacute;ntima relaci&oacute;n con el derecho a la seguridad jur&iacute;dica que se fundamente en el respeto a la Constituci&oacute;n y en la existencia de normas jur&iacute;dicas previas, claras, p&uacute;blicas y aplicadas por las autoridades competentes, normas que entre otras son las de car&aacute;cter procesal, por lo tanto deben ser estrictamente observadas, a fin de que el acceso a la justicia sea efectivo. El art&iacute;culo 240 del&nbsp;&nbsp; C&oacute;digo&nbsp; Org&aacute;nico de la&nbsp; Funci&oacute;n Judicial establece las atribuciones y deberes de las juezas y los jueces de lo civil: 1. Conocer y resolver en primera instancia los asuntos contenciosos y de jurisdicci&oacute;n voluntaria cuyo conocimiento no est&eacute; atribuido a otra autoridad; 2. Conocer y resolver, en primera instancia, todos los asuntos de materia patrimonial y mercantil establecidos en las leyes, salvo las que corresponda conocer privativamente a otras juezas y jueces;3 . Conocer de la indemnizaci&oacute;n de da&ntilde;os y perjuicios, derivados de delitos cuando en el juicio penal no se hubiese deducido acusaci&oacute;n particular; 4. Conocer en primera instancia de los juicios colusorios; y, 5. Los dem&aacute;s asuntos determinados por la ley.&nbsp; El art&iacute;culo 141 del COGEP, dispone que todo proceso comienza con la presentaci&oacute;n de la demanda a la que podr&aacute;n precederle las diligencias preparatorias reguladas en este C&oacute;digo.&nbsp;&nbsp; Esta&nbsp; Unidad&nbsp; Judicial&nbsp;&nbsp;&nbsp;&nbsp; dispuso&nbsp;&nbsp; en autos&nbsp; que&nbsp; la&nbsp; aclare y complete&nbsp; bajo los par&aacute;metros&nbsp; que&nbsp; se&nbsp; indic&oacute; , la parte actora con su escrito cumple parcialmente, por lo&nbsp; expresado&nbsp; con fundamento en el&nbsp; Art&iacute;culo&nbsp;&nbsp;&nbsp; 146&nbsp; inciso&nbsp; segundo&nbsp; del&nbsp; COGEP&nbsp;&nbsp; se&nbsp; dispone&nbsp;&nbsp; el&nbsp; archivo&nbsp; y&nbsp; la&nbsp; devoluci&oacute;n&nbsp;&nbsp; de los&nbsp; documentos&nbsp; adjuntados,&nbsp;&nbsp; sin necesidad&nbsp; de&nbsp; dejar&nbsp;&nbsp; copias, por&nbsp; secretaria&nbsp; entr&eacute;guese. D&egrave;se de baja de los libros de esta Unidad Judicial. Notif&iacute;quese</span></span></p>  <p>&nbsp;</p>",
+   "ProvidenciaTexto": "JUEZA DRA. SONIA RODAL ARBITO\nVISTOS: La constitución de la república garantiza en los artículos 75 y 76 el derecho al debido proceso y la tutela judicial efectiva, en íntima relación con el derecho a la seguridad jurídica que se fundamente en el respeto a la Constitución y en la existencia de normas jurídicas previas, claras, públicas y aplicadas por las autoridades competentes, normas que entre otras son las de carácter procesal, por lo tanto deben ser estrictamente observadas, a fin de que el acceso a la justicia sea efectivo. El artículo 240 del Código Orgánico de la Función Judicial establece las atribuciones y deberes de las juezas y los jueces de lo civil: 1. Conocer y resolver en primera instancia los asuntos contenciosos y de jurisdicción voluntaria cuyo conocimiento no esté atribuido a otra autoridad; 2. Conocer y resolver, en primera instancia, todos los asuntos de materia patrimonial y mercantil establecidos en las leyes, salvo las que corresponda conocer privativamente a otras juezas y jueces;3 . Conocer de la indemnización de daños y perjuicios, derivados de delitos cuando en el juicio penal no se hubiese deducido acusación particular; 4. Conocer en primera instancia de los juicios colusorios; y, 5. Los demás asuntos determinados por la ley. El artículo 141 del COGEP, dispone que todo proceso comienza con la presentación de la demanda a la que podrán precederle las diligencias preparatorias reguladas en este Código. Esta Unidad Judicial dispuso en autos que la aclare y complete bajo los parámetros que se indicó , la parte actora con su escrito cumple parcialmente, por lo expresado con fundamento en el Artículo 146 inciso segundo del COGEP se dispone el archivo y la devolución de los documentos adjuntados, sin necesidad de dejar copias, por secretaria entréguese. Dèse de baja de los libros de esta Unidad Judicial. Notifíquese"
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "01333202413392",
+   "IdProvidencia": "223614863",
+   "FechaProvidencia": "2025-01-13 08:31:34.407",
+   "HoraProvidencia": "2025-01-13 08:31:34.407",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "01333",
+   "NombreProvidencia": "ATENDER PETICION",
+   "Login": "sonia.rodal",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-bd40d630-aa43-4228-b46d-c46e0febfe37",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27041358",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:17px\">JUEZA DRA. SONIA RODAL ARBITO</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:17px\">No se provee el escrito presentado por cuanto al ordenarse el archivo e interponer el recurso de apelaci&ograve;n no esta suscrito por la parte actora. Notifiquese.</span></p>",
+   "ProvidenciaTexto": "JUEZA DRA. SONIA RODAL ARBITO\nNo se provee el escrito presentado por cuanto al ordenarse el archivo e interponer el recurso de apelaciòn no esta suscrito por la parte actora. Notifiquese."
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

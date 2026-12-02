@@ -1,0 +1,83 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "11333202404748",
+ "cabecera": {
+  "Juicio": "11333202404748",
+  "IdMovimientoJuicioIncidente": "27037889",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-27 16:18:46.540",
+  "IdJudicatura": "11333",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "11333202404748",
+   "IdMovimientoJuicioIncidente": "27037889",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-27 16:18:46.540",
+   "IdJudicatura": "11333",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 2,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "11333202404748",
+   "IdProvidencia": "222778527",
+   "FechaProvidencia": "2024-12-06 15:10:48.847",
+   "HoraProvidencia": "2024-12-06 15:10:48.847",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "11333",
+   "NombreProvidencia": "ARCHIVO POR RETIRO DE LA DEMANDA",
+   "Login": "geovana.chango",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-54bee78b-72ae-414a-808a-caf2c56c1b8c",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27037889",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">VISTOS.-</span></strong><span style=\"font-size:13pt\"> En atenci&oacute;n al escrito que antecede y por cuanto de la revisi&oacute;n del proceso se determina que no ha sido calificada la presente solicitud, y tampoco citada la parte&nbsp; demandada, de conformidad con el Art. 236 del C&oacute;digo Org&aacute;nico General de Procesos, se acepta el RETIRO de la demanda y se ordena la devoluci&oacute;n de la documentaci&oacute;n adjunta, sin dejar copias.- Hecho que sea arch&iacute;vese el proceso.</span><strong><span style=\"font-size:13pt\">- Notif&iacute;quese.</span></strong></p>",
+   "ProvidenciaTexto": "VISTOS.- En atención al escrito que antecede y por cuanto de la revisión del proceso se determina que no ha sido calificada la presente solicitud, y tampoco citada la parte demandada, de conformidad con el Art. 236 del Código Orgánico General de Procesos, se acepta el RETIRO de la demanda y se ordena la devolución de la documentación adjunta, sin dejar copias.- Hecho que sea archívese el proceso.- Notifíquese."
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "11333202404748",
+   "IdProvidencia": "222996444",
+   "FechaProvidencia": "2024-12-12 11:13:14.797",
+   "HoraProvidencia": "2024-12-12 11:13:14.797",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "11333",
+   "NombreProvidencia": "RAZON",
+   "Login": "silvana.loyola",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27037889",
+   "Providencia": "<p style=\"text-align:justify\"><u>11333-2024-04748</u></p>  <p style=\"text-align:justify\"><u>CONSTANCIA:</u><span style=\"background-color:transparent; color:#000000; font-family:'Bookman Old Style',serif; font-size:12pt\"> Recibo de los funcionarios de la Unidad Judicial Civil de Loja, los documentos de los cuales se ha ordenado la devoluci&oacute;n en el auto de retiro de fecha 06&nbsp; de&nbsp; diciembre de 2024; mismos que obran en autos a fojas 01 a 1576.- Para constancia de lo actuado firmo a &nbsp; &nbsp; continuaci&oacute;n. - Loja, 12 de diciembre de 2024.</span></p>  <p><br /> <br /> <br /> &nbsp;</p>  <p><span style=\"background-color:transparent; color:#000000; font-family:'Bookman Old Style',serif; font-size:12pt\">Abg. Katherine Lizbeth Gonzalez Roa</span></p>  <p><span style=\"background-color:transparent; color:#000000; font-family:'Bookman Old Style',serif; font-size:12pt\">C.C. N&deg;. 1150167748</span></p>  <p><span style=\"background-color:transparent; color:#000000; font-family:'Bookman Old Style',serif; font-size:12pt\">RECIB&Iacute; CONFORME</span></p>  <p><span style=\"font-size:10px\">S.L.L.</span></p>  <p>&nbsp;</p>",
+   "ProvidenciaTexto": "11333-2024-04748\nCONSTANCIA: Recibo de los funcionarios de la Unidad Judicial Civil de Loja, los documentos de los cuales se ha ordenado la devolución en el auto de retiro de fecha 06 de diciembre de 2024; mismos que obran en autos a fojas 01 a 1576.- Para constancia de lo actuado firmo a continuación. - Loja, 12 de diciembre de 2024.\n\nAbg. Katherine Lizbeth Gonzalez Roa\nC.C. N°. 1150167748\nRECIBÍ CONFORME\nS.L.L."
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

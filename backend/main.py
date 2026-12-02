@@ -1070,11 +1070,31 @@ def load_kb():
     except json.JSONDecodeError as e:
         return {"error": f"JSON error: {e}"}
 
+# Abreviaturas de mes que usa el volcado SQL Server del e-SATJE en español
+_MESES_ES = {"ENE": 1, "FEB": 2, "MAR": 3, "ABR": 4, "MAY": 5, "JUN": 6,
+             "JUL": 7, "AGO": 8, "SEP": 9, "SET": 9, "OCT": 10, "NOV": 11, "DIC": 12}
+_RE_FECHA_ES = re.compile(
+    r"^([A-Za-z]{3})[a-z.]*\s+(\d{1,2})\s+(\d{4})\s+(\d{1,2}):(\d{2})\s*([APap])\.?[Mm]\.?$")
+
 def _parse_dt_str(s):
+    """Fechas del corpus de expedientes. Acepta el formato ISO del volcado
+    actual ('2024-11-29 13:51:07.100') y el formato textual en español que
+    trae el volcado histórico ('Ene 18 2022  4:48PM', con relleno variable
+    de día y hora). Devuelve None si no reconoce la cadena."""
     s = str(s or "").strip()
     for fmt in ("%Y-%m-%d %H:%M:%S.%f", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
         try: return datetime.strptime(s[:26], fmt)
         except ValueError: continue
+    m = _RE_FECHA_ES.match(s)
+    if m:
+        mes = _MESES_ES.get(m.group(1).upper())
+        if mes:
+            hora = int(m.group(4)) % 12
+            if m.group(6).upper() == "P": hora += 12
+            try:
+                return datetime(int(m.group(3)), mes, int(m.group(2)), hora, int(m.group(5)))
+            except ValueError:
+                return None
     return None
 
 # ── Feriados judiciales configurables (Art. 77 COGEP) — editable desde la UI ──
@@ -3878,6 +3898,572 @@ def get_muestra():
                             "sobre causas COGEP consultables en el portal público SATJE. Permite generalización "
                             "analítica del método (detección de incumplimientos); NO habilita inferencia estadística "
                             "poblacional. El índice empírico global es un indicador sobre la muestra estudiada.")}
+
+
+
+# ═══════════════════════════════════════════════════════════════════
+#  XAI · Frontera Ontológica — proponente LLM (API, sin entrenamiento)
+#  acotado por la ontología COGEP + verificación determinista V1-V3.
+#  Módulo: backend/xai/ · Encuadre declarativo: /data/encuadre/*.md
+#  (los hashes del encuadre y de la KB se asientan en la bitácora).
+# ═══════════════════════════════════════════════════════════════════
+from fastapi import Form as _XForm
+ENC_DIR = DATA_DIR / "encuadre"
+try:
+    from xai import hub as _xai_hub
+    _XAI_OK, _XAI_ERR = True, ""
+except Exception as _exc_xai:
+    _XAI_OK, _XAI_ERR = False, str(_exc_xai)
+
+def _xai_deps(match_override=None):
+    """Dependencias que el hub inyecta. ``match_override`` sustituye el
+    respaldo léxico: al clasificar una actuación del expediente la señal
+    correcta es su denominación formal (NombreProvidencia), no el cuerpo del
+    texto, donde abundan menciones incidentales de otros actos."""
+    kb = load_kb()
+    return {"match_acto": match_override or (lambda txt: _match_acto(kb, txt, "")),
+            "bitacora":   bitacora_log}
+
+@app.get("/api/xai/estado", summary="Estado del componente XAI (encuadre .md, hashes, modelo)", tags=["XAI Frontera"])
+def get_xai_estado():
+    if not _XAI_OK:
+        return {"error": f"módulo xai no disponible: {_XAI_ERR}"}
+    kb = load_kb()
+    if "error" in kb: return kb
+    return _xai_hub.estado(ENC_DIR, kb, file_hash(KB_PATH))
+
+@app.get("/api/xai/diagnostico", summary="Diagnóstico de la conexión con el proveedor LLM (aísla clave, modelo y esquema)", tags=["XAI Frontera"])
+def get_xai_diagnostico():
+    """Tres pruebas incrementales para localizar dónde falla el proponente:
+    1) ¿hay clave? 2) ¿el modelo responde a una llamada mínima? 3) ¿acepta el
+    esquema de herramienta con el enum de actos? Devuelve el motivo exacto que
+    reporta el proveedor en cada paso."""
+    if not _XAI_OK:
+        return {"error": f"módulo xai no disponible: {_XAI_ERR}"}
+    from xai import adapter as _ad
+    pasos, modelo = [], _ad.model_id()
+    hay = _ad.api_key_present()
+    pasos.append({"paso": "1 · clave de API", "ok": hay,
+                  "detalle": "ANTHROPIC_API_KEY presente en el entorno del contenedor" if hay
+                        else "ANTHROPIC_API_KEY ausente: expórtela en el host y recree el contenedor"})
+    if hay:
+        try:                      # llamada mínima: valida clave + nombre del modelo
+            _ad._post({"model": modelo, "max_tokens": 16,
+                       "messages": [{"role": "user", "content": "ping"}]}, timeout=30)
+            pasos.append({"paso": "2 · modelo responde", "ok": True,
+                          "detalle": f"el modelo '{modelo}' aceptó una llamada mínima"})
+            try:                  # ahora el esquema de herramienta real
+                kb = load_kb()
+                _ad.proponer_acto("Responde solo con la herramienta.", "AUTO DE CALIFICACION DE LA DEMANDA.",
+                                  [a["id"] for a in kb.get("actos", [])])
+                pasos.append({"paso": "3 · esquema de herramienta", "ok": True,
+                              "detalle": "el proveedor aceptó el enum cerrado de actos y devolvió tool_use"})
+            except Exception as e3:
+                pasos.append({"paso": "3 · esquema de herramienta", "ok": False, "detalle": str(e3)[:500]})
+        except Exception as e2:
+            pasos.append({"paso": "2 · modelo responde", "ok": False, "detalle": str(e2)[:500]})
+    listo = all(p["ok"] for p in pasos)
+    return {"modelo": modelo, "listo_para_proponer": listo, "pasos": pasos,
+            "nota": ("Si todos los pasos están en ok, el proponente funcionará. "
+                     "Mientras alguno falle, el componente opera en modo fallback "
+                     "simbólico y la clasificación la resuelve el matcher léxico.")}
+
+def _xai_texto_actuacion(paso):
+    """Texto de la actuación tal como vive en el expediente: ProvidenciaTexto
+    (texto plano derivado) y, si no está, el HTML crudo de Providencia."""
+    txt = (paso.get("ProvidenciaTexto") or "").strip()
+    if txt:
+        return txt, "ProvidenciaTexto"
+    bruto = (paso.get("Providencia") or "").strip()
+    if bruto:
+        s = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", bruto, flags=re.S | re.I)
+        s = re.sub(r"</(p|div|tr|h[1-6]|li)>", "\n", s, flags=re.I)
+        s = re.sub(r"<br\s*/?>", "\n", s, flags=re.I)
+        s = re.sub(r"<[^>]+>", "", s)
+        s = s.replace("&nbsp;", " ").replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+        return re.sub(r"[ \t]+", " ", s).strip(), "Providencia (HTML depurado al vuelo)"
+    return "", ""
+
+@app.post("/api/xai/clasificar-actuacion", summary="Clasificación XAI directa de una actuación del expediente (sin subir archivo)", tags=["XAI Frontera"])
+def post_xai_clasificar_actuacion(payload: dict = Body(...)):
+    """Clasifica una actuación usando el texto de providencia que ya consta en
+    el expediente. Cuerpo: {"file": "<causa>.json", "seq": <n>} — ``seq`` es la
+    secuencia cronológica que devuelve /api/expediente. El procedimiento de la
+    causa se usa como contexto de la verificación V3.
+    Pensado para correr el experimento sobre el corpus sin cargar PDFs."""
+    if not _XAI_OK:
+        return {"error": f"módulo xai no disponible: {_XAI_ERR}"}
+    kb = load_kb()
+    if "error" in kb: return kb
+    f = str(payload.get("file") or "")
+    d = get_expediente(f)
+    if not isinstance(d, dict) or "error" in d:
+        return {"error": f"expediente inválido o desconocido: {f}"}
+    pasos = d.get("pasos") or []
+    try:
+        seq = int(payload.get("seq"))
+    except (TypeError, ValueError):
+        return {"error": "indique 'seq' (entero): la secuencia de la actuación en el expediente"}
+    paso = next((x for x in pasos if int(x.get("seq", 0)) == seq), None)
+    if paso is None:
+        return {"error": f"la causa {f} no tiene una actuación con seq={seq} (tiene {len(pasos)})"}
+    texto, origen = _xai_texto_actuacion(paso)
+    if not texto:
+        return {"error": ("Esta actuación no tiene texto de providencia en el corpus. "
+                          "Las causas del volcado histórico solo traen metadatos; "
+                          "use /api/xai/clasificar subiendo el documento."),
+                "actuacion": {"seq": seq, "nombre": paso.get("NombreProvidencia")}}
+    proc_id = (_detect_procedimiento(kb, d) or {}).get("id") or ""
+    por_nombre = lambda _txt: _match_acto(kb, paso.get("NombreProvidencia"),
+                                         paso.get("TipoProvidencia"))
+    out = _xai_hub.clasificar(texto=texto, kb=kb, kb_hash=file_hash(KB_PATH),
+                              enc_dir=ENC_DIR, procedimiento_id=proc_id,
+                              deps=_xai_deps(match_override=por_nombre),
+                              redactar=(payload.get("redactar") != False))
+    out["actuacion"] = {
+        "causa": d.get("juicio"), "label": d.get("label"), "seq": seq,
+        "NombreProvidencia": paso.get("NombreProvidencia"),
+        "TipoProvidencia": paso.get("TipoProvidencia"),
+        "FechaProvidencia": paso.get("FechaProvidencia"),
+        "nodeId": paso.get("nodeId"),
+        "origen_texto": origen, "caracteres": len(texto),
+    }
+    # Línea base léxica declarada aparte, para comparar proponente vs keywords
+    base = _match_acto(kb, paso.get("NombreProvidencia"), paso.get("TipoProvidencia"))
+    out["linea_base_lexica"] = {"acto_id": base["id"] if base else None,
+                                "fuente": "_match_acto sobre NombreProvidencia/TipoProvidencia"}
+    return out
+
+@app.post("/api/xai/providencia-siguiente", summary="Borrador de la providencia siguiente del juicio, guiado por las 6 garantías del Razonador Jurídico", tags=["XAI Frontera"])
+def post_xai_providencia_siguiente(payload: dict = Body(...)):
+    """Proyecta de forma determinista el próximo acto procesal pendiente según
+    las reglas de cogep_kb.json (acto_desde registrado sin acto_hasta) y arma el
+    BORRADOR de la providencia en seis secciones, cada una guiada por una de las
+    garantías del Razonador Jurídico: VISTOS←D5, CONSIDERANDO←D1, SE DISPONE←D4,
+    contradicción←D2, transparencia←D3, limitación←D6. Con ANTHROPIC_API_KEY, el
+    agente redactor (redactor_providencia.md) pule la redacción SOLO desde esta
+    traza; la plantilla determinista queda siempre como fuente de verdad.
+    El resultado es un borrador académico: no constituye actuación judicial."""
+    if not _XAI_OK:
+        return {"error": f"módulo xai no disponible: {_XAI_ERR}"}
+    kb = load_kb()
+    if "error" in kb: return kb
+    f = str(payload.get("file") or "")
+    d = get_expediente(f)
+    if not isinstance(d, dict) or "error" in d:
+        return {"error": f"expediente inválido o desconocido: {f}"}
+    proc = _detect_procedimiento(kb, d) or {}
+    kbh = file_hash(KB_PATH)
+    umbrales = dict(kb.get("umbrales", {}))
+    try:
+        umbrales.update({k: v for k, v in (load_adapt_cfg().get("umbrales_razonador") or {}).items()
+                         if v is not None})
+    except Exception:
+        pass
+
+    # ── estado procesal: primera ocurrencia de cada acto (misma lógica del razonador) ──
+    ordered = sorted(d.get("actividades") or [], key=lambda a: str(a.get("FechaProvidencia") or ""))
+    primera = {}
+    for a in ordered:
+        acto = _match_acto(kb, a.get("NombreProvidencia"), a.get("TipoProvidencia"))
+        fecha = _parse_dt_str(a.get("FechaProvidencia"))
+        if acto and fecha and acto["id"] not in primera:
+            primera[acto["id"]] = {"fecha": fecha, "actividad": a.get("NombreProvidencia")}
+    fi = _parse_dt_str((d.get("cabecera") or {}).get("FechaIngreso"))
+    if "act_recepcion" not in primera and fi:
+        primera["act_recepcion"] = {"fecha": fi, "actividad": "Ingreso de la causa"}
+
+    # ── siguiente acto: regla pendiente cuyo acto_desde es el más reciente ──
+    pendientes = []
+    for regla in kb.get("reglas", []):
+        if proc.get("id") not in regla.get("procedimientos", []): continue
+        de = primera.get(regla["acto_desde"])
+        if de and regla["acto_hasta"] not in primera:
+            pendientes.append((de["fecha"], regla, de))
+    nom = {a["id"]: a.get("nombre", a["id"]) for a in kb.get("actos", [])}
+    hoy = datetime.now()
+    # ── salvaguarda de acto terminal: una causa archivada o ejecutoriada no
+    #    admite proyección de acto siguiente ──
+    TERMINALES = {"act_archivo", "act_ejecutoria"}
+    terminal = None
+    if primera:
+        ult_id = max(primera, key=lambda k: primera[k]["fecha"])
+        if ult_id in TERMINALES:
+            terminal = {"acto_id": ult_id, "nombre": nom.get(ult_id, ult_id),
+                        "actividad": primera[ult_id]["actividad"],
+                        "fecha": primera[ult_id]["fecha"].strftime("%Y-%m-%d")}
+    sig = None
+    if pendientes and not terminal:
+        pendientes.sort(key=lambda x: str(x[0]), reverse=True)
+        fecha_de, regla, de = pendientes[0]
+        regla = _regla_efectiva(regla, hoy)
+        dias = business_days(fecha_de, hoy)
+        estado = _verdict(dias, regla["termino_dias"], umbrales)
+        sig = {"acto_id": regla["acto_hasta"], "nombre": nom.get(regla["acto_hasta"], regla["acto_hasta"]),
+               "articulo": regla["articulo"], "regla": regla["id"],
+               "termino_dias": regla["termino_dias"], "texto_norma": (regla.get("texto_norma") or "")[:200],
+               "desde": {"acto_id": regla["acto_desde"], "nombre": nom.get(regla["acto_desde"], ""),
+                         "actividad": de["actividad"], "fecha": fecha_de.strftime("%Y-%m-%d")},
+               "dias_transcurridos": dias, "estado_termino": estado}
+
+    # ── cita textual de la última providencia con texto (D5) ──
+    cita = ""
+    for a in reversed(ordered):
+        tx = (a.get("ProvidenciaTexto") or "").strip()
+        if tx:
+            cita = " ".join(tx.split())[:180]
+            break
+
+    est = _xai_hub.estado(ENC_DIR, kb, kbh)
+    AVISO = ("BORRADOR ASISTIDO POR EL ARTEFACTO MALTG (DEMO ACADÉMICA DE TESIS). NO CONSTITUYE "
+             "ACTUACIÓN JUDICIAL NI SUSTITUYE LA DECISIÓN DEL JUZGADOR: REQUIERE REVISIÓN, "
+             "MOTIVACIÓN ADICIONAL Y FIRMA DE LA O EL JUEZ COMPETENTE.")
+    cab = d.get("cabecera") or {}
+    jud = cab.get("NombreJudicatura") or ("Judicatura %s" % (cab.get("IdJudicatura") or "—"))
+    enc = ("%s\nCAUSA No. %s · PROCEDIMIENTO %s (%s)"
+           % (jud, d.get("juicio"), proc.get("nombre", ""), proc.get("articulos", "")))
+
+    ult = "; ".join("«%s» (%s)" % (a.get("NombreProvidencia", ""), str(a.get("FechaProvidencia", ""))[:10])
+                    for a in ordered[-3:]) or "sin actuaciones registradas"
+    vistos = ("La causa registra %d actuaciones. Últimas: %s.%s"
+              % (len(ordered), ult,
+                 (" De la última providencia con texto consta: «%s…»." % cita) if cita else ""))
+    if sig:
+        considerando = ("Que conforme al %s del COGEP%s, desde «%s» (%s) han transcurrido %d día(s) "
+                        "hábiles —cómputo Art. 73, sin excluir feriados: limitación declarada— frente "
+                        "al término de %d día(s); estado del término: %s."
+                        % (sig["articulo"],
+                           (" («%s…»)" % sig["texto_norma"][:140]) if sig["texto_norma"] else "",
+                           sig["desde"]["actividad"], sig["desde"]["fecha"],
+                           sig["dias_transcurridos"], sig["termino_dias"], sig["estado_termino"]))
+        dispone = ("Proceder con «%s» (%s), siguiente acto del flujo procesal %s conforme a la "
+                   "ontología COGEP.%s"
+                   % (sig["nombre"], sig["articulo"], proc.get("id", ""),
+                      "" if sig["estado_termino"] == "CUMPLE"
+                      else " Atendido el vencimiento del término, provéase con despacho inmediato (Art. 93 COGEP)."))
+    elif terminal:
+        considerando = ("Que el último acto registrado de la causa es «%s» (%s), de carácter "
+                        "terminal: no procede proyectar un acto procesal siguiente."
+                        % (terminal["actividad"], terminal["fecha"]))
+        dispone = ("Estese a lo resuelto. Verifíquese la firmeza del archivo/ejecutoria y, de "
+                   "corresponder, el envío del proceso al archivo general.")
+    else:
+        considerando = ("Que, con los actos registrados (%s), no consta término pendiente parametrizado "
+                        "en la base de conocimiento para el estado actual de la causa."
+                        % (", ".join(sorted(nom.get(k, k) for k in primera)) or "ninguno"))
+        dispone = "Continúese con el impulso procesal que corresponda; sin término parametrizado pendiente."
+    contradiccion = ("Las partes pueden auditar e impugnar este borrador: motor simbólico determinista, "
+                     "umbrales editables en el panel de supuestos, configuración ligada a config %s y "
+                     "kb %s, y corrida asentada en la bitácora hash-encadenada."
+                     % (est["config_hash"][:12], kbh[:12]))
+    transparencia = ("La sugerencia no emplea variables protegidas ni pesos aprendidos de datos "
+                     "históricos: deriva únicamente de las reglas del COGEP y de las fechas de la causa.")
+    limitacion = ("Este borrador no incorpora análisis jurisprudencial ni precedentes; su integración "
+                  "está declarada como trabajo futuro.")
+    cierre = "NOTIFÍQUESE.\n\n[Espacio para la revisión, motivación adicional y firma de la o el juzgador]"
+
+    secciones = [
+        {"titulo": "VISTOS", "guiadas_por": [5], "texto": vistos},
+        {"titulo": "CONSIDERANDO", "guiadas_por": [1], "texto": considerando},
+        {"titulo": "SE DISPONE", "guiadas_por": [4], "texto": dispone},
+        {"titulo": "GARANTÍA DE CONTRADICCIÓN", "guiadas_por": [2], "texto": contradiccion},
+        {"titulo": "TRANSPARENCIA ALGORÍTMICA", "guiadas_por": [3], "texto": transparencia},
+        {"titulo": "LIMITACIÓN DECLARADA", "guiadas_por": [6], "texto": limitacion},
+    ]
+    cuerpo = enc + "\n\n" + "\n\n".join("%s: %s" % (s["titulo"], s["texto"]) for s in secciones) \
+             + "\n\n" + cierre
+    borrador, fuente_red = AVISO + "\n\n" + cuerpo, "plantilla determinista"
+    if payload.get("redactar") != False:
+        try:
+            from xai import adapter as _ad
+            if _ad.api_key_present():
+                md = ENC_DIR / "redactor_providencia.md"
+                sys_md = md.read_text(encoding="utf-8", errors="replace") if md.exists() else ""
+                txt = _ad.redactar_explicacion(sys_md, {"aviso": AVISO, "encabezado": enc,
+                                                        "secciones": secciones, "siguiente_acto": sig})
+                if txt:
+                    if AVISO[:40] not in txt:
+                        txt = AVISO + "\n\n" + txt
+                    borrador = txt + "\n\n--- Traza simbólica (fuente de verdad) ---\n" + cuerpo
+                    fuente_red = "agente redactor (sobre traza validada)"
+        except Exception:
+            pass
+    try:
+        bitacora_log(actor="sistema/xai", accion="proyeccion_providencia",
+                     detalle=("causa=%s siguiente=%s estado=%s fuente=%s config=%s kb=%s"
+                              % (d.get("juicio"), (sig or {}).get("acto_id", "sin_pendiente"),
+                                 (sig or {}).get("estado_termino", "—"), fuente_red,
+                                 est["config_hash"][:12], kbh[:12])),
+                     refs=["/api/xai/providencia-siguiente"], tipo="sistema")
+    except Exception:
+        pass
+    return {"causa": d.get("juicio"), "label": d.get("label"), "aviso": AVISO,
+            "estado_causa": ("terminal: " + terminal["nombre"]) if terminal else
+                            ("en trámite" if sig else "sin término pendiente parametrizado"),
+            "acto_terminal": terminal,
+            "siguiente_acto": sig, "secciones": secciones, "borrador": borrador,
+            "fuente_redaccion": fuente_red,
+            "actos_registrados": {k: primera[k]["fecha"].strftime("%Y-%m-%d") for k in sorted(primera)},
+            "config": {"modelo": est["modelo"], "api_key": est["api_key"],
+                       "config_hash": est["config_hash"], "kb_hash": kbh},
+            "motor": ("XAI · Razonador Jurídico v1.0 — proyección determinista del siguiente acto "
+                      "procesal; borrador estructurado por las 6 garantías, con traza simbólica")}
+
+@app.post("/api/xai/analisis-procesal", summary="Análisis procesal XAI de una causa: clasifica el texto de todas sus providencias", tags=["XAI Frontera"])
+def post_xai_analisis_procesal(payload: dict = Body(...)):
+    """Recorre las actuaciones de la causa que traen texto de providencia y
+    clasifica cada una con el componente XAI (proponente + frontera V1-V3;
+    sin clave de API, respaldo léxico). Cuerpo: {"file": "<causa>.json",
+    "limite": N opcional}. En lote nunca se redacta con el agente explicador
+    (costo): la traza simbólica basta. Un solo asiento de bitácora por lote."""
+    if not _XAI_OK:
+        return {"error": f"módulo xai no disponible: {_XAI_ERR}"}
+    kb = load_kb()
+    if "error" in kb: return kb
+    f = str(payload.get("file") or "")
+    d = get_expediente(f)
+    if not isinstance(d, dict) or "error" in d:
+        return {"error": f"expediente inválido o desconocido: {f}"}
+    proc = _detect_procedimiento(kb, d) or {}
+    kbh = file_hash(KB_PATH)
+
+    con_texto = []
+    for paso in (d.get("pasos") or []):
+        texto, origen = _xai_texto_actuacion(paso)
+        if texto:
+            con_texto.append((paso, texto))
+    total_texto = len(con_texto)
+    try:
+        limite = int(payload.get("limite") or 0)
+    except (TypeError, ValueError):
+        limite = 0
+    if limite > 0:
+        con_texto = con_texto[:limite]
+
+    res = {"aceptadas": 0, "rechazadas": 0, "sin_proponente": 0,
+           "por_fuente": {"xai": 0, "keywords": 0, "ninguno": 0},
+           "citas_verificadas": 0, "rechazos": {"V1": 0, "V2": 0, "V3": 0}}
+    filas, propuestas, err_api = [], 0, None
+    for paso, texto in con_texto:
+        por_nombre = (lambda p=paso: (lambda _t: _match_acto(
+            kb, p.get("NombreProvidencia"), p.get("TipoProvidencia"))))()
+        r = _xai_hub.clasificar(texto=texto, kb=kb, kb_hash=kbh, enc_dir=ENC_DIR,
+                                procedimiento_id=proc.get("id") or "",
+                                deps={"match_acto": por_nombre}, redactar=False)
+        if r.get("propuesta") is not None: propuestas += 1
+        if r.get("error_api") and not err_api: err_api = r["error_api"]
+        v = r["veredicto"]
+        res["aceptadas" if v == "ACEPTADO" else
+            "rechazadas" if v == "RECHAZADO" else "sin_proponente"] += 1
+        fuente = r.get("fuente_acto") or "ninguno"
+        res["por_fuente"][fuente if fuente in res["por_fuente"] else "ninguno"] += 1
+        for c in r.get("verificaciones", []):
+            if c["id"] == "V2" and c["ok"] is True: res["citas_verificadas"] += 1
+            if c["ok"] is False: res["rechazos"][c["id"]] = res["rechazos"].get(c["id"], 0) + 1
+        af = r.get("acto_final") or {}
+        filas.append({"seq": paso.get("seq"), "nombre": paso.get("NombreProvidencia"),
+                      "fecha": paso.get("FechaProvidencia"), "nodeId": paso.get("nodeId"),
+                      "caracteres": len(texto),
+                      "acto": af.get("acto_id"), "acto_nombre": af.get("nombre"),
+                      "articulo": af.get("articulo", ""),
+                      "fuente": r.get("fuente_acto"), "veredicto": v,
+                      "confianza": (r.get("propuesta") or {}).get("confianza"),
+                      "cita": ((r.get("propuesta") or {}).get("cita_textual") or "")[:200],
+                      "verificaciones": [{"id": c["id"], "ok": c["ok"]}
+                                         for c in r.get("verificaciones", [])]})
+    actos_dist = {}
+    for fl in filas:
+        k = fl["acto"] or "ninguno"
+        actos_dist[k] = actos_dist.get(k, 0) + 1
+    est = _xai_hub.estado(ENC_DIR, kb, kbh)
+    try:
+        bitacora_log(actor="sistema/xai", accion="analisis_procesal_xai",
+                     detalle=(f"causa={d.get('juicio')} analizadas={len(filas)}/{total_texto} "
+                              f"aceptadas={res['aceptadas']} rechazadas={res['rechazadas']} "
+                              f"sin_proponente={res['sin_proponente']} modelo={est['modelo']} "
+                              f"config={est['config_hash'][:12]} kb={kbh[:12]}"),
+                     refs=["/api/xai/analisis-procesal"], tipo="sistema")
+    except Exception:
+        pass
+    # ── Razonador Jurídico contextualizado con ESTE análisis ──
+    rj = get_xai_razonador_juridico(f)
+    if isinstance(rj, dict) and "dimensiones" in rj and filas:
+        modo_xai = propuestas > 0
+        n_art = sum(1 for fl in filas if fl.get("articulo"))
+        n_fuera = res["por_fuente"]["ninguno"]
+        pct_f = 100 * n_fuera // len(filas)
+        actos_ok = sorted(k for k in actos_dist if k != "ninguno")
+        ev = {
+            1: ("%d de %d clasificaciones con artículo COGEP citado; %d cita(s) textual(es) "
+                "verificada(s) por V2" % (n_art, len(filas), res["citas_verificadas"])) if modo_xai
+               else ("%d de %d clasificaciones con artículo COGEP citado (respaldo léxico); el "
+                     "proponente IA no intervino en esta corrida (modo fallback)" % (n_art, len(filas))),
+            2: ("corrida asentada en la bitácora hash-encadenada: modelo %s · config %s · kb %s — "
+                "cualquier parte puede reproducir e impugnar este análisis"
+                % (est["modelo"], est["config_hash"][:12], kbh[:12])),
+            3: ("en esta causa: %d de %d actuaciones (%d%%) quedan fuera del vocabulario de %d "
+                "actos — compare con la tasa del corpus como indicador de sub-medición"
+                % (n_fuera, len(filas), pct_f, len(kb.get("actos", [])))),
+            4: ("%d acto(s) procesal(es) distintos identificados para el triaje de esta causa: %s"
+                % (len(actos_ok), ", ".join(actos_ok) or "—")),
+            5: ("%d actuaciones analizadas sobre el texto del expediente; %d con cita literal "
+                "verificada contra el documento (V2)%s"
+                % (len(filas), res["citas_verificadas"],
+                   "" if modo_xai else " — sin proponente, la trazabilidad la aportan la "
+                   "denominación formal y el ledger SHA-256")),
+        }
+        if res["rechazadas"]:
+            ev[1] += "; %d propuesta(s) rechazada(s) por la frontera (ninguna llegó al usuario)" % res["rechazadas"]
+        for d_ in rj["dimensiones"]:
+            if d_["n"] in ev:
+                d_["evidencia"] = ev[d_["n"]]
+        rj["contexto"] = ("análisis procesal con IA de la causa %s — %d actuaciones analizadas (%s)"
+                          % (d.get("label") or d.get("juicio"), len(filas),
+                             "proponente IA activo" if modo_xai else "modo fallback simbólico"))
+    return {"razonador_juridico": rj if isinstance(rj, dict) and "dimensiones" in rj else None,
+            "causa": d.get("juicio"), "label": d.get("label"),
+            "procedimiento": {"id": proc.get("id"), "nombre": proc.get("nombre")},
+            "total_actuaciones": len(d.get("pasos") or []),
+            "con_texto": total_texto, "analizadas": len(filas),
+            "sin_texto": len(d.get("pasos") or []) - total_texto,
+            "modo": "xai" if propuestas else "fallback",
+            "propuestas_del_modelo": propuestas, "error_api": err_api,
+            "resumen": res, "actos_distintos": actos_dist, "actuaciones": filas,
+            "config": {"modelo": est["modelo"], "api_key": est["api_key"],
+                       "config_hash": est["config_hash"], "kb_hash": kbh},
+            "motor": ("XAI · Frontera Ontológica v1.0 — análisis procesal en lote; "
+                      "cero salidas aceptadas fuera de la frontera (por construcción)")}
+
+@app.get("/api/xai/razonador-juridico", summary="Razonador Jurídico: las 6 dimensiones XAI del proceso judicial, con evidencia real y limitaciones declaradas", tags=["XAI Frontera"])
+def get_xai_razonador_juridico(file: str = ""):
+    """Autoevaluación honesta del artefacto frente a las seis garantías que la
+    XAI debe aportar al proceso judicial. Cada dimensión declara su estado
+    (implementado / parcial / no implementado), la evidencia medible en el
+    corpus o en la causa seleccionada, y la limitación correspondiente.
+    Determinista: no llama a ningún modelo."""
+    kb = load_kb()
+    if "error" in kb: return kb
+    # ── evidencia del corpus (ligera: solo conteos) ──
+    c_causas = c_acts = c_texto = c_fuera = 0
+    for pth in sorted(EXP_DIR.glob("*.json")):
+        try:
+            dd = json.loads(pth.read_text(encoding="utf-8-sig"))
+        except Exception:
+            continue
+        c_causas += 1
+        for a in (dd.get("actividades") or []):
+            c_acts += 1
+            if (a.get("ProvidenciaTexto") or a.get("Providencia") or "").strip():
+                c_texto += 1
+                if _match_acto(kb, a.get("NombreProvidencia"), a.get("TipoProvidencia")) is None:
+                    c_fuera += 1
+    pct_fuera = (100 * c_fuera // c_texto) if c_texto else 0
+
+    # ── evidencia de la causa seleccionada (si la hay) ──
+    ctx, ev1, ev4, ev5 = "corpus completo (%d causas, %d actuaciones)" % (c_causas, c_acts), "", "", ""
+    if file:
+        d = get_expediente(file)
+        if isinstance(d, dict) and "error" not in d:
+            r = razonar_expediente(d)
+            arts = sorted({x.get("articulo", "") for x in r.get("resultados", [])
+                           if x.get("estado") != "NO_EVALUABLE" and x.get("articulo")})
+            ctx = "causa %s" % (d.get("label") or d.get("juicio"))
+            ev1 = ("%d término(s) evaluados con artículo COGEP citado (%s)"
+                   % (r.get("evaluadas", 0), ", ".join(arts) or "—"))
+            ev4 = ("%d alerta(s) de término sobre nodos del flujo BPMN; ranking y deriva "
+                   "disponibles en el módulo Adaptativo" % len(r.get("node_alerts") or {}))
+            n_txt = sum(1 for a in (d.get("pasos") or [])
+                        if (a.get("ProvidenciaTexto") or a.get("Providencia") or "").strip())
+            ev5 = ("%d de %d actuaciones con texto citable; ledger SHA-256 de %d bloques"
+                   % (n_txt, len(d.get("pasos") or []), len(d.get("pasos") or [])))
+    est = _xai_hub.estado(ENC_DIR, kb, file_hash(KB_PATH)) if _XAI_OK else {}
+    dims = [
+     {"n": 1, "titulo": "Motivación y fundamentación de las decisiones", "estado": "implementado",
+      "aporta": ("Desglosa las razones de cada dictamen: cadena acto → regla → artículo COGEP, "
+                 "y en la clasificación XAI una cita textual del documento verificada carácter "
+                 "a carácter (V2). El juez integra un razonamiento técnico verificable, no una caja negra."),
+      "en_este_sistema": ("Motor simbólico determinista (cogep_kb.json); toda explicación redactada "
+                          "lleva adjunta la traza simbólica como fuente de verdad."),
+      "evidencia": ev1 or ("113 términos evaluados con artículo citado en el corpus"),
+      "limitacion": "El agente explicador nunca decide: solo reescribe la traza ya validada."},
+     {"n": 2, "titulo": "Derecho de defensa y contradicción", "estado": "implementado",
+      "aporta": ("Explicación local por actuación: qué regla se aplicó, con qué fechas, qué término "
+                 "y qué umbral. La defensa puede auditar cada factor e impugnar datos o ponderaciones."),
+      "en_este_sistema": ("Umbrales del razonador editables (panel de supuestos) y versionados; cada "
+                          "dictamen queda ligado en la bitácora hash-encadenada a config_hash y kb_hash, "
+                          "de modo que cualquier parte reproduce el cálculo exacto."),
+      "evidencia": ("config_hash %s · kb_hash %s vigentes y asentados por dictamen"
+                    % ((est.get("config_hash") or "")[:12], (est.get("kb_hash") or "")[:12])),
+      "limitacion": ("La exactitud de los datos de origen (e-SATJE) excede al sistema; se mitiga con "
+                     "snapshots SHA-256 reproducibles de la captura.")},
+     {"n": 3, "titulo": "Detección y mitigación de sesgos algorítmicos", "estado": "parcial",
+      "aporta": ("Auditorías de equidad que revelen si el sistema decide con variables protegidas "
+                 "o correlaciones espurias, en garantía de la igualdad ante la ley."),
+      "en_este_sistema": ("El núcleo es simbólico, sin pesos aprendidos de datos históricos: SHAP/LIME no "
+                          "aplican sobre él y no puede replicar sesgos de entrenamiento. El riesgo se "
+                          "desplaza a la cobertura de la ontología y a la composición del corpus; se mide "
+                          "con la tasa de actuaciones fuera de vocabulario y con la sensibilidad AHP "
+                          "±10/20% de los pesos (/api/sensibilidad)."),
+      "evidencia": ("%d%% de las actuaciones con texto (%d/%d) quedan fuera del vocabulario de %d actos: "
+                    "indicador de sub-medición sistemática a vigilar"
+                    % (pct_fuera, c_fuera, c_texto, len(kb.get("actos", [])))),
+      "limitacion": ("Auditoría sobre variables protegidas (género, etnia, condición socioeconómica) no "
+                     "implementada: el corpus no registra esas variables. Si se activa el proponente LLM, "
+                     "su sesgo debe medirse contra gold standard humano estratificado.")},
+     {"n": 4, "titulo": "Triaje, clasificación y asignación inteligente de expedientes", "estado": "parcial",
+      "aporta": ("Clasificar y priorizar expedientes explicando el porqué de cada etiqueta, para validar "
+                 "el enrutamiento sin revisar el expediente completo."),
+      "en_este_sistema": ("Clasificación de actos por actuación (XAI con evidencia), ranking de causas según "
+                          "métricas configurables, deriva procesal y alertas de término ancladas a nodos del "
+                          "flujo BPMN, cada una con su motivo."),
+      "evidencia": ev4 or "ranking, IVF y deriva operativos en el módulo 09 · Adaptativo",
+      "limitacion": ("Sin priorización por condición de vulnerabilidad (menores, adultos mayores) ni "
+                     "recomendación de acumulación de causas.")},
+     {"n": 5, "titulo": "Apoyo en la valoración probatoria y análisis documental", "estado": "parcial",
+      "aporta": ("Señalar exactamente dónde está el hallazgo, para que el juez sea guiado a la fuente "
+                 "original y no confíe a ciegas en un resumen."),
+      "en_este_sistema": ("V2 exige y verifica el fragmento literal de la providencia que sustenta cada "
+                          "clasificación; la integridad de la fuente la garantiza el ledger SHA-256 "
+                          "hash-encadenado de las actuaciones (alterar una rompe la cadena)."),
+      "evidencia": ev5 or ("%d actuaciones con texto citable en el corpus" % c_texto),
+      "limitacion": ("Sin extracción de entidades ni detección de contradicciones entre documentos; el "
+                     "señalamiento es por fragmento textual, no por foja/página.")},
+     {"n": 6, "titulo": "Búsqueda jurisprudencial y predictibilidad jurídica", "estado": "no_implementado",
+      "aporta": ("Sugerir precedentes y rangos mostrando las similitudes fácticas y jurídicas con casos "
+                 "históricos, en refuerzo de la seguridad jurídica."),
+      "en_este_sistema": ("No hay corpus jurisprudencial ni cálculo de rangos. Base preparada: la ontología "
+                          "COGEP está alineada con LKIF-Core/LegalRuleML, ancla semántica sobre la que un "
+                          "buscador de precedentes puede integrarse."),
+      "evidencia": "—",
+      "limitacion": "Declarado como trabajo futuro de la tesis."}]
+    cnt = {"implementado": 0, "parcial": 0, "no_implementado": 0}
+    for x in dims: cnt[x["estado"]] += 1
+    return {"contexto": ctx, "dimensiones": dims, "conteo": cnt,
+            "nota": ("Autoevaluación con evidencia medible; los estados «parcial» y «no implementado» "
+                     "son limitaciones declaradas del artefacto, no promesas.")}
+
+@app.post("/api/xai/clasificar", summary="Clasificación XAI de una actuación (proponente + frontera ontológica V1-V3)", tags=["XAI Frontera"])
+async def post_xai_clasificar(file: UploadFile = FFile(...), expediente: str = _XForm(""), redactar: str = _XForm("1")):
+    """Sube el documento de una actuación (PDF/TXT). El proponente LLM sugiere
+    {acto, cita, confianza}; la frontera V1-V3 lo verifica contra cogep_kb.json;
+    lo rechazado cae al matcher léxico. Con ?expediente= se añade el contexto
+    del procedimiento (V3). Sin ANTHROPIC_API_KEY opera en modo fallback."""
+    if not _XAI_OK:
+        return {"error": f"módulo xai no disponible: {_XAI_ERR}"}
+    kb = load_kb()
+    if "error" in kb: return kb
+    raw  = await file.read()
+    text = _doc_to_text(file.filename or "", raw)
+    if not text.strip():
+        return {"error": "El documento no contiene texto extraíble (¿PDF escaneado sin OCR?)."}
+    proc_id = ""
+    if expediente:
+        d = get_expediente(expediente)
+        if isinstance(d, dict) and "error" not in d:
+            proc_id = (_detect_procedimiento(kb, d) or {}).get("id") or ""
+    return _xai_hub.clasificar(texto=text, kb=kb, kb_hash=file_hash(KB_PATH),
+                               enc_dir=ENC_DIR, procedimiento_id=proc_id,
+                               deps=_xai_deps(), redactar=(redactar != "0"))
 
 
 if FRONT_DIR.exists():

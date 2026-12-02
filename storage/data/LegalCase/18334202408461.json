@@ -1,0 +1,134 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "18334202408461",
+ "cabecera": {
+  "Juicio": "18334202408461",
+  "IdMovimientoJuicioIncidente": "27041281",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-28 12:38:16.130",
+  "IdJudicatura": "18334",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "18334202408461",
+   "IdMovimientoJuicioIncidente": "27041281",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-28 12:38:16.130",
+   "IdJudicatura": "18334",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 5,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "18334202408461",
+   "IdProvidencia": "222582487",
+   "FechaProvidencia": "2024-12-03 09:41:10.827",
+   "HoraProvidencia": "2024-12-03 09:41:10.827",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "18334",
+   "NombreProvidencia": "RAZON",
+   "Login": "diana.nunez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27041281",
+   "Providencia": "<p style=\"text-align:justify\"><u>RAZ&Oacute;N:</u><u> </u><span style=\"background-color:transparent; color:#000000; font-family:'Bookman Old Style',serif; font-size:12pt\">Siento la de que por sorteo electr&oacute;nico correspondi&oacute; el conocimiento de la presente causa No. 18334-2024-08461 a esta Unidad Judicial Civil, la misma que recibo el d&iacute;a de hoy 03 de diciembre de 2024 con un contrato de arrendamiento y el acta de la sala de sorteos, de parte del personal de archivo del complejo judicial, y en esta fecha se pone en conocimiento del se&ntilde;or juez de este despacho, Certifico: Ambato, 03 de diciembre de 2024</span></p>",
+   "ProvidenciaTexto": "RAZÓN: Siento la de que por sorteo electrónico correspondió el conocimiento de la presente causa No. 18334-2024-08461 a esta Unidad Judicial Civil, la misma que recibo el día de hoy 03 de diciembre de 2024 con un contrato de arrendamiento y el acta de la sala de sorteos, de parte del personal de archivo del complejo judicial, y en esta fecha se pone en conocimiento del señor juez de este despacho, Certifico: Ambato, 03 de diciembre de 2024"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "18334202408461",
+   "IdProvidencia": "222728071",
+   "FechaProvidencia": "2024-12-05 15:34:04.477",
+   "HoraProvidencia": "2024-12-05 15:34:04.477",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "18334",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "diana.nunez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27041281",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>VISTOS: </strong><span style=\"background-color:transparent; color:#000000\">Mediante Resoluci&oacute;n No. 0039-2014, de fecha 06 de marzo de 2014, el Consejo de la Judicatura, crea la Unidad Judicial Civil con sede en el cant&oacute;n Ambato, provincia de Tungurahua, el Art. 5 de la mencionada resoluci&oacute;n, establece que los jueces que conformaban los ex juzgados, pasar&aacute;n a forma parte de la Unidad, raz&oacute;n por la cual se ha extendido la Acci&oacute;n de Personal No. 1571-DNRH-KP, en la cual el suscrito doctor Marcelo Alejandro L&oacute;pez Zea, he sido designado Juez de la Unidad Judicial Civil en este cant&oacute;n Ambato; bajo las facultades asumidas, avoco conocimiento de la presente causa en legal y debida forma, en lo principal se dispone:</span></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>PRIMERO:</strong><span style=\"background-color:transparent; color:#000000\"> La demanda planteada por&nbsp; el </span><strong>SR. RAUL ENRIQUE SALGADO SALTOS </strong><span style=\"background-color:transparent; color:#000000\">por mandato del Art&iacute;culo 146 del C&oacute;digo Org&aacute;nico General de Procesos, </span><strong>en el t&eacute;rmino de cinco d&iacute;as</strong><span style=\"background-color:transparent; color:#000000\"> (Registro Oficial No. 517 de fecha 26 de junio del 2019, Reformas al C&oacute;digo Org&aacute;nico General de Procesos), aclare y complete&nbsp; su demanda, bajo prevenciones de Ley, en los siguientes t&eacute;rminos:</span></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><span style=\"background-color:transparent; color:#000000\">Dando cumplimiento a lo que dispone el art&iacute;culo 142 del C&oacute;digo Org&aacute;nico General de Procesos, </span><strong>COMPLETE:&nbsp;</strong></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><u><strong>COMPLETE el numeral 10).- </strong></u><span style=\"background-color:transparent; color:#000000\">La cuant&iacute;a del proceso&nbsp; cuando sea necesaria para determinar&nbsp; el procedimiento. </span></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><u><strong>COMPLETE el numeral 13).-</strong></u><span style=\"background-color:transparent; color:#000000\"><u> </u>De conformidad al Art. 18 numeral 36 de la Ley Notarial, la parte actora presente el contrato de arrendamiento legalmente inscrito en una de las Notar&iacute;as de este cant&oacute;n, conforme el agregado d&eacute;cimo quinto del COGEP y sustituido por el numeral 9 del Art&iacute;culo &Uacute;nico de la Ley sin n&uacute;mero publicada en el Registro Oficial n&uacute;mero 913-6S de fecha 30 de diciembre de 2016; en concordancia con el Art. 142 numeral 13 del COGEP. -</span></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>SEGUNDO: NOTIFICACIONES Y AUTORIZACI&Oacute;N.-</strong><span style=\"background-color:transparent; color:#000000\"> T&eacute;ngase en cuenta la autorizaci&oacute;n a su abogado defensor;&nbsp; as&iacute; como los lugares se&ntilde;alados para recibir notificaciones. </span><strong>NOTIF&Iacute;QUESE y C&Uacute;MPLASE.-</strong></span></span></p>",
+   "ProvidenciaTexto": "VISTOS: Mediante Resolución No. 0039-2014, de fecha 06 de marzo de 2014, el Consejo de la Judicatura, crea la Unidad Judicial Civil con sede en el cantón Ambato, provincia de Tungurahua, el Art. 5 de la mencionada resolución, establece que los jueces que conformaban los ex juzgados, pasarán a forma parte de la Unidad, razón por la cual se ha extendido la Acción de Personal No. 1571-DNRH-KP, en la cual el suscrito doctor Marcelo Alejandro López Zea, he sido designado Juez de la Unidad Judicial Civil en este cantón Ambato; bajo las facultades asumidas, avoco conocimiento de la presente causa en legal y debida forma, en lo principal se dispone:\nPRIMERO: La demanda planteada por el SR. RAUL ENRIQUE SALGADO SALTOS por mandato del Artículo 146 del Código Orgánico General de Procesos, en el término de cinco días (Registro Oficial No. 517 de fecha 26 de junio del 2019, Reformas al Código Orgánico General de Procesos), aclare y complete su demanda, bajo prevenciones de Ley, en los siguientes términos:\nDando cumplimiento a lo que dispone el artículo 142 del Código Orgánico General de Procesos, COMPLETE:\nCOMPLETE el numeral 10).- La cuantía del proceso cuando sea necesaria para determinar el procedimiento.\nCOMPLETE el numeral 13).- De conformidad al Art. 18 numeral 36 de la Ley Notarial, la parte actora presente el contrato de arrendamiento legalmente inscrito en una de las Notarías de este cantón, conforme el agregado décimo quinto del COGEP y sustituido por el numeral 9 del Artículo Único de la Ley sin número publicada en el Registro Oficial número 913-6S de fecha 30 de diciembre de 2016; en concordancia con el Art. 142 numeral 13 del COGEP. -\nSEGUNDO: NOTIFICACIONES Y AUTORIZACIÓN.- Téngase en cuenta la autorización a su abogado defensor; así como los lugares señalados para recibir notificaciones. NOTIFÍQUESE y CÚMPLASE.-"
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "18334202408461",
+   "IdProvidencia": "223658001",
+   "FechaProvidencia": "2025-01-08 08:21:52.067",
+   "HoraProvidencia": "2025-01-08 08:21:52.067",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "18334",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "diana.nunez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27041281",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>CAUSA No. 18334-2024-08461</strong></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><span style=\"background-color:transparent; color:#000000\"><strong>VISTOS: </strong>Revisado el expediente y el sistema satje&nbsp; en lo principal&nbsp; se dispone: </span></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>PRIMERO: IDENTIFICACI&Oacute;N DE LAS PARTES: </strong><span style=\"background-color:transparent; color:#000000\">Comparece como accionante el </span><strong>SR. RAUL ENRIQUE SALGADO SALTOS </strong><span style=\"background-color:transparent; color:#000000\">&nbsp;en contra de la&nbsp; se&ntilde;ora </span><strong>ERIKA CRISTINA&nbsp; CHAGLLA MORALES </strong></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>SEGUNDO: ENUNCIACI&Oacute;N RESUMIDA DE LOS ANTECEDENTES DE HECHO: </strong><span style=\"background-color:transparent; color:#000000\">El actor presenta su demanda en procedimiento ejecutivo y en la narraci&oacute;n de los hechos se indica lo siguiente: </span></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><em>&ldquo;</em><em>Los fundamentos de hecho son los siguientes:</em></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><em>1.- Soy propietario de un bien inmueble situado en las calles Juan Benigno Vela y Quito, del cant&oacute;n Ambato, provincia de Tungurahua.</em></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><em>2.- En el primer piso del inmueble existe un local o almac&eacute;n el mismo que el 14 de Noviembre del 2023 le di en arriendo a favor de ERIKA CRISTINA CHAGLLA MORALES para que sea destinado para la comercializaci&oacute;n de ropa.</em></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><em>3.- El plazo de duraci&oacute;n del contrato, por tratarse de una renovaci&oacute;n, fue de un a&ntilde;o ha contarse desde el 14 de noviembre del 2023.</em></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><em>4.- El canon arrendaticio pactado fue de DOSCIENTOS CINCUENTA DOLARES AMERICANOS ($250) m&aacute;s IVA, que deb&iacute;a pagar la arrendataria por adelantado, los cinco primeros dias de cada mes a partir del 1 de diciembre del 2023</em></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><em>5.- El &uacute;ltimo canon arrendaticio cancelado por la inquilina corresponde al mes de julio del 2024, como asi consta en la factura electr&oacute;nica emitida por el compareciente el 08-10-2024, con el No. 001-100-000000066.</em></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><em>6.- La inquilina ERIKA CRISTINA CHAGLLA MORALES me adeuda el pago de los c&aacute;nones de arrendamiento correspondientes a los meses de agosto, septiembre y octubre del 2024, vale decir me adeuda m&aacute;s de dos pensiones locativas mensuales seguidas.-</em></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><em>7.- La inquilina hasta la presente fecha se encuentra ocupando y usando el bien materia del arrendamiento.-</em><em>&rdquo;</em></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>TERCERO: MOTIVACI&Oacute;N DE LA DECISI&Oacute;N:</strong><span style=\"background-color:transparent; color:#000000\"> El Art&iacute;culo 76 numeral 1 de la Constituci&oacute;n de la Rep&uacute;blica del Ecuador, manifiesta que, corresponde a los jueces garantizar el cumplimiento de las normas y los derechos de las partes, respetando la Constituci&oacute;n y la existencia de normas jur&iacute;dicas previas, claras, p&uacute;blicas a fin de observar el derecho a la seguridad jur&iacute;dica prevista en el art&iacute;culo 82 ib&iacute;dem, raz&oacute;n por la cual este juzgador ha ordenado que el accionante, previamente a calificar su demanda, cumpla con los requisitos establecidos en el art. 142 del C&oacute;digo Org&aacute;nico General de Procesos, especific&aacute;ndole los numerales que faltaban cumplir, y record&aacute;ndole&nbsp; que de conformidad al segundo inciso del art&iacute;culo 146 del C&oacute;digo Org&aacute;nico General del Procesos - COGEP, que establece: &ldquo;&hellip;Si la demanda no cumple con los requisitos previstos en este C&oacute;digo, la o el juzgador dispondr&aacute; que la o el actor la complete o aclare en el t&eacute;rmino de cinco d&iacute;as, si no lo hace, ordenar&aacute; el archivo y la devoluci&oacute;n de los documentos adjuntados a ella, sin necesidad de dejar copias&hellip;.&rdquo;, </span><u>es decir se le ha concedido al accionante el t&eacute;rmino de cinco d&iacute;as para que cumpla con lo dispuesto en providencia de fecha 05 de diciembre&nbsp; de 2024 debiendo cumplir hasta el d&iacute;a 12&nbsp; de&nbsp; diciembre de 2024, sin embargo revisado el sistema SATJE, no &nbsp; constan escritos presentados por el actor en esta causa </u></span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>CUARTO: DECISI&Oacute;N ADOPTADA: 4.1</strong><span style=\"background-color:transparent; color:#000000\">.- Con la descripci&oacute;n y antecedentes expuestos, al amparo de lo dispuesto en los art&iacute;culos 90 y 146 inciso segundo del C&oacute;digo Org&aacute;nico General de Procesos, el Juez actuante ordena el </span><strong>ARCHIVO DE LA PRESENTE CAUSA</strong><span style=\"background-color:transparent; color:#000000\">, y la devoluci&oacute;n de toda la documentaci&oacute;n aparejada a la demanda, debiendo dejar copias simples en autos, para los estad&iacute;sticos institucionales. Diligencia a realizarse </span><u>el <strong>d&iacute;a 17 de Enero de 2025 a las 11h10</strong> </u><span style=\"background-color:transparent; color:#000000\">en el tercer piso de la torre dos del Complejo Judicial de Ambato. &nbsp; </span><strong>4.2.-</strong><span style=\"background-color:transparent; color:#000000\"> El actuario del despacho cumpla con las formalidades y acta de entrega-recepci&oacute;n de los documentos adjuntos a la demanda, debiendo entregarse al actor o persona legalmente autorizada a retirarlos.-&nbsp; </span><strong>NOTIF&Iacute;QUESE Y C&Uacute;MPLASE.-</strong></span></span></p>  <p style=\"text-align:justify\">&nbsp;</p>",
+   "ProvidenciaTexto": "CAUSA No. 18334-2024-08461\nVISTOS: Revisado el expediente y el sistema satje en lo principal se dispone:\nPRIMERO: IDENTIFICACIÓN DE LAS PARTES: Comparece como accionante el SR. RAUL ENRIQUE SALGADO SALTOS en contra de la señora ERIKA CRISTINA CHAGLLA MORALES\nSEGUNDO: ENUNCIACIÓN RESUMIDA DE LOS ANTECEDENTES DE HECHO: El actor presenta su demanda en procedimiento ejecutivo y en la narración de los hechos se indica lo siguiente:\n“Los fundamentos de hecho son los siguientes:\n1.- Soy propietario de un bien inmueble situado en las calles Juan Benigno Vela y Quito, del cantón Ambato, provincia de Tungurahua.\n2.- En el primer piso del inmueble existe un local o almacén el mismo que el 14 de Noviembre del 2023 le di en arriendo a favor de ERIKA CRISTINA CHAGLLA MORALES para que sea destinado para la comercialización de ropa.\n3.- El plazo de duración del contrato, por tratarse de una renovación, fue de un año ha contarse desde el 14 de noviembre del 2023.\n4.- El canon arrendaticio pactado fue de DOSCIENTOS CINCUENTA DOLARES AMERICANOS ($250) más IVA, que debía pagar la arrendataria por adelantado, los cinco primeros dias de cada mes a partir del 1 de diciembre del 2023\n5.- El último canon arrendaticio cancelado por la inquilina corresponde al mes de julio del 2024, como asi consta en la factura electrónica emitida por el compareciente el 08-10-2024, con el No. 001-100-000000066.\n6.- La inquilina ERIKA CRISTINA CHAGLLA MORALES me adeuda el pago de los cánones de arrendamiento correspondientes a los meses de agosto, septiembre y octubre del 2024, vale decir me adeuda más de dos pensiones locativas mensuales seguidas.-\n7.- La inquilina hasta la presente fecha se encuentra ocupando y usando el bien materia del arrendamiento.-”\nTERCERO: MOTIVACIÓN DE LA DECISIÓN: El Artículo 76 numeral 1 de la Constitución de la República del Ecuador, manifiesta que, corresponde a los jueces garantizar el cumplimiento de las normas y los derechos de las partes, respetando la Constitución y la existencia de normas jurídicas previas, claras, públicas a fin de observar el derecho a la seguridad jurídica prevista en el artículo 82 ibídem, razón por la cual este juzgador ha ordenado que el accionante, previamente a calificar su demanda, cumpla con los requisitos establecidos en el art. 142 del Código Orgánico General de Procesos, especificándole los numerales que faltaban cumplir, y recordándole que de conformidad al segundo inciso del artículo 146 del Código Orgánico General del Procesos - COGEP, que establece: “…Si la demanda no cumple con los requisitos previstos en este Código, la o el juzgador dispondrá que la o el actor la complete o aclare en el término de cinco días, si no lo hace, ordenará el archivo y la devolución de los documentos adjuntados a ella, sin necesidad de dejar copias….”, es decir se le ha concedido al accionante el término de cinco días para que cumpla con lo dispuesto en providencia de fecha 05 de diciembre de 2024 debiendo cumplir hasta el día 12 de diciembre de 2024, sin embargo revisado el sistema SATJE, no constan escritos presentados por el actor en esta causa\nCUARTO: DECISIÓN ADOPTADA: 4.1.- Con la descripción y antecedentes expuestos, al amparo de lo dispuesto en los artículos 90 y 146 inciso segundo del Código Orgánico General de Procesos, el Juez actuante ordena el ARCHIVO DE LA PRESENTE CAUSA, y la devolución de toda la documentación aparejada a la demanda, debiendo dejar copias simples en autos, para los estadísticos institucionales. Diligencia a realizarse el día 17 de Enero de 2025 a las 11h10 en el tercer piso de la torre dos del Complejo Judicial de Ambato. 4.2.- El actuario del despacho cumpla con las formalidades y acta de entrega-recepción de los documentos adjuntos a la demanda, debiendo entregarse al actor o persona legalmente autorizada a retirarlos.- NOTIFÍQUESE Y CÚMPLASE.-"
+  },
+  {
+   "Secuencia": "4",
+   "IdJuicio": "18334202408461",
+   "IdProvidencia": "224211867",
+   "FechaProvidencia": "2025-01-20 16:27:35.220",
+   "HoraProvidencia": "2025-01-20 16:27:35.220",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "18334",
+   "NombreProvidencia": "ATENDER PETICION",
+   "Login": "diana.nunez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-bd40d630-aa43-4228-b46d-c46e0febfe37",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27041281",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"font-family:Tahoma,Geneva,sans-serif\"><strong>VISTOS:</strong><span style=\"color:#000000\"> Incorp&oacute;rese a los autos el escrito &nbsp; presentado por la parte actora </span><strong>SR. RAUL SALGADO SALTOS, </strong><span style=\"color:#000000\">dejando copias en autos confi&eacute;rase el desglose solicitado a la persona autorizada por la parte actora quien deber&aacute; comparecer a esta Unidad Judicial el d&iacute;a </span><strong><u>31&nbsp; de Enero&nbsp; del 2025 a las 10H00 cero minutos,</u> </strong><span style=\"color:#000000\">portando sus documentos de identidad.&nbsp; Diligencia a realizarse en el tercer piso de la Torre dos del Complejo Judicial de Ambato. </span><strong>NOTIF&Iacute;QUESE y C&Uacute;MPLASE.-</strong></span></span></p>",
+   "ProvidenciaTexto": "VISTOS: Incorpórese a los autos el escrito presentado por la parte actora SR. RAUL SALGADO SALTOS, dejando copias en autos confiérase el desglose solicitado a la persona autorizada por la parte actora quien deberá comparecer a esta Unidad Judicial el día 31 de Enero del 2025 a las 10H00 cero minutos, portando sus documentos de identidad. Diligencia a realizarse en el tercer piso de la Torre dos del Complejo Judicial de Ambato. NOTIFÍQUESE y CÚMPLASE.-"
+  },
+  {
+   "Secuencia": "5",
+   "IdJuicio": "18334202408461",
+   "IdProvidencia": "224763872",
+   "FechaProvidencia": "2025-01-31 12:37:30.653",
+   "HoraProvidencia": "2025-01-31 12:37:30.653",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "18334",
+   "NombreProvidencia": "DESGLOSE DE DOCUMENTOS",
+   "Login": "diana.nunez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-98137c79-15fe-439d-9025-e32f425854c2",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27041281",
+   "Providencia": "<p>&nbsp;</p>  <p style=\"text-align:justify\"><u>Causa No. 18334- 2024-08461</u></p>  <p style=\"text-align:justify\"><u>RAZ&Oacute;N:</u> <span style=\"background-color:transparent; color:#000000; font-family:'Bookman Old Style',serif; font-size:12pt\">Siento como tal que el d&iacute;a 31 de Enero&nbsp; del 2025&nbsp; comparece el &nbsp; &nbsp; DR. ACOSTA&nbsp; ALVAREZ IVAN MARCELO con c&eacute;dula de ciudadan&iacute;a No.1801857861 quien retira&nbsp; UN CONTRATO DE ARRENDAMIENTO, CERTIFICADO DE INSCRIPCI&Oacute;N y dem&aacute;s documentaci&oacute;n que obra de fojas&nbsp; 1 a la 6 de autos de la cual se dejan copias en el expediente, para constancia firma conjuntamente con la se&ntilde;ora secretaria. Certifico: Ambato,&nbsp; 31&nbsp; de Enero de 2025.&nbsp;</span></p>  <p><br /> &nbsp;</p>  <p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:'Bookman Old Style',serif; font-size:12pt\">&nbsp;</span></p>  <p style=\"text-align:center\">ABG. DIANA ALEXANDRA N&Uacute;&Ntilde;EZ SOL&Iacute;S</p>  <p style=\"text-align:center\">SECRETARIA&nbsp; DE LA UNIDAD JUDICIAL</p>  <p style=\"text-align:center\">CIVIL DEL CANT&Oacute;N AMBATO</p>  <p><br /> &nbsp;</p>  <p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">&nbsp;NOMBRE&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;.</span></p>  <p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">C&Eacute;DULA ...&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;..</span></p>  <p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">&nbsp;FIRMA&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;.</span></p>  <p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">FECHA&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;&hellip;.</span></p>  <p style=\"text-align:justify\">&nbsp;</p>",
+   "ProvidenciaTexto": "Causa No. 18334- 2024-08461\nRAZÓN: Siento como tal que el día 31 de Enero del 2025 comparece el DR. ACOSTA ALVAREZ IVAN MARCELO con cédula de ciudadanía No.1801857861 quien retira UN CONTRATO DE ARRENDAMIENTO, CERTIFICADO DE INSCRIPCIÓN y demás documentación que obra de fojas 1 a la 6 de autos de la cual se dejan copias en el expediente, para constancia firma conjuntamente con la señora secretaria. Certifico: Ambato, 31 de Enero de 2025.\n\nABG. DIANA ALEXANDRA NÚÑEZ SOLÍS\nSECRETARIA DE LA UNIDAD JUDICIAL\nCIVIL DEL CANTÓN AMBATO\n\nNOMBRE………………………………………….\nCÉDULA ...…………………………………………..\nFIRMA…………………………………………….\nFECHA……………………………………………."
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

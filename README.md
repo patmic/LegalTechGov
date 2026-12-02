@@ -46,7 +46,8 @@ LegalTechGov/
 ├── docker-compose.yml               # Servicio "maltg" (puerto 8080) y volúmenes montados
 ├── ARCHITECTURE_PROPOSAL.md         # Análisis C4 y propuesta de capas (monolito modular)
 ├── backend/
-│   ├── main.py                      # API FastAPI (3 886 líneas, 70 endpoints)
+│   ├── main.py                      # API FastAPI (72 endpoints; ver conteo por tag abajo)
+│   ├── xai/                         # Componente XAI: hub + adaptador API + frontera V1-V3 (XAI_ARCHITECTURE.md)
 │   ├── requirements.txt             # fastapi 0.111, uvicorn 0.29, python-multipart, pypdf
 │   └── Dockerfile                   # python:3.12-slim + Node 20 (uipro-cli) + dependencias
 ├── frontend/
@@ -75,10 +76,11 @@ LegalTechGov/
 │   │   ├── MALTG_architecture.json  # Arquitectura MALTG (JSON-LD)
 │   │   ├── COGEP_ontology.owl       # Ontología COGEP generada desde la KB
 │   │   ├── cogep_kb.json            # Base de conocimiento COGEP (16 actos, 11 reglas, umbrales)
+│   │   ├── encuadre/                # Encuadre jurídico declarativo (.md) del componente XAI
 │   │   ├── competency_questions.json, rubrica_dimensiones.json, pesos_ahp.json
 │   │   ├── adaptativo_config.json, feriados_judiciales.json, salud_global_cache.json
 │   │   ├── bitacora.json            # Bitácora append-only hash-encadenada
-│   │   ├── LegalCase/               # 47 causas en JSON (797 actuaciones) + 2 archivos PDF/XLSX
+│   │   ├── LegalCase/               # 71 causas en JSON (926 actuaciones); 129 con texto de providencia
 │   │   ├── gold/                    # gold_standard.json (55 anotaciones), eval_report.json, GUIA_ANOTACION.md
 │   │   └── law/                     # COGEP consolidado (PDF)
 │   ├── workflow/                    # → /workflow: COGEP.json (82 procedimientos BPMN) y PDF del SUMARIO
@@ -240,6 +242,7 @@ Muestra el procedimiento como diagrama BPMN, superpone la trayectoria de una cau
 | Frontend: página | `frontend/pages/workflow.html` | Lienzo SVG, barra de herramientas, paneles de salud, análisis de PDF, tira tecnológica, modal de actividad y chat |
 | Frontend: lógica | `frontend/assets/js/tab-workflow.js` (916 líneas) | Render del diagrama, zoom, selección de procedimiento y causa, animación de la traza y paneles |
 | Standalone | `frontend/flujo_procesal_alertas.html` | Alertas de plazo en vivo; autocontenida y fuera del menú |
+| Backend: XAI | `backend/xai/` + `/data/encuadre/*.md` | Proponente LLM (API) acotado por la frontera ontológica V1-V3; ver `XAI_ARCHITECTURE.md` |
 
 ### Endpoints
 
@@ -248,6 +251,7 @@ Muestra el procedimiento como diagrama BPMN, superpone la trayectoria de una cau
 - `GET /api/expedientes` y `GET /api/expediente?file=`: lista las causas y devuelve sus actuaciones ordenadas (`pasos`, `nodeRefs`, `flujo`).
 - `GET /api/cogep/juicio?file=`: resultado del motor de reglas (`salud`, `resultados`, `node_alerts`).
 - `GET /api/ledger?file=` y `GET /api/opendata?file=`: cadena de integridad y exportación abierta.
+- Componente XAI · Frontera Ontológica: `GET /api/xai/estado`, `GET /api/xai/diagnostico`, `POST /api/xai/clasificar`, `POST /api/xai/clasificar-actuacion`, `POST /api/xai/analisis-procesal`, `GET /api/xai/razonador-juridico` y `POST /api/xai/providencia-siguiente` (detalle en `XAI_ARCHITECTURE.md`).
 
 ### Flujo de datos
 
@@ -290,8 +294,8 @@ https://github.com/patmic/LegalTechGov.git
 
 ## Estado del proyecto (noviembre 2026)
 
-- **Versión commiteada:** `df02605` (17 sep 2026), rama `main`.
-- **Cambios sin commit:** datos regenerados (`MALTG_ontology.json`, `MALTG_ontologyInfo.json`, `bitacora.json`, `salud_global_cache.json`, `SDT_CJ.json`) y 6 corridas de captura Digital Shadow nuevas (oct–nov 2026).
+- **Último commit:** "Borrador enviado a la UPS" (16 nov 2026), rama `main`.
+- **Sin versionar:** `papers/` (8 PDFs) y 6 corridas de captura Digital Shadow nuevas (oct–nov 2026).
 - **Validación contra gold standard:** 55 anotaciones, exactitud de mapeo 0.855, F1 macro 0.621. Varias clases tienen pocas muestras, así que sus métricas son inestables.
 - **Pendiente:** separar `backend/main.py` en módulos internos, según `ARCHITECTURE_PROPOSAL.md`.
 - **Inconsistencia de versión:** la etiqueta de `docker-compose.yml` dice `2.5.0` y `/api/health` responde `3.0.0`.

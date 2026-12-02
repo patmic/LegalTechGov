@@ -1,0 +1,117 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "17230202432405",
+ "cabecera": {
+  "Juicio": "17230202432405",
+  "IdMovimientoJuicioIncidente": "27036531",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-27 14:16:57.877",
+  "IdJudicatura": "17230",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "17230202432405",
+   "IdMovimientoJuicioIncidente": "27036531",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-27 14:16:57.877",
+   "IdJudicatura": "17230",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 4,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "17230202432405",
+   "IdProvidencia": "223052846",
+   "FechaProvidencia": "2024-12-13 11:14:51.757",
+   "HoraProvidencia": "2024-12-13 11:14:51.757",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "17230",
+   "NombreProvidencia": "RAZON",
+   "Login": "gabriela.hidalgo",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27036531",
+   "Providencia": "<p style=\"text-align:justify\"><br /> <span style=\"background-color:white\">RAZON: Siento como tal y para lo fines legales pertinentes, que recibo del funcionario responsable, en la secretaria de la Unidad Judicial Civil- Cogep, con sede en la Parroquia I&ntilde;aquito del Distrito Metropolitano de Quito, Provincia de Pichincha la causa signada con el No.17230-2024-32405 (Sumario) con&nbsp; documentos adjuntos, hoja de sorteos, el mismo que se pone en conocimiento del se&ntilde;or Juez, para el tr&aacute;mite correspondiente.-Se deja constancia que la causa es tramitada por el abogado Freddy Yamunaqu&eacute;, quien ejercen las funciones de ayudante judicial; para que, en adelante, en caso de ser necesario agregue casilleros judiciales, casillas electr&oacute;nicas, correos electr&oacute;nicos, maneje folios y organice anexos; hecho lo cual, continu&eacute; con su tramitaci&oacute;n - Certifico.-</span></p>",
+   "ProvidenciaTexto": "RAZON: Siento como tal y para lo fines legales pertinentes, que recibo del funcionario responsable, en la secretaria de la Unidad Judicial Civil- Cogep, con sede en la Parroquia Iñaquito del Distrito Metropolitano de Quito, Provincia de Pichincha la causa signada con el No.17230-2024-32405 (Sumario) con documentos adjuntos, hoja de sorteos, el mismo que se pone en conocimiento del señor Juez, para el trámite correspondiente.-Se deja constancia que la causa es tramitada por el abogado Freddy Yamunaqué, quien ejercen las funciones de ayudante judicial; para que, en adelante, en caso de ser necesario agregue casilleros judiciales, casillas electrónicas, correos electrónicos, maneje folios y organice anexos; hecho lo cual, continué con su tramitación - Certifico.-"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "17230202432405",
+   "IdProvidencia": "223219249",
+   "FechaProvidencia": "2024-12-18 15:09:29.090",
+   "HoraProvidencia": "2024-12-18 15:09:29.090",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "17230",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "freddy.yamunaque",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27036531",
+   "Providencia": "<p style=\"text-align:justify\"><strong>VISTOS</strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">: Avoco conocimiento en la presente causa, en mi calidad de Juez de la Unidad Judicial Civil con sede en la parroquia I&ntilde;aquito, mediante Acci&oacute;n de personal No. 05087-DP17-2020-VS, desde el 12 de noviembre del 2020 y del sorteo de Ley en la oficina correspondiente, puesta en mi despacho en la presente fecha. De conformidad con lo dispuesto en el art&iacute;culo 9 del C&oacute;digo Org&aacute;nico General de Procesos&nbsp; COGEP., se considera: Previo a proveer lo que en derecho corresponda, la parte actora, &nbsp;ACLARE Y COMPLETE&nbsp;su demanda, conforme lo determina en el art&iacute;culo 142&nbsp; numerales 2, 5, 6, 7, 9, 13 y Art. 143, numeral 7 del C&oacute;digo Org&aacute;nico General de Procesos. Por lo expuesto, previo a admitir la demanda a tr&aacute;mite, de acuerdo a lo establecido en el art&iacute;culo 146 inciso segundo reformado por la Ley Org&aacute;nica Reformatoria del C&oacute;digo Org&aacute;nico General de Procesos publicada en el Registro Oficial 517 de fecha 26 de junio de 2019 se dispone que la accionante dentro del t&eacute;rmino de cinco d&iacute;as la complete espec&iacute;ficamente en los siguientes requisitos:2. Los nombres y apellidos completos, n&uacute;mero de c&eacute;dula de identidad o ciudadan&iacute;a, pasaporte, estado civil, edad, profesi&oacute;n u ocupaci&oacute;n, direcci&oacute;n domiciliaria y electr&oacute;nica de la o del actor, casillero judicial o electr&oacute;nico de su defensora o defensor p&uacute;blico o privado. 5.- La narraci&oacute;n de los hechos detallados y pormenorizados que sirven de fundamento a las pretensiones, debidamente clasificados y numerados (en relaci&oacute;n a este numeral, la parte actora aclare y complete la narraci&oacute;n de los hechos con especificaci&oacute;n de cada uno de los c&aacute;nones de arriendo impagos por parte del demandado, lo cual debe tener relaci&oacute;n a los documentos adjuntos a la demanda, debidamente numerados e individualizados) 6.- Los fundamentos de derecho que justifican el ejercicio de la acci&oacute;n, expuestos con claridad y precisi&oacute;n. (En relaci&oacute;n a este numeral la parte actora complete los fundamentos de derecho adjetivos y sustantivos en relaci&oacute;n a la naturaleza de la causa) 7. El anuncio de los medios de prueba que se ofrece para acreditar los hechos. Se acompa&ntilde;ar&aacute;n la n&oacute;mina de testigos con indicaci&oacute;n de los hechos sobre los cuales declarar&aacute;n&hellip; (en relaci&oacute;n a este numeral l aparte actora determine los hechos sobre los que versar&aacute; la Declaraci&oacute;n de Parte), 9.- La pretensi&oacute;n clara y precisa que se exige (La parte actora aclare el valor de las pensiones locativas adeudadas para la presentaci&oacute;n de la demanda) 13.- Los dem&aacute;s requisitos que las leyes de la materia determinen para cada caso. (en relaci&oacute;n a este requisito, la parte actora presente el&nbsp;</span><strong>original</strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">&nbsp;del certificado de fijaci&oacute;n del canon otorgado por la Oficina de Registro de Arrendamiento.) Art. 143, numeral 7 COGEP. Los dem&aacute;s documentos exigidos por la ley para cada caso (en relaci&oacute;n a este requisito, la parte actora presente el&nbsp;</span><strong>original</strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">&nbsp;del certificado de fijaci&oacute;n del canon otorgado por la Oficina de Registro de Arrendamiento.) bajo prevenciones de ley. Act&uacute;e en la presente causa la Dra. Gabriela Hidalgo, como secretaria titular. </span><em>Conforme lo determinado en el art&iacute;culo 66 del C&oacute;digo Org&aacute;nico General de Procesos &ndash; COGEP, todas las notificaciones en la presente causa se realizar&aacute;n &uacute;nicamente de forma electr&oacute;nica a los correos o casilleros electr&oacute;nicos que las partes han designado para el efecto.</em><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\"> </span><em>Al amparo del art&iacute;culo 14 de la Ley de Comercio Electr&oacute;nico, Firmas Electr&oacute;nicas y Mensajes de Datos, se indica que la firma electr&oacute;nica contenida en el presente auto tiene igual validez y genera los mismos efectos jur&iacute;dicos que la firma manuscrita; en consecuencia, no ser&aacute; necesario consignar la firma referida en la presente actuaci&oacute;n judicial.-</em><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\"> Act&uacute;a la Doctora Gabriela Hidalgo en&nbsp; calidad&nbsp; de&nbsp; Secretaria&nbsp; de&nbsp; esta&nbsp; Unidad&nbsp; Judicial&nbsp; Civil con sede en&nbsp; la parroquia de I&ntilde;aquito del Distrito Metropolitano de Quito.- </span><strong>C&Uacute;MPLASE Y NOTIF&Iacute;QUESE</strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">.</span></p>",
+   "ProvidenciaTexto": "VISTOS: Avoco conocimiento en la presente causa, en mi calidad de Juez de la Unidad Judicial Civil con sede en la parroquia Iñaquito, mediante Acción de personal No. 05087-DP17-2020-VS, desde el 12 de noviembre del 2020 y del sorteo de Ley en la oficina correspondiente, puesta en mi despacho en la presente fecha. De conformidad con lo dispuesto en el artículo 9 del Código Orgánico General de Procesos COGEP., se considera: Previo a proveer lo que en derecho corresponda, la parte actora, ACLARE Y COMPLETE su demanda, conforme lo determina en el artículo 142 numerales 2, 5, 6, 7, 9, 13 y Art. 143, numeral 7 del Código Orgánico General de Procesos. Por lo expuesto, previo a admitir la demanda a trámite, de acuerdo a lo establecido en el artículo 146 inciso segundo reformado por la Ley Orgánica Reformatoria del Código Orgánico General de Procesos publicada en el Registro Oficial 517 de fecha 26 de junio de 2019 se dispone que la accionante dentro del término de cinco días la complete específicamente en los siguientes requisitos:2. Los nombres y apellidos completos, número de cédula de identidad o ciudadanía, pasaporte, estado civil, edad, profesión u ocupación, dirección domiciliaria y electrónica de la o del actor, casillero judicial o electrónico de su defensora o defensor público o privado. 5.- La narración de los hechos detallados y pormenorizados que sirven de fundamento a las pretensiones, debidamente clasificados y numerados (en relación a este numeral, la parte actora aclare y complete la narración de los hechos con especificación de cada uno de los cánones de arriendo impagos por parte del demandado, lo cual debe tener relación a los documentos adjuntos a la demanda, debidamente numerados e individualizados) 6.- Los fundamentos de derecho que justifican el ejercicio de la acción, expuestos con claridad y precisión. (En relación a este numeral la parte actora complete los fundamentos de derecho adjetivos y sustantivos en relación a la naturaleza de la causa) 7. El anuncio de los medios de prueba que se ofrece para acreditar los hechos. Se acompañarán la nómina de testigos con indicación de los hechos sobre los cuales declararán… (en relación a este numeral l aparte actora determine los hechos sobre los que versará la Declaración de Parte), 9.- La pretensión clara y precisa que se exige (La parte actora aclare el valor de las pensiones locativas adeudadas para la presentación de la demanda) 13.- Los demás requisitos que las leyes de la materia determinen para cada caso. (en relación a este requisito, la parte actora presente el original del certificado de fijación del canon otorgado por la Oficina de Registro de Arrendamiento.) Art. 143, numeral 7 COGEP. Los demás documentos exigidos por la ley para cada caso (en relación a este requisito, la parte actora presente el original del certificado de fijación del canon otorgado por la Oficina de Registro de Arrendamiento.) bajo prevenciones de ley. Actúe en la presente causa la Dra. Gabriela Hidalgo, como secretaria titular. Conforme lo determinado en el artículo 66 del Código Orgánico General de Procesos – COGEP, todas las notificaciones en la presente causa se realizarán únicamente de forma electrónica a los correos o casilleros electrónicos que las partes han designado para el efecto. Al amparo del artículo 14 de la Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos, se indica que la firma electrónica contenida en el presente auto tiene igual validez y genera los mismos efectos jurídicos que la firma manuscrita; en consecuencia, no será necesario consignar la firma referida en la presente actuación judicial.- Actúa la Doctora Gabriela Hidalgo en calidad de Secretaria de esta Unidad Judicial Civil con sede en la parroquia de Iñaquito del Distrito Metropolitano de Quito.- CÚMPLASE Y NOTIFÍQUESE."
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "17230202432405",
+   "IdProvidencia": "224816902",
+   "FechaProvidencia": "2025-02-03 11:20:49.203",
+   "HoraProvidencia": "2025-02-03 11:20:49.203",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "17230",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "CRISTIAN.SILVA",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27036531",
+   "Providencia": "<p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\">VISTOS: Por cuanto la parte actora no ha dado cumplimiento a lo se&ntilde;alado en auto de inicio, es decir, no ha aclarado ni completado su demanda dentro del t&eacute;rmino concedido, y por cuanto los t&eacute;rminos establecidos en la&nbsp; Ley son improrrogables conforme el Art. 75 Ib&iacute;dem; en tal virtud, de conformidad al&nbsp; inciso segundo del Art. 146 del C&oacute;digo Org&aacute;nico General de Procesos (COGEP), se dispone el ARCHIVO de la presente demanda y en consecuencia, sin necesidad de dejar copias en autos, previo el correspondiente recibo, devu&eacute;lvase los documentos adjuntos a la demanda. Incorp&oacute;rese al proceso el escrito presentado por la parte actora, mediante el cual brinda la autorizaci&oacute;n para el retiro de documentos, autorizaci&oacute;n que se toma en cuenta bajo estricta responsabilidad de la parte actora.-&nbsp; <strong>NOTIF&Iacute;QUESE Y ARCH&Iacute;VESE.-</strong></p>  <p style=\"margin-left:0cm; margin-right:0cm\">&nbsp;</p>  <p style=\"margin-left:0cm; margin-right:0cm\">&nbsp;</p>  <p style=\"margin-left:0cm; margin-right:0cm\">&nbsp;</p>  <p style=\"margin-left:0cm; margin-right:0cm\">&nbsp;</p>  <p style=\"margin-left:0cm; margin-right:0cm\">&nbsp;</p>",
+   "ProvidenciaTexto": "VISTOS: Por cuanto la parte actora no ha dado cumplimiento a lo señalado en auto de inicio, es decir, no ha aclarado ni completado su demanda dentro del término concedido, y por cuanto los términos establecidos en la Ley son improrrogables conforme el Art. 75 Ibídem; en tal virtud, de conformidad al inciso segundo del Art. 146 del Código Orgánico General de Procesos (COGEP), se dispone el ARCHIVO de la presente demanda y en consecuencia, sin necesidad de dejar copias en autos, previo el correspondiente recibo, devuélvase los documentos adjuntos a la demanda. Incorpórese al proceso el escrito presentado por la parte actora, mediante el cual brinda la autorización para el retiro de documentos, autorización que se toma en cuenta bajo estricta responsabilidad de la parte actora.- NOTIFÍQUESE Y ARCHÍVESE.-"
+  },
+  {
+   "Secuencia": "4",
+   "IdJuicio": "17230202432405",
+   "IdProvidencia": "227012228",
+   "FechaProvidencia": "2025-03-27 15:03:18.237",
+   "HoraProvidencia": "2025-03-27 15:03:18.237",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "17230",
+   "NombreProvidencia": "DESGLOSE DE DOCUMENTOS",
+   "Login": "gabriela.hidalgo",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-98137c79-15fe-439d-9025-e32f425854c2",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27036531",
+   "Providencia": "<p style=\"text-align:justify\">Raz&oacute;n: Siento por tal que procedo con el desglose de los documentos adjuntos a la demanda que constan de fojas&nbsp; 1 a la 9 a la Srta. Angie Nadine Naranjo Rocha, con CI: 175815837-0, conforme esta ordenado.- CERTIFICO</p>",
+   "ProvidenciaTexto": "Razón: Siento por tal que procedo con el desglose de los documentos adjuntos a la demanda que constan de fojas 1 a la 9 a la Srta. Angie Nadine Naranjo Rocha, con CI: 175815837-0, conforme esta ordenado.- CERTIFICO"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

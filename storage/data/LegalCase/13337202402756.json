@@ -1,0 +1,117 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "13337202402756",
+ "cabecera": {
+  "Juicio": "13337202402756",
+  "IdMovimientoJuicioIncidente": "27047265",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-29 13:46:49.753",
+  "IdJudicatura": "13337",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "13337202402756",
+   "IdMovimientoJuicioIncidente": "27047265",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-29 13:46:49.753",
+   "IdJudicatura": "13337",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 4,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "13337202402756",
+   "IdProvidencia": "222797679",
+   "FechaProvidencia": "2024-12-09 11:09:27.293",
+   "HoraProvidencia": "2024-12-09 11:09:27.293",
+   "TipoProvidencia": "ACTA",
+   "IdJudicatura": "13337",
+   "NombreProvidencia": "ACTA GENERAL",
+   "Login": "mariana.moreirac",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-5e12595c-7708-4bbf-ae54-009b988387b3",
+   "IdTipoActividad": "2",
+   "IdMovimientoJuicioIncidente": "27047265",
+   "Providencia": "<p style=\"margin-left:0cm; margin-right:0cm; text-align:center\"><strong><span style=\"background-color:white\">Juicio No. 13337-2024-02756</span></strong></p>  <p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><span style=\"background-color:white\">Pongo a su conocimiento que con fecha 2 de diciembre del 2024, recibo del Gestor de Archivo Sr. BAIRON ANDRES ALCIVAR MU&Ntilde;OZ, la presente&nbsp;<strong>DEMANDA DE PROCEDIMIENTO&nbsp;SUMARIO No. 13337-2024-02756&nbsp;</strong>en la que se anexa lo siguiente: (3) Certificado de Solvencia con Ficha Registral # 75374; (11) Informe Pericial; (1) Certificaci&oacute;n del GAD-Manta; (1) Comprobante de Pago; (7) Copia de Testimonio de Escritura; (3) Copias de Cedulas de Ciudadan&iacute;a de los Testigos; (1) copia de la cedula de ciudadan&iacute;a de la parte actora; y, original de la demanda. LO CERTIFICO: </span></p>  <p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\"><span style=\"background-color:white\">Manta, 9 de diciembre del 2024.</span></p>",
+   "ProvidenciaTexto": "Juicio No. 13337-2024-02756\nPongo a su conocimiento que con fecha 2 de diciembre del 2024, recibo del Gestor de Archivo Sr. BAIRON ANDRES ALCIVAR MUÑOZ, la presente DEMANDA DE PROCEDIMIENTO SUMARIO No. 13337-2024-02756 en la que se anexa lo siguiente: (3) Certificado de Solvencia con Ficha Registral # 75374; (11) Informe Pericial; (1) Certificación del GAD-Manta; (1) Comprobante de Pago; (7) Copia de Testimonio de Escritura; (3) Copias de Cedulas de Ciudadanía de los Testigos; (1) copia de la cedula de ciudadanía de la parte actora; y, original de la demanda. LO CERTIFICO:\nManta, 9 de diciembre del 2024."
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "13337202402756",
+   "IdProvidencia": "223115369",
+   "FechaProvidencia": "2024-12-16 11:30:41.087",
+   "HoraProvidencia": "2024-12-16 11:30:41.087",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "13337",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "luis.marquez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27047265",
+   "Providencia": "<p style=\"margin-left:0pt; margin-right:0pt; text-align:justify\"><strong><strong>VISTOS: </strong></strong>Avoco conocimiento de la presente causa en legal y debida forma. Revisada &eacute;sta, se observa que no cumple con los requisitos se&ntilde;alados en el art&iacute;culo 142 numeral 4 y 9&nbsp;del C&oacute;digo Org&aacute;nico General de Procesos (COGEP). Por lo expuesto, previo a admitir la demanda a tr&aacute;mite, de acuerdo a lo establecido en el art&iacute;culo 146 del COGEP, inciso segundo, se dispone que dentro del t&eacute;rmino de CINCO D&Iacute;AS, el accionante la aclare, espec&iacute;ficamente en los siguientes requisitos: En cuanto a la narraci&oacute;n de los hechos detallados y pormenorizados que sirven de fundamento a las pretensiones, debidamente clasificados y numerados;&nbsp;y, en lo referente a la pretensi&oacute;n clara y precisa de lo que exige, de manera que se d&eacute; cumplimiento a lo previsto en las normas antes indicadas, bajo prevenciones de ley. <strong>NOTIF&Iacute;QUESE Y C&Uacute;MPLASE.-</strong></p>",
+   "ProvidenciaTexto": "VISTOS: Avoco conocimiento de la presente causa en legal y debida forma. Revisada ésta, se observa que no cumple con los requisitos señalados en el artículo 142 numeral 4 y 9 del Código Orgánico General de Procesos (COGEP). Por lo expuesto, previo a admitir la demanda a trámite, de acuerdo a lo establecido en el artículo 146 del COGEP, inciso segundo, se dispone que dentro del término de CINCO DÍAS, el accionante la aclare, específicamente en los siguientes requisitos: En cuanto a la narración de los hechos detallados y pormenorizados que sirven de fundamento a las pretensiones, debidamente clasificados y numerados; y, en lo referente a la pretensión clara y precisa de lo que exige, de manera que se dé cumplimiento a lo previsto en las normas antes indicadas, bajo prevenciones de ley. NOTIFÍQUESE Y CÚMPLASE.-"
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "13337202402756",
+   "IdProvidencia": "224559088",
+   "FechaProvidencia": "2025-01-28 14:42:48.377",
+   "HoraProvidencia": "2025-01-28 14:42:48.377",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "13337",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "luis.marquez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27047265",
+   "Providencia": "<p style=\"margin-left:0pt; margin-right:0pt; text-align:justify\"><strong><strong>VISTOS: </strong></strong>En atenci&oacute;n a lo manifestado por el&nbsp;actor&nbsp;AUGUSTO ROMEO LOURIDO ZEA, en su escrito de fojas 35 y 36&nbsp;del proceso, y previo a proveer lo que fuere de ley, se hacen las siguientes consideraciones de orden legal: <strong><strong>1.-</strong></strong>&nbsp;Que, el art. 82 de la Constituci&oacute;n de la Republica, se&ntilde;ala: <span style=\"font-family:Times New Roman\">&ldquo;</span><em><em>[Derecho a la seguridad jur&iacute;dica].- El derecho a la seguridad jur&iacute;dica se fundamenta en el respeto a la Constituci&oacute;n y en la existencia de normas jur&iacute;dicas, previas, claras, publicas, y aplicadas por las autoridades competentes</em></em><span style=\"font-family:Times New Roman\">&rdquo;</span>. Y el art. 76, numeral 7, letra l) Ib&iacute;dem, [Garant&iacute;as b&aacute;sicas del derecho al debido proceso], dice: <span style=\"font-family:Times New Roman\">&ldquo;</span><em><em>Las resoluciones de los poderes p&uacute;blicos deber&aacute;n ser motivadas. No habr&aacute; motivaci&oacute;n, si en la resoluci&oacute;n no se enuncian las normas o principios jur&iacute;dicos en que se funda o no se explica la pertinencia de su aplicaci&oacute;n de la norma o principios jur&iacute;dicos en que se funda o no se explica la pertinencia de su aplicaci&oacute;n a los antecedentes de hecho establecidos en el proceso</em></em><span style=\"font-family:Times New Roman\">&rdquo;</span>. <strong><strong>2.-</strong></strong>&nbsp;Que, analizado el libelo de la demanda y el escrito de completaci&oacute;n a la misma, encontramos que el&nbsp;actor no ha dado cumplimiento con lo ordenado en providencia inmediata anterior dentro del t&eacute;rmino legal que ten&iacute;a para hacerlo, -en cuanto a la narraci&oacute;n de los hechos detallados y pormenorizados que sirven de fundamento a las pretensiones, debidamente clasificados y numerados; y, en lo referente a la pretensi&oacute;n clara y precisa de lo que exige-, en este aspecto, hay que considerar que, la acci&oacute;n de Demarcaci&oacute;n de Linderos, seg&uacute;n Absoluci&oacute;n de Consulta 0087-CPJC-P-2020, de la Corte Nacional de Justicia, se refiere: <em><em><span style=\"font-family:Times New Roman\">&ldquo;El juicio de linderos tiene por objeto determinar, t&eacute;cnicamente a trav&eacute;s de peritos y de acuerdo a los t&iacute;tulos de dominio los l&iacute;mites exactos entre dos propiedades colindantes, cuando los mismos se van a establecer por primera vez mediante la colocaci&oacute;n de cercados, mojones, hitos u otras se&ntilde;ales los linderos, as&iacute; como en caso de que aquellos hubieren desaparecido, se encuentren borrosos o fueren alterados. Por tanto, se trata de una controversia netamente civil&rdquo;</span></em></em>; y,&nbsp;en la especie, de la narraci&oacute;n de hechos de la presente demanda,&nbsp;no se encuentra descripci&oacute;n de una problem&aacute;tica respecto a linderos, si no que, se busca que el bien inmueble del que dice encontrarse en poseci&oacute;n&nbsp;el actor, se acrecente&nbsp;su cabida, por lo que entiende que no se ha dado cumplimiento a&nbsp;lo dispuesto en el auto que antecede; con lo que se incumple el mandato del art. 142&nbsp;numerales&nbsp;4 y 9&nbsp;del C&oacute;digo Org&aacute;nico General de Procesos; por lo tanto, atento a lo dispuesto en el art. 146 inciso 2&ordm; del COGEP, se ordena el archivo de la demanda y la devoluci&oacute;n de los documentos acompa&ntilde;ados a ella, sin necesidad de dejar copias. <strong><strong>NOTIF&Iacute;QUESE Y C&Uacute;MPLASE.-</strong></strong></p>",
+   "ProvidenciaTexto": "VISTOS: En atención a lo manifestado por el actor AUGUSTO ROMEO LOURIDO ZEA, en su escrito de fojas 35 y 36 del proceso, y previo a proveer lo que fuere de ley, se hacen las siguientes consideraciones de orden legal: 1.- Que, el art. 82 de la Constitución de la Republica, señala: “[Derecho a la seguridad jurídica].- El derecho a la seguridad jurídica se fundamenta en el respeto a la Constitución y en la existencia de normas jurídicas, previas, claras, publicas, y aplicadas por las autoridades competentes”. Y el art. 76, numeral 7, letra l) Ibídem, [Garantías básicas del derecho al debido proceso], dice: “Las resoluciones de los poderes públicos deberán ser motivadas. No habrá motivación, si en la resolución no se enuncian las normas o principios jurídicos en que se funda o no se explica la pertinencia de su aplicación de la norma o principios jurídicos en que se funda o no se explica la pertinencia de su aplicación a los antecedentes de hecho establecidos en el proceso”. 2.- Que, analizado el libelo de la demanda y el escrito de completación a la misma, encontramos que el actor no ha dado cumplimiento con lo ordenado en providencia inmediata anterior dentro del término legal que tenía para hacerlo, -en cuanto a la narración de los hechos detallados y pormenorizados que sirven de fundamento a las pretensiones, debidamente clasificados y numerados; y, en lo referente a la pretensión clara y precisa de lo que exige-, en este aspecto, hay que considerar que, la acción de Demarcación de Linderos, según Absolución de Consulta 0087-CPJC-P-2020, de la Corte Nacional de Justicia, se refiere: “El juicio de linderos tiene por objeto determinar, técnicamente a través de peritos y de acuerdo a los títulos de dominio los límites exactos entre dos propiedades colindantes, cuando los mismos se van a establecer por primera vez mediante la colocación de cercados, mojones, hitos u otras señales los linderos, así como en caso de que aquellos hubieren desaparecido, se encuentren borrosos o fueren alterados. Por tanto, se trata de una controversia netamente civil”; y, en la especie, de la narración de hechos de la presente demanda, no se encuentra descripción de una problemática respecto a linderos, si no que, se busca que el bien inmueble del que dice encontrarse en poseción el actor, se acrecente su cabida, por lo que entiende que no se ha dado cumplimiento a lo dispuesto en el auto que antecede; con lo que se incumple el mandato del art. 142 numerales 4 y 9 del Código Orgánico General de Procesos; por lo tanto, atento a lo dispuesto en el art. 146 inciso 2º del COGEP, se ordena el archivo de la demanda y la devolución de los documentos acompañados a ella, sin necesidad de dejar copias. NOTIFÍQUESE Y CÚMPLASE.-"
+  },
+  {
+   "Secuencia": "4",
+   "IdJuicio": "13337202402756",
+   "IdProvidencia": "228475318",
+   "FechaProvidencia": "2025-05-01 11:14:36.273",
+   "HoraProvidencia": "2025-05-01 11:14:36.273",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "13337",
+   "NombreProvidencia": "RAZON",
+   "Login": "mariana.moreirac",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27047265",
+   "Providencia": "<p style=\"text-align:center\"><span style=\"font-size:13pt\">JUICIO No. 13337-2024-02756</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">RAZ&Oacute;N</span><span style=\"font-size:13pt\">.- Dando cumplimiento a lo dispuesto en el AUTO de fecha: Manta, martes 28 de enero del 2025, a las 14h42 y que obra de fojas 38 del proceso, proced&iacute; a DEVOLVER los documentos adjuntados a la demanda que obran de la foja 1 a la 27 del expediente; las cuales se detallan de la siguiente manera: (3) Certificado de Solvencia con Ficha Registral # 75374; (11) Informe Pericial; (1) Certificaci&oacute;n del GAD-Manta; (1) Comprobante de Pago; (7) Copia de Testimonio de Escritura; (3) Copias de C&eacute;dulas de Ciudadan&iacute;a de los Testigos; (1) copia de la c&eacute;dula de ciudadan&iacute;a de la parte actora. </span><span style=\"font-size:13pt\">Documentos que sin necesidad de dejar copias son entregados</span><span style=\"font-size:13pt\"> al se&ntilde;or AUGUSTO ROMEO LOURIDO ZEA con c&eacute;dula de ciudadan&iacute;a No. 1301358063 en calidad de Parte Actora y quien firma al final de esta raz&oacute;n para constancia de lo recibido. </span><span style=\"font-size:13pt\">&nbsp;LO CERTIFICO</span><span style=\"font-size:13pt\">: Manta, 1 de mayo de 2025.</span></p>  <p><br /> <br /> <br /> &nbsp;</p>  <p style=\"text-align:center\"><strong>Se&ntilde;or </strong><span style=\"font-size:13pt\">AUGUSTO ROMEO LOURIDO ZEA</span></p>  <p style=\"text-align:center\"><span style=\"font-size:13pt\">C&eacute;dula de ciudadan&iacute;a No. 1301358063</span></p>",
+   "ProvidenciaTexto": "JUICIO No. 13337-2024-02756\nRAZÓN.- Dando cumplimiento a lo dispuesto en el AUTO de fecha: Manta, martes 28 de enero del 2025, a las 14h42 y que obra de fojas 38 del proceso, procedí a DEVOLVER los documentos adjuntados a la demanda que obran de la foja 1 a la 27 del expediente; las cuales se detallan de la siguiente manera: (3) Certificado de Solvencia con Ficha Registral # 75374; (11) Informe Pericial; (1) Certificación del GAD-Manta; (1) Comprobante de Pago; (7) Copia de Testimonio de Escritura; (3) Copias de Cédulas de Ciudadanía de los Testigos; (1) copia de la cédula de ciudadanía de la parte actora. Documentos que sin necesidad de dejar copias son entregados al señor AUGUSTO ROMEO LOURIDO ZEA con cédula de ciudadanía No. 1301358063 en calidad de Parte Actora y quien firma al final de esta razón para constancia de lo recibido. LO CERTIFICO: Manta, 1 de mayo de 2025.\n\nSeñor AUGUSTO ROMEO LOURIDO ZEA\nCédula de ciudadanía No. 1301358063"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

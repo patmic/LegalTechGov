@@ -72,7 +72,7 @@ window.addEventListener('DOMContentLoaded',()=>{ if(!window.vis){ const s=docume
 </style>
 <!-- Runtime compartido (header/nav, tema, animación de arranque) + lógica propia de esta página -->
 <script src="../assets/js/core.js?v=20260917g" defer></script>
-<script src="../assets/js/tab-workflow.js?v=20260917g" defer></script>
+<script src="../assets/js/tab-workflow.js?v=20261117d" defer></script>
 </head>
 <body data-page="workflow">
 
@@ -165,7 +165,7 @@ window.addEventListener('DOMContentLoaded',()=>{ if(!window.vis){ const s=docume
   <!-- ── SALUD DEL JUICIO — dashboard del razonador COGEP ─────────── -->
   <div class="panel" id="wf-salud-panel" style="display:none;margin-top:1rem">
     <div class="ph">
-      <div class="ptitle">🩺 Salud del Juicio — Dictamen IA (Razonador COGEP)</div>
+      <div class="ptitle">🩺 Salud del Juicio — Dictamen IA (Razonador COGEP + XAI)</div>
       <span class="pbadge" id="wf-salud-badge">—</span>
     </div>
     <div class="pbody">
@@ -177,6 +177,12 @@ window.addEventListener('DOMContentLoaded',()=>{ if(!window.vis){ const s=docume
         <div style="flex:1;min-width:300px">
           <div id="wf-salud-resumen" style="font-size:.72rem;color:var(--t1);line-height:1.55;padding:.6rem .8rem;border:1px solid var(--bdr);border-radius:8px;background:var(--card-bg)"></div>
           <div id="wf-salud-reglas" style="margin-top:.7rem;display:flex;flex-direction:column;gap:.45rem"></div>
+          <div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.7rem">
+            <button class="vis-ctrl-btn" onclick="wfXaiProcesal()">🛡 Análisis Procesal con IA</button>
+            <span style="font-size:.58rem;color:var(--t3)">XAI explicable sobre el texto de las providencias de esta causa (frontera V1·V2·V3)</span>
+            <span id="wf-xai-proc-status" style="font-size:.62rem;color:var(--t3)"></span>
+          </div>
+          <div id="wf-xai-proc-result" style="display:none;margin-top:.55rem;font-size:.66rem;line-height:1.5"></div>
         </div>
       </div>
 
@@ -195,6 +201,20 @@ window.addEventListener('DOMContentLoaded',()=>{ if(!window.vis){ const s=docume
         </div>
         <div id="wf-pdf-result" style="display:none;margin-top:.6rem;font-size:.68rem;line-height:1.55;padding:.6rem .8rem;border-radius:8px;border:1px solid var(--bdr)"></div>
         <div id="wf-hallazgos" style="display:none;margin-top:.6rem;flex-direction:column;gap:.45rem"></div>
+      </div>
+
+      <!-- XAI · Frontera Ontológica: proponente LLM acotado por la ontología COGEP (backend/xai) -->
+      <div style="margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--bdr)">
+        <div style="font-size:.62rem;color:var(--t2);margin-bottom:.4rem;text-transform:uppercase;letter-spacing:.08em">
+          🛡 XAI · Frontera Ontológica — clasificación con evidencia verificada (V1·V2·V3)
+          <span id="xai-chip" style="margin-left:.5rem;color:#a855f7;text-transform:none;letter-spacing:0"></span>
+        </div>
+        <div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap">
+          <input type="file" id="xai-file" accept=".pdf,.txt">
+          <button class="vis-ctrl-btn" onclick="wfXaiClasificar()">🛡 Clasificar con XAI</button>
+          <span id="xai-status" style="font-size:.62rem;color:var(--t3)"></span>
+        </div>
+        <div id="xai-result" style="display:none;margin-top:.6rem;font-size:.68rem;line-height:1.55;padding:.6rem .8rem;border-radius:8px;border:1px solid var(--bdr)"></div>
       </div>
     </div>
   </div>
@@ -226,6 +246,24 @@ window.addEventListener('DOMContentLoaded',()=>{ if(!window.vis){ const s=docume
         </div>
         <pre id="wf-od-preview" style="margin-top:.55rem;max-height:130px;overflow:auto;font-size:.55rem;line-height:1.4;color:var(--t2);background:var(--card-bg);border:1px solid var(--bdr);border-radius:6px;padding:.5rem"></pre>
       </div>
+    </div>
+  </div>
+
+  <!-- ── RAZONADOR JURÍDICO — las 6 garantías XAI del proceso judicial ── -->
+  <div class="panel" id="wf-rj-panel" style="margin-top:1rem">
+    <div class="ph">
+      <div class="ptitle">⚖ Razonador Jurídico — qué garantiza la XAI en el proceso judicial</div>
+      <span class="pbadge" id="wf-rj-badge">—</span>
+    </div>
+    <div class="pbody">
+      <div id="wf-rj-intro" style="font-size:.62rem;color:var(--t3);margin-bottom:.7rem"></div>
+      <div id="wf-rj-cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:.8rem"></div>
+      <div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.9rem;padding-top:.7rem;border-top:1px dashed var(--bdr)">
+        <button class="vis-ctrl-btn" onclick="wfRJProvidencia()">📝 Proyectar providencia siguiente</button>
+        <span style="font-size:.58rem;color:var(--t3)">borrador del próximo acto procesal del juicio, estructurado por las 6 garantías (requiere causa seleccionada)</span>
+        <span id="wf-rj-prov-status" style="font-size:.62rem;color:var(--t3)"></span>
+      </div>
+      <div id="wf-rj-prov-result" style="display:none;margin-top:.6rem"></div>
     </div>
   </div>
 

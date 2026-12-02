@@ -1,0 +1,100 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "09332202419041",
+ "cabecera": {
+  "Juicio": "09332202419041",
+  "IdMovimientoJuicioIncidente": "27038742",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-28 08:19:45.287",
+  "IdJudicatura": "09332",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "09332202419041",
+   "IdMovimientoJuicioIncidente": "27038742",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-28 08:19:45.287",
+   "IdJudicatura": "09332",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 3,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "09332202419041",
+   "IdProvidencia": "222820265",
+   "FechaProvidencia": "2024-12-09 11:25:12.597",
+   "HoraProvidencia": "2024-12-09 11:25:12.597",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "RAZON",
+   "Login": "juan.jimenez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27038742",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">RAZON: Se&ntilde;ora jueza siento como tal que en esta fecha, fue puesto en mi despacho por parte de archivo, el presente juicio #09332-2024-19041.&nbsp; Por lo que procedo en esta fecha ponerlo en su despacho. Lo que pongo en su conocimiento para los fines pertinentes.</span></p>",
+   "ProvidenciaTexto": "RAZON: Señora jueza siento como tal que en esta fecha, fue puesto en mi despacho por parte de archivo, el presente juicio #09332-2024-19041. Por lo que procedo en esta fecha ponerlo en su despacho. Lo que pongo en su conocimiento para los fines pertinentes."
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "09332202419041",
+   "IdProvidencia": "222910316",
+   "FechaProvidencia": "2024-12-10 16:27:58.070",
+   "HoraProvidencia": "2024-12-10 16:27:58.070",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "INADMISION DE LA DEMANDA ART. 147 # 1",
+   "Login": "MARIA.MORENOG",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-bee0f339-ea9a-438e-b59c-422b80e04e3a",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27038742",
+   "Providencia": "<p><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">VISTOS: Avoco conocimiento de la presente causa en mi calidad de&nbsp; Jueza Titular de la Unidad Judicial Civil con Sede en el Cant&oacute;n Guayaquil.- De la lectura de la petici&oacute;n inicial se desprende que el lugar del domicilio de la parte demandada,&nbsp; es la CANTON QUITO, de LA PROVINCIA DEL PICHINCHA,&nbsp; por lo que es necesario realizar las siguientes consideraciones: PRIMERO: El art&iacute;culo 82 de la Constituci&oacute;n de la Rep&uacute;blica del Ecuador nos dice: &ldquo;El derecho a la Seguridad Jur&iacute;dica se fundamenta en el respeto a la Constituci&oacute;n y en la existencia de normas jur&iacute;dicas previas&nbsp;&nbsp; claras, p&uacute;blicas y aplicadas por las autoridades competentes&rdquo;.- Por otro lado, el art&iacute;culo 226 del mismo cuerpo legal antes invocado establece: Las Instituciones del Estado, sus organismos, dependencias, las servidoras o servidores p&uacute;blicos y las personas que act&uacute;en en virtud de una potestad estatal ejercer&aacute;n solamente las competencias y facultades que le sean atribuidos en la Constituci&oacute;n y la ley.- Finalmente, el literal &ldquo;k&rdquo; del numeral 7 del art&iacute;culo 76 de nuestra Constituci&oacute;n como derecho a la defensa de las personas como garant&iacute;a b&aacute;sica del debido proceso establece que es derecho de las personas ser juzgado por una jueza o juez independiente, imparcial y competente.- SEGUNDO: Que el art&iacute;culo 129 del C&oacute;digo Org&aacute;nico de la Funci&oacute;n Judicial en su numeral 9 menciona: &ldquo; En cualquier estado de la causa, las juezas y jueces que adviertan ser incompetentes para conocer de la misma en raz&oacute;n del fuero personal, territorio o los grados, deber&aacute;n inhibirse de su conocimiento&rdquo;.- TERCERO: La norma procesal vigente, esto es, el art&iacute;culo 147 # 1 del C&oacute;digo Org&aacute;nico General de Procesos advierte que el juzgador inadmitir&aacute; la demanda cuando sea incompetente.- En cuanto a las normas sobre la competencia, este cuerpo normativo indica en su art&iacute;culo 9 que por regla general ser&aacute; competente, en raz&oacute;n del territorio y conforme con la especializaci&oacute;n respectiva, la o el juzgador del lugar donde tenga su domicilio la persona demandada.- CUARTO:&nbsp; Ahora bien, tenemos que el domicilio del demandado es especie y bas&aacute;ndonos en los presupuestos f&aacute;cticos del libelo inicial, es CANTON PICHINCHA, de LA PROVINCIA DE PICHINCHA, y una vez revisado el expediente, esta Juzgadora verifica que adem&aacute;s de no darse la regla del art&iacute;culo 9,.- QUINTO: Por todas las consideraciones expuestas y con fundamento en el numeral 1 del art&iacute;culo 147 del C&oacute;digo Org&aacute;nico General de Procesos, inadmito la presente demanda por no ser su juez competente, tal como ha quedado motivado ut supra, dejando a salvo el derecho del actor a presentar en legal y debida forma la demanda, ante el juez competente.- Ejecutoriado que sea el presente auto, sin necesidad de dejar copias, devu&eacute;lvase la documentaci&oacute;n adjuntada, con la debida constancia en autos.- NOTIF&Iacute;QUESE.-</span></span></p>  <p>&nbsp;</p>",
+   "ProvidenciaTexto": "VISTOS: Avoco conocimiento de la presente causa en mi calidad de Jueza Titular de la Unidad Judicial Civil con Sede en el Cantón Guayaquil.- De la lectura de la petición inicial se desprende que el lugar del domicilio de la parte demandada, es la CANTON QUITO, de LA PROVINCIA DEL PICHINCHA, por lo que es necesario realizar las siguientes consideraciones: PRIMERO: El artículo 82 de la Constitución de la República del Ecuador nos dice: “El derecho a la Seguridad Jurídica se fundamenta en el respeto a la Constitución y en la existencia de normas jurídicas previas claras, públicas y aplicadas por las autoridades competentes”.- Por otro lado, el artículo 226 del mismo cuerpo legal antes invocado establece: Las Instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que le sean atribuidos en la Constitución y la ley.- Finalmente, el literal “k” del numeral 7 del artículo 76 de nuestra Constitución como derecho a la defensa de las personas como garantía básica del debido proceso establece que es derecho de las personas ser juzgado por una jueza o juez independiente, imparcial y competente.- SEGUNDO: Que el artículo 129 del Código Orgánico de la Función Judicial en su numeral 9 menciona: “ En cualquier estado de la causa, las juezas y jueces que adviertan ser incompetentes para conocer de la misma en razón del fuero personal, territorio o los grados, deberán inhibirse de su conocimiento”.- TERCERO: La norma procesal vigente, esto es, el artículo 147 # 1 del Código Orgánico General de Procesos advierte que el juzgador inadmitirá la demanda cuando sea incompetente.- En cuanto a las normas sobre la competencia, este cuerpo normativo indica en su artículo 9 que por regla general será competente, en razón del territorio y conforme con la especialización respectiva, la o el juzgador del lugar donde tenga su domicilio la persona demandada.- CUARTO: Ahora bien, tenemos que el domicilio del demandado es especie y basándonos en los presupuestos fácticos del libelo inicial, es CANTON PICHINCHA, de LA PROVINCIA DE PICHINCHA, y una vez revisado el expediente, esta Juzgadora verifica que además de no darse la regla del artículo 9,.- QUINTO: Por todas las consideraciones expuestas y con fundamento en el numeral 1 del artículo 147 del Código Orgánico General de Procesos, inadmito la presente demanda por no ser su juez competente, tal como ha quedado motivado ut supra, dejando a salvo el derecho del actor a presentar en legal y debida forma la demanda, ante el juez competente.- Ejecutoriado que sea el presente auto, sin necesidad de dejar copias, devuélvase la documentación adjuntada, con la debida constancia en autos.- NOTIFÍQUESE.-"
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "09332202419041",
+   "IdProvidencia": "225294312",
+   "FechaProvidencia": "2025-02-12 16:21:42.357",
+   "HoraProvidencia": "2025-02-12 16:21:42.357",
+   "TipoProvidencia": "ACTA",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "ACTA GENERAL",
+   "Login": "juan.jimenez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-5e12595c-7708-4bbf-ae54-009b988387b3",
+   "IdTipoActividad": "2",
+   "IdMovimientoJuicioIncidente": "27038742",
+   "Providencia": "<p style=\"text-align:center\"><strong><u>ACTA DE ENTREGA DE DOCUMENTOS&nbsp;</u></strong></p>  <p style=\"text-align:center\"><strong><u>JUICIO&nbsp; # 09332-2024-19041</u></strong></p>  <p>&nbsp;</p>  <p style=\"text-align:justify\"><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">En esta fecha y por mandato judicial procedo a devolver los documentos originales aparejados a la demanda, esto es:&nbsp;</span></strong></p>  <p style=\"text-align:justify\"><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">original de ruc, datos generales, copias simples que corren desde fojas uno a la cinco de autos, facturas notariadas que corre desde fojas siete a la diez de autos, original de procuraci&oacute;n judicial que corre desde 3 fojas once a la veintitr&eacute;s de autos. Documentos que son entregados a AB. ROBERTO ESCALANTE DUE&Ntilde;AS REG. 9377</span><span style=\"font-size:13pt\">, </span><strong>&nbsp;tal c</strong><strong>omo se encuentra en la autorizaci&oacute;n en el escrito que se encuentra en autos. </strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">Quien los recibe a su entera satisfacci&oacute;n.</span></strong></p>  <p style=\"text-align:justify\"><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">&nbsp;</span></strong></p>  <p style=\"text-align:justify\"><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">Guayaquil, 12&nbsp; de Febrero del 2025.</span></strong></p>  <p><br /> &nbsp;</p>  <p style=\"text-align:justify\"><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">AB. ROBERTO ESCALANTE DUE&Ntilde;AS&nbsp;</span></strong></p>  <p style=\"text-align:justify\"><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">REG. 9377</span></strong></p>",
+   "ProvidenciaTexto": "ACTA DE ENTREGA DE DOCUMENTOS\nJUICIO # 09332-2024-19041\n\nEn esta fecha y por mandato judicial procedo a devolver los documentos originales aparejados a la demanda, esto es:\noriginal de ruc, datos generales, copias simples que corren desde fojas uno a la cinco de autos, facturas notariadas que corre desde fojas siete a la diez de autos, original de procuración judicial que corre desde 3 fojas once a la veintitrés de autos. Documentos que son entregados a AB. ROBERTO ESCALANTE DUEÑAS REG. 9377, tal como se encuentra en la autorización en el escrito que se encuentra en autos. Quien los recibe a su entera satisfacción.\n\nGuayaquil, 12 de Febrero del 2025.\n\nAB. ROBERTO ESCALANTE DUEÑAS\nREG. 9377"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+01332202400455.json
+01333202413392.json
+01803202400941.json
+02331202401650.json
+04333202401273.json
+06335202406072.json
+07333202403442.json
+09332202419040.json
+09332202419041.json
+09332202419163.json
+09332202419183.json
+10309202401555.json
+10333202404863.json
+10333202404864.json
+11333202404748.json
+11333202404775.json
+13331202400585.json
+13337202402756.json
+17230202432377.json
+17230202432405.json
+17230202432412.json
+17230202432632.json
+18334202408461.json
+23331202405209.json
+
+"workbench.sizeCustomizations": {
+    "panels.cornerRadius": 0,
+    "panels.spacing": 12,
+    "agentsWindow.chatPanels.cornerRadius": 4
+  },
+"permissions": {
+    "disableBypassPermissionsMode": "disable"
+  },
+  "vscode": {
+    "allowedHarnesses": ["claude", "codex"]
+  }

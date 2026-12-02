@@ -1,0 +1,83 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "09332202419040",
+ "cabecera": {
+  "Juicio": "09332202419040",
+  "IdMovimientoJuicioIncidente": "27038723",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-28 08:15:46.220",
+  "IdJudicatura": "09332",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "09332202419040",
+   "IdMovimientoJuicioIncidente": "27038723",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-28 08:15:46.220",
+   "IdJudicatura": "09332",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 2,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "09332202419040",
+   "IdProvidencia": "223633576",
+   "FechaProvidencia": "2025-01-08 07:51:35.397",
+   "HoraProvidencia": "2025-01-08 07:51:35.397",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "INADMISION DE LA DEMANDA ART. 147 # 1",
+   "Login": "carlos.ruizq",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-bee0f339-ea9a-438e-b59c-422b80e04e3a",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27038723",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\"><strong>VISTOS:</strong> </span></span> <span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">Abogado Fausto Javier Inca Arellano, Mgs., en mi calidad de Juez de la Unidad Judicial Civil con sede en el Cant&oacute;n Guayaquil, de conformidad con la Acci&oacute;n de Personal No. 08148-DP09-2024-AA avoco conocimiento de la presente causa</span><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">.-</span></strong> <span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">.-. Revisada la demanda que antecede, se observa que el domicilio de la persona demandada es en el Cant&oacute;n Manta en la Provincia de Manab&iacute; .- El art&iacute;culo 9 del C&oacute;digo Org&aacute;nico General de Procesos&nbsp; en su primer inciso expresa que <em>por regla general ser&aacute; competente, en raz&oacute;n del territorio y conforme con la especializaci&oacute;n respectiva, la o el juzgador del lugar donde tenga su domicilio la persona demandada</em>; teniendo presente que la Constituci&oacute;n de la Republica en su Art. 76. 7 letra k, como garant&iacute;a b&aacute;sica del debido proceso se&ntilde;ala: &ldquo;&hellip;<em>Ser juzgado por una jueza o juez independiente, imparcial y competente. Nadie ser&aacute; juzgado por tribunales de excepci&oacute;n o por comisiones especiales creadas para el efecto</em>...&rdquo; toda vez que de los documentos aparejados a la demanda no consta expresi&oacute;n alguna en que figure que la parte demandada haya renunciado domicilio o se hayan sometido las partes a un determinado Juzgador, tampoco consta expresamente determinado que el lugar donde debe hacerse el pago es en la Ciudad de Guayaquil de tal manera que opere la competencia concurrente como lo afirma el actor en su demanda. De tal suerte que al no haber renunciado la parte demandada a su domicilio ni haberse se&ntilde;alado el lugar de pago, corresponde al actor seguir el domicilio de la parte accionada (ACTOR SEQUITUR FORUM REI), en decir el actor sigue el domicilio del reo, conforme se encuentra previsto en la ley, doctrina y jurisprudencia. Por lo tanto el suscrito juez no es competente para seguir con la sustanciaci&oacute;n y tramitaci&oacute;n de esta acci&oacute;n, en raz&oacute;n del domicilio de la parte demandada, &ldquo;por la advertencia de ser incompetente en raz&oacute;n del territorio&rdquo;. Por lo expuesto y de conformidad a lo establecido en el art&iacute;culo 147 numeral 1 del COGEP, se inadmite a tr&aacute;mite la demanda, se ordena la devoluci&oacute;n de los anexos y el archivo del expediente dejando a salvo el derecho de la parte actora de volver a presentar su demanda en legal y debida forma. <strong>NOTIF&Iacute;QUESE Y C&Uacute;MPLASE.-</strong></span></span></p>",
+   "ProvidenciaTexto": "VISTOS: Abogado Fausto Javier Inca Arellano, Mgs., en mi calidad de Juez de la Unidad Judicial Civil con sede en el Cantón Guayaquil, de conformidad con la Acción de Personal No. 08148-DP09-2024-AA avoco conocimiento de la presente causa.- .-. Revisada la demanda que antecede, se observa que el domicilio de la persona demandada es en el Cantón Manta en la Provincia de Manabí .- El artículo 9 del Código Orgánico General de Procesos en su primer inciso expresa que por regla general será competente, en razón del territorio y conforme con la especialización respectiva, la o el juzgador del lugar donde tenga su domicilio la persona demandada; teniendo presente que la Constitución de la Republica en su Art. 76. 7 letra k, como garantía básica del debido proceso señala: “…Ser juzgado por una jueza o juez independiente, imparcial y competente. Nadie será juzgado por tribunales de excepción o por comisiones especiales creadas para el efecto...” toda vez que de los documentos aparejados a la demanda no consta expresión alguna en que figure que la parte demandada haya renunciado domicilio o se hayan sometido las partes a un determinado Juzgador, tampoco consta expresamente determinado que el lugar donde debe hacerse el pago es en la Ciudad de Guayaquil de tal manera que opere la competencia concurrente como lo afirma el actor en su demanda. De tal suerte que al no haber renunciado la parte demandada a su domicilio ni haberse señalado el lugar de pago, corresponde al actor seguir el domicilio de la parte accionada (ACTOR SEQUITUR FORUM REI), en decir el actor sigue el domicilio del reo, conforme se encuentra previsto en la ley, doctrina y jurisprudencia. Por lo tanto el suscrito juez no es competente para seguir con la sustanciación y tramitación de esta acción, en razón del domicilio de la parte demandada, “por la advertencia de ser incompetente en razón del territorio”. Por lo expuesto y de conformidad a lo establecido en el artículo 147 numeral 1 del COGEP, se inadmite a trámite la demanda, se ordena la devolución de los anexos y el archivo del expediente dejando a salvo el derecho de la parte actora de volver a presentar su demanda en legal y debida forma. NOTIFÍQUESE Y CÚMPLASE.-"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "09332202419040",
+   "IdProvidencia": "225250151",
+   "FechaProvidencia": "2025-02-12 09:53:07.217",
+   "HoraProvidencia": "2025-02-12 09:53:07.217",
+   "TipoProvidencia": "ACTA",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "ACTA GENERAL",
+   "Login": "carlos.ruizq",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-5e12595c-7708-4bbf-ae54-009b988387b3",
+   "IdTipoActividad": "2",
+   "IdMovimientoJuicioIncidente": "27038723",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">Juicio No 19040-2024</span></strong></p>  <p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">En la ciudad de Guayaquil, a los doce&nbsp; d&iacute;as del mes de febrero del dos mil veinticinco, a las nueve horas cuarenta minutos, en la Secretar&iacute;a de la Unidad Judicial Civil de Guayaquil, ante el </span><span style=\"font-size:13pt\">Ab. Carlos Ruiz Quintong</span><span style=\"font-size:13pt\">, Secretario de esta Unidad Judicial; comparece </span><span style=\"font-size:13pt\">&nbsp;ABG ROBERTO ESCALANTE DUE&Ntilde;AS&nbsp; </span><strong>&nbsp;</strong><span style=\"font-size:13pt\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C.C. / MATRI. #&nbsp; 9377 </span><span style=\"font-size:13pt\">con</span><span style=\"font-size:13pt\"> </span><span style=\"font-size:13pt\">el objeto de retirar los documentos aparejados a la demanda, como est&aacute; ordenado en providencia del 8 de enero del 2025. Para tal constancia se devuelve los documentos adjuntados a la demanda sin dejar copias en el proceso cuyo detalle consta en la fe de presentaci&oacute;n de la demanda y en los escritos presentados. A continuaci&oacute;n, el compareciente retira los mismos, firmando en unidad de acto con el Secretario que certifica. -</span></strong></p>",
+   "ProvidenciaTexto": "Juicio No 19040-2024\nEn la ciudad de Guayaquil, a los doce días del mes de febrero del dos mil veinticinco, a las nueve horas cuarenta minutos, en la Secretaría de la Unidad Judicial Civil de Guayaquil, ante el Ab. Carlos Ruiz Quintong, Secretario de esta Unidad Judicial; comparece ABG ROBERTO ESCALANTE DUEÑAS C.C. / MATRI. # 9377 con el objeto de retirar los documentos aparejados a la demanda, como está ordenado en providencia del 8 de enero del 2025. Para tal constancia se devuelve los documentos adjuntados a la demanda sin dejar copias en el proceso cuyo detalle consta en la fe de presentación de la demanda y en los escritos presentados. A continuación, el compareciente retira los mismos, firmando en unidad de acto con el Secretario que certifica. -"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

@@ -1269,5 +1269,1903 @@
     ],
     "prev_hash": "ce9c789a03aadbbd",
     "hash": "e710679c7c86625d"
+  },
+  {
+    "id": 96,
+    "ts": "2026-11-16T20:22:17Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "e710679c7c86625d",
+    "hash": "5c82c805d09dd659"
+  },
+  {
+    "id": 97,
+    "ts": "2026-11-17T03:57:12Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_embargo fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "5c82c805d09dd659",
+    "hash": "ab7623409ebeb85d"
+  },
+  {
+    "id": 98,
+    "ts": "2026-11-17T03:57:12Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_sentencia fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "ab7623409ebeb85d",
+    "hash": "4ea6dedb5f474204"
+  },
+  {
+    "id": 99,
+    "ts": "2026-11-17T03:57:12Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "4ea6dedb5f474204",
+    "hash": "016724ebaa3ec76c"
+  },
+  {
+    "id": 100,
+    "ts": "2026-11-17T03:57:41Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "016724ebaa3ec76c",
+    "hash": "45e75c9f95e40c3a"
+  },
+  {
+    "id": 101,
+    "ts": "2026-11-17T03:57:41Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "45e75c9f95e40c3a",
+    "hash": "545db43a634924a9"
+  },
+  {
+    "id": 102,
+    "ts": "2026-11-17T03:57:41Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_apelacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "545db43a634924a9",
+    "hash": "4993a65547f15cba"
+  },
+  {
+    "id": 103,
+    "ts": "2026-11-17T03:57:41Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "4993a65547f15cba",
+    "hash": "5b7fb346c3525933"
+  },
+  {
+    "id": 104,
+    "ts": "2026-11-17T03:57:41Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "5b7fb346c3525933",
+    "hash": "fd2f9d3b58b42d42"
+  },
+  {
+    "id": 105,
+    "ts": "2026-11-17T03:57:42Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "fd2f9d3b58b42d42",
+    "hash": "1013768c23ca5b88"
+  },
+  {
+    "id": 106,
+    "ts": "2026-11-17T03:57:42Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "1013768c23ca5b88",
+    "hash": "2a5642562b0dbcb5"
+  },
+  {
+    "id": 107,
+    "ts": "2026-11-17T03:57:42Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "2a5642562b0dbcb5",
+    "hash": "2281fe22be22c999"
+  },
+  {
+    "id": 108,
+    "ts": "2026-11-17T03:57:42Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_apelacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "2281fe22be22c999",
+    "hash": "3d5a9f138f4acb42"
+  },
+  {
+    "id": 109,
+    "ts": "2026-11-17T03:57:42Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "3d5a9f138f4acb42",
+    "hash": "531e732d9ba686f6"
+  },
+  {
+    "id": 110,
+    "ts": "2026-11-17T03:57:42Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "531e732d9ba686f6",
+    "hash": "ba429da5d14ac879"
+  },
+  {
+    "id": 111,
+    "ts": "2026-11-17T03:57:42Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "ba429da5d14ac879",
+    "hash": "24108853791e54c5"
+  },
+  {
+    "id": 112,
+    "ts": "2026-11-17T03:57:43Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "24108853791e54c5",
+    "hash": "f0ca2499ba8d773f"
+  },
+  {
+    "id": 113,
+    "ts": "2026-11-17T03:57:43Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "f0ca2499ba8d773f",
+    "hash": "8ef9b93f3faed7e8"
+  },
+  {
+    "id": 114,
+    "ts": "2026-11-17T03:57:43Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "8ef9b93f3faed7e8",
+    "hash": "0ef0fc54a76fe99d"
+  },
+  {
+    "id": 115,
+    "ts": "2026-11-17T03:57:43Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "0ef0fc54a76fe99d",
+    "hash": "3f0a7b23d928d906"
+  },
+  {
+    "id": 116,
+    "ts": "2026-11-17T03:57:43Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "3f0a7b23d928d906",
+    "hash": "abb26479334959a6"
+  },
+  {
+    "id": 117,
+    "ts": "2026-11-17T03:57:43Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "abb26479334959a6",
+    "hash": "f8154c9e62d3a23b"
+  },
+  {
+    "id": 118,
+    "ts": "2026-11-17T03:57:43Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "f8154c9e62d3a23b",
+    "hash": "6adc7ca0b488c8e4"
+  },
+  {
+    "id": 119,
+    "ts": "2026-11-17T03:57:44Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_ejecutoria fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "6adc7ca0b488c8e4",
+    "hash": "0d01f3d71b837322"
+  },
+  {
+    "id": 120,
+    "ts": "2026-11-17T03:57:44Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "0d01f3d71b837322",
+    "hash": "4299e88ef51bb1f4"
+  },
+  {
+    "id": 121,
+    "ts": "2026-11-17T03:57:44Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "4299e88ef51bb1f4",
+    "hash": "bf2225bab003af70"
+  },
+  {
+    "id": 122,
+    "ts": "2026-11-17T03:57:44Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "bf2225bab003af70",
+    "hash": "0bde65c2f20c01cd"
+  },
+  {
+    "id": 123,
+    "ts": "2026-11-17T03:57:44Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "0bde65c2f20c01cd",
+    "hash": "c8034d8dee0a579d"
+  },
+  {
+    "id": 124,
+    "ts": "2026-11-17T03:57:45Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_archivo fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "c8034d8dee0a579d",
+    "hash": "6c0a2a39424a2abd"
+  },
+  {
+    "id": 125,
+    "ts": "2026-11-17T03:57:45Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "6c0a2a39424a2abd",
+    "hash": "dc4dde58b0fc2dc0"
+  },
+  {
+    "id": 126,
+    "ts": "2026-11-17T03:57:45Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "dc4dde58b0fc2dc0",
+    "hash": "dd1b03c421b60c91"
+  },
+  {
+    "id": 127,
+    "ts": "2026-11-17T03:57:45Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "dd1b03c421b60c91",
+    "hash": "25061d1a02918b7e"
+  },
+  {
+    "id": 128,
+    "ts": "2026-11-17T03:57:45Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "25061d1a02918b7e",
+    "hash": "a3e12d0842f2b6ff"
+  },
+  {
+    "id": 129,
+    "ts": "2026-11-17T03:57:45Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "a3e12d0842f2b6ff",
+    "hash": "64464890548c4a18"
+  },
+  {
+    "id": 130,
+    "ts": "2026-11-17T03:57:45Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_recepcion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "64464890548c4a18",
+    "hash": "56acf53edafc49f2"
+  },
+  {
+    "id": 131,
+    "ts": "2026-11-17T03:57:46Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "56acf53edafc49f2",
+    "hash": "b780c2b2b8632227"
+  },
+  {
+    "id": 132,
+    "ts": "2026-11-17T03:57:46Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "b780c2b2b8632227",
+    "hash": "294ff378f71f6d35"
+  },
+  {
+    "id": 133,
+    "ts": "2026-11-17T03:57:46Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_apelacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "294ff378f71f6d35",
+    "hash": "3ae9222451fff834"
+  },
+  {
+    "id": 134,
+    "ts": "2026-11-17T03:57:46Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "3ae9222451fff834",
+    "hash": "93668ae123291c2d"
+  },
+  {
+    "id": 135,
+    "ts": "2026-11-17T03:57:46Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "93668ae123291c2d",
+    "hash": "5429a3f067d6359c"
+  },
+  {
+    "id": 136,
+    "ts": "2026-11-17T03:57:46Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "5429a3f067d6359c",
+    "hash": "6457338de931edc4"
+  },
+  {
+    "id": 137,
+    "ts": "2026-11-17T03:57:46Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "6457338de931edc4",
+    "hash": "1489b9d16f8abc86"
+  },
+  {
+    "id": 138,
+    "ts": "2026-11-17T03:57:47Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_apelacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "1489b9d16f8abc86",
+    "hash": "198055843b1f7b82"
+  },
+  {
+    "id": 139,
+    "ts": "2026-11-17T03:57:47Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "198055843b1f7b82",
+    "hash": "80f8b0c729b7bb31"
+  },
+  {
+    "id": 140,
+    "ts": "2026-11-17T03:57:47Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "80f8b0c729b7bb31",
+    "hash": "05e6fe1cca5fb2b4"
+  },
+  {
+    "id": 141,
+    "ts": "2026-11-17T03:57:47Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_audiencia fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "05e6fe1cca5fb2b4",
+    "hash": "eb37e9e09e413116"
+  },
+  {
+    "id": 142,
+    "ts": "2026-11-17T03:57:47Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "eb37e9e09e413116",
+    "hash": "57eca17990d45b13"
+  },
+  {
+    "id": 143,
+    "ts": "2026-11-17T03:57:47Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_citacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "57eca17990d45b13",
+    "hash": "67cc84168aea79bd"
+  },
+  {
+    "id": 144,
+    "ts": "2026-11-17T03:57:47Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "67cc84168aea79bd",
+    "hash": "b6b877ca3586518c"
+  },
+  {
+    "id": 145,
+    "ts": "2026-11-17T03:57:48Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "b6b877ca3586518c",
+    "hash": "8e2ea8342c0382dc"
+  },
+  {
+    "id": 146,
+    "ts": "2026-11-17T03:57:48Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "8e2ea8342c0382dc",
+    "hash": "74a3e17ae7cd7821"
+  },
+  {
+    "id": 147,
+    "ts": "2026-11-17T03:57:48Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "74a3e17ae7cd7821",
+    "hash": "4488f29fd3f6fc65"
+  },
+  {
+    "id": 148,
+    "ts": "2026-11-17T03:57:48Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "4488f29fd3f6fc65",
+    "hash": "dc108490cf8d5849"
+  },
+  {
+    "id": 149,
+    "ts": "2026-11-17T03:57:48Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "dc108490cf8d5849",
+    "hash": "dfad360369bea9ad"
+  },
+  {
+    "id": 150,
+    "ts": "2026-11-17T03:57:48Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "dfad360369bea9ad",
+    "hash": "342df5497a4e9582"
+  },
+  {
+    "id": 151,
+    "ts": "2026-11-17T03:57:48Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "342df5497a4e9582",
+    "hash": "589dd2ac862bf585"
+  },
+  {
+    "id": 152,
+    "ts": "2026-11-17T03:57:49Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "589dd2ac862bf585",
+    "hash": "e5e102aff321acdb"
+  },
+  {
+    "id": 153,
+    "ts": "2026-11-17T03:57:49Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "e5e102aff321acdb",
+    "hash": "a582353fe8b0d329"
+  },
+  {
+    "id": 154,
+    "ts": "2026-11-17T03:57:49Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "a582353fe8b0d329",
+    "hash": "ae8a138f0b08ed21"
+  },
+  {
+    "id": 155,
+    "ts": "2026-11-17T03:57:49Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "ae8a138f0b08ed21",
+    "hash": "a303b1e4e5d926db"
+  },
+  {
+    "id": 156,
+    "ts": "2026-11-17T03:57:49Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "a303b1e4e5d926db",
+    "hash": "1c744ccf47ae897e"
+  },
+  {
+    "id": 157,
+    "ts": "2026-11-17T03:57:49Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "1c744ccf47ae897e",
+    "hash": "812003b95349b804"
+  },
+  {
+    "id": 158,
+    "ts": "2026-11-17T03:57:49Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "812003b95349b804",
+    "hash": "9479257e898a60c8"
+  },
+  {
+    "id": 159,
+    "ts": "2026-11-17T03:57:50Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "9479257e898a60c8",
+    "hash": "5e459c2e49b49b9a"
+  },
+  {
+    "id": 160,
+    "ts": "2026-11-17T03:57:50Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "5e459c2e49b49b9a",
+    "hash": "67cf16bf1a95d800"
+  },
+  {
+    "id": 161,
+    "ts": "2026-11-17T03:57:50Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "67cf16bf1a95d800",
+    "hash": "6531fadf7f9f3232"
+  },
+  {
+    "id": 162,
+    "ts": "2026-11-17T03:57:50Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "6531fadf7f9f3232",
+    "hash": "d1c933bb8319ed1c"
+  },
+  {
+    "id": 163,
+    "ts": "2026-11-17T03:57:50Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "d1c933bb8319ed1c",
+    "hash": "1b47be9f10d556c0"
+  },
+  {
+    "id": 164,
+    "ts": "2026-11-17T03:57:50Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "1b47be9f10d556c0",
+    "hash": "67885c1b109004e9"
+  },
+  {
+    "id": 165,
+    "ts": "2026-11-17T03:57:51Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "67885c1b109004e9",
+    "hash": "858ad05b7b722ae6"
+  },
+  {
+    "id": 166,
+    "ts": "2026-11-17T03:57:51Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "858ad05b7b722ae6",
+    "hash": "6d4b6a95d5073724"
+  },
+  {
+    "id": 167,
+    "ts": "2026-11-17T03:57:51Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "6d4b6a95d5073724",
+    "hash": "92657be4002b97f5"
+  },
+  {
+    "id": 168,
+    "ts": "2026-11-17T03:57:51Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "92657be4002b97f5",
+    "hash": "8e5732c401ad8256"
+  },
+  {
+    "id": 169,
+    "ts": "2026-11-17T03:57:51Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "8e5732c401ad8256",
+    "hash": "b68c724ca9901584"
+  },
+  {
+    "id": 170,
+    "ts": "2026-11-17T03:57:51Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "b68c724ca9901584",
+    "hash": "591ba5bf7f41b375"
+  },
+  {
+    "id": 171,
+    "ts": "2026-11-17T03:57:52Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_archivo fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "591ba5bf7f41b375",
+    "hash": "9f8fce752cd3b372"
+  },
+  {
+    "id": 172,
+    "ts": "2026-11-17T03:57:52Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "9f8fce752cd3b372",
+    "hash": "1a99f07810e4a409"
+  },
+  {
+    "id": 173,
+    "ts": "2026-11-17T03:57:52Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "1a99f07810e4a409",
+    "hash": "9f588114c67ee4c0"
+  },
+  {
+    "id": 174,
+    "ts": "2026-11-17T03:57:52Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "9f588114c67ee4c0",
+    "hash": "615621c0e70bf3a5"
+  },
+  {
+    "id": 175,
+    "ts": "2026-11-17T03:57:52Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "615621c0e70bf3a5",
+    "hash": "9614dfe6aa51e950"
+  },
+  {
+    "id": 176,
+    "ts": "2026-11-17T03:57:53Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "9614dfe6aa51e950",
+    "hash": "7481e6be317a4710"
+  },
+  {
+    "id": 177,
+    "ts": "2026-11-17T03:57:53Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_audiencia fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "7481e6be317a4710",
+    "hash": "d99180feda499450"
+  },
+  {
+    "id": 178,
+    "ts": "2026-11-17T03:57:53Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "d99180feda499450",
+    "hash": "925bb9d32b45f333"
+  },
+  {
+    "id": 179,
+    "ts": "2026-11-17T03:57:53Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "925bb9d32b45f333",
+    "hash": "bdd30d115a699428"
+  },
+  {
+    "id": 180,
+    "ts": "2026-11-17T03:57:53Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_audiencia fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "bdd30d115a699428",
+    "hash": "7f154b6c49993aa1"
+  },
+  {
+    "id": 181,
+    "ts": "2026-11-17T03:57:53Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_recepcion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "7f154b6c49993aa1",
+    "hash": "8b967b1d5aaccc34"
+  },
+  {
+    "id": 182,
+    "ts": "2026-11-17T03:57:54Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "8b967b1d5aaccc34",
+    "hash": "f721bf2f4dc70c36"
+  },
+  {
+    "id": 183,
+    "ts": "2026-11-17T03:57:54Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "f721bf2f4dc70c36",
+    "hash": "087be803dee16f2a"
+  },
+  {
+    "id": 184,
+    "ts": "2026-11-17T03:57:54Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "087be803dee16f2a",
+    "hash": "00278511478c6426"
+  },
+  {
+    "id": 185,
+    "ts": "2026-11-17T03:57:54Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "00278511478c6426",
+    "hash": "9da7024b0af2d3f6"
+  },
+  {
+    "id": 186,
+    "ts": "2026-11-17T03:57:54Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "9da7024b0af2d3f6",
+    "hash": "52c6fdef39443173"
+  },
+  {
+    "id": 187,
+    "ts": "2026-11-17T03:57:54Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "52c6fdef39443173",
+    "hash": "befce0db5b4e1737"
+  },
+  {
+    "id": 188,
+    "ts": "2026-11-17T03:57:55Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "befce0db5b4e1737",
+    "hash": "0cf555288a42fa1c"
+  },
+  {
+    "id": 189,
+    "ts": "2026-11-17T03:57:55Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "0cf555288a42fa1c",
+    "hash": "3057dcaabdd99bbe"
+  },
+  {
+    "id": 190,
+    "ts": "2026-11-17T03:57:55Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "3057dcaabdd99bbe",
+    "hash": "98a82501486e58fe"
+  },
+  {
+    "id": 191,
+    "ts": "2026-11-17T03:57:55Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "98a82501486e58fe",
+    "hash": "c7bb90752db58508"
+  },
+  {
+    "id": 192,
+    "ts": "2026-11-17T03:57:55Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "c7bb90752db58508",
+    "hash": "9a2f80d0f4fdab7b"
+  },
+  {
+    "id": 193,
+    "ts": "2026-11-17T03:57:55Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "9a2f80d0f4fdab7b",
+    "hash": "04dd75e749d6e9e7"
+  },
+  {
+    "id": 194,
+    "ts": "2026-11-17T03:57:56Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "04dd75e749d6e9e7",
+    "hash": "c78d13f42510d9e3"
+  },
+  {
+    "id": 195,
+    "ts": "2026-11-17T03:57:56Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "c78d13f42510d9e3",
+    "hash": "d25b913d1dd1fc58"
+  },
+  {
+    "id": 196,
+    "ts": "2026-11-17T03:57:56Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "d25b913d1dd1fc58",
+    "hash": "c024c388f4277253"
+  },
+  {
+    "id": 197,
+    "ts": "2026-11-17T03:57:56Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "c024c388f4277253",
+    "hash": "fd426e044b09d839"
+  },
+  {
+    "id": 198,
+    "ts": "2026-11-17T03:57:56Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "fd426e044b09d839",
+    "hash": "df6d34e7d9dfa0d6"
+  },
+  {
+    "id": 199,
+    "ts": "2026-11-17T03:57:56Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_archivo fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "df6d34e7d9dfa0d6",
+    "hash": "96290d484cec9062"
+  },
+  {
+    "id": 200,
+    "ts": "2026-11-17T03:57:56Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "96290d484cec9062",
+    "hash": "4e89a025d455704e"
+  },
+  {
+    "id": 201,
+    "ts": "2026-11-17T03:57:57Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "4e89a025d455704e",
+    "hash": "4fb4a3815c71aa72"
+  },
+  {
+    "id": 202,
+    "ts": "2026-11-17T03:57:57Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "4fb4a3815c71aa72",
+    "hash": "d3cd47e329120053"
+  },
+  {
+    "id": 203,
+    "ts": "2026-11-17T03:57:57Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "d3cd47e329120053",
+    "hash": "fbeb30cc9e84305e"
+  },
+  {
+    "id": 204,
+    "ts": "2026-11-17T03:57:57Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "fbeb30cc9e84305e",
+    "hash": "fbfa444cc0870f9d"
+  },
+  {
+    "id": 205,
+    "ts": "2026-11-17T03:57:57Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_ejecutoria fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "fbfa444cc0870f9d",
+    "hash": "414774e4c84e3c9e"
+  },
+  {
+    "id": 206,
+    "ts": "2026-11-17T03:57:57Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_audiencia fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "414774e4c84e3c9e",
+    "hash": "2d91f7f3bc860854"
+  },
+  {
+    "id": 207,
+    "ts": "2026-11-17T03:57:58Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "2d91f7f3bc860854",
+    "hash": "75026a7a6ba19411"
+  },
+  {
+    "id": 208,
+    "ts": "2026-11-17T03:57:58Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "75026a7a6ba19411",
+    "hash": "d935edbd151f66f9"
+  },
+  {
+    "id": 209,
+    "ts": "2026-11-17T03:57:58Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "d935edbd151f66f9",
+    "hash": "4724a5f7b38a383b"
+  },
+  {
+    "id": 210,
+    "ts": "2026-11-17T03:57:58Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "4724a5f7b38a383b",
+    "hash": "235c65ecdb45ba57"
+  },
+  {
+    "id": 211,
+    "ts": "2026-11-17T03:57:58Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "235c65ecdb45ba57",
+    "hash": "948a8c70b62bc608"
+  },
+  {
+    "id": 212,
+    "ts": "2026-11-17T03:57:58Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "948a8c70b62bc608",
+    "hash": "6353102b7aa85dfb"
+  },
+  {
+    "id": 213,
+    "ts": "2026-11-17T03:57:59Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "6353102b7aa85dfb",
+    "hash": "8e0d66bb59637d6c"
+  },
+  {
+    "id": 214,
+    "ts": "2026-11-17T03:57:59Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "8e0d66bb59637d6c",
+    "hash": "9ab6f0a1036ddd6c"
+  },
+  {
+    "id": 215,
+    "ts": "2026-11-17T03:57:59Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "9ab6f0a1036ddd6c",
+    "hash": "e89bbe443a8946ac"
+  },
+  {
+    "id": 216,
+    "ts": "2026-11-17T03:57:59Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "e89bbe443a8946ac",
+    "hash": "2073b46455412f7e"
+  },
+  {
+    "id": 217,
+    "ts": "2026-11-17T03:57:59Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "2073b46455412f7e",
+    "hash": "38c30d73e729aadc"
+  },
+  {
+    "id": 218,
+    "ts": "2026-11-17T03:57:59Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "38c30d73e729aadc",
+    "hash": "c3e402213b9d7171"
+  },
+  {
+    "id": 219,
+    "ts": "2026-11-17T03:57:59Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "c3e402213b9d7171",
+    "hash": "f89354312e356a7d"
+  },
+  {
+    "id": 220,
+    "ts": "2026-11-17T03:58:00Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "f89354312e356a7d",
+    "hash": "462621240696c3e7"
+  },
+  {
+    "id": 221,
+    "ts": "2026-11-17T03:58:00Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "462621240696c3e7",
+    "hash": "169d681f8e6dc119"
+  },
+  {
+    "id": 222,
+    "ts": "2026-11-17T03:58:00Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "169d681f8e6dc119",
+    "hash": "062ceaab47a9fc48"
+  },
+  {
+    "id": 223,
+    "ts": "2026-11-17T03:58:00Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "062ceaab47a9fc48",
+    "hash": "91011e52a479a46b"
+  },
+  {
+    "id": 224,
+    "ts": "2026-11-17T03:58:00Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "91011e52a479a46b",
+    "hash": "cda9e393a2bd0523"
+  },
+  {
+    "id": 225,
+    "ts": "2026-11-17T03:58:00Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_notificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "cda9e393a2bd0523",
+    "hash": "0474ca50036883bb"
+  },
+  {
+    "id": 226,
+    "ts": "2026-11-17T03:58:01Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "0474ca50036883bb",
+    "hash": "0689044c215ba54d"
+  },
+  {
+    "id": 227,
+    "ts": "2026-11-17T03:58:01Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "0689044c215ba54d",
+    "hash": "2a9951a0d68258e4"
+  },
+  {
+    "id": 228,
+    "ts": "2026-11-17T03:58:01Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "2a9951a0d68258e4",
+    "hash": "80a8ae4472a21350"
+  },
+  {
+    "id": 229,
+    "ts": "2026-11-17T03:58:01Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "80a8ae4472a21350",
+    "hash": "afad531c6db0c58a"
+  },
+  {
+    "id": 230,
+    "ts": "2026-11-17T03:58:01Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "afad531c6db0c58a",
+    "hash": "77151bd40ab5a5cf"
+  },
+  {
+    "id": 231,
+    "ts": "2026-11-17T03:58:01Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "77151bd40ab5a5cf",
+    "hash": "50eb091cdaad2bbd"
+  },
+  {
+    "id": 232,
+    "ts": "2026-11-17T03:58:02Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "50eb091cdaad2bbd",
+    "hash": "195525f5dfba6137"
+  },
+  {
+    "id": 233,
+    "ts": "2026-11-17T03:58:02Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "195525f5dfba6137",
+    "hash": "3db0dbdec733238d"
+  },
+  {
+    "id": 234,
+    "ts": "2026-11-17T03:58:02Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_ejecutoria fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "3db0dbdec733238d",
+    "hash": "a450b387892bf7f4"
+  },
+  {
+    "id": 235,
+    "ts": "2026-11-17T03:58:53Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_inadmision fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "a450b387892bf7f4",
+    "hash": "27921e7271e1ec14"
+  },
+  {
+    "id": 236,
+    "ts": "2026-11-17T03:59:38Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=ninguno fuente=n/a modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "27921e7271e1ec14",
+    "hash": "29badfe7c346723b"
+  },
+  {
+    "id": 237,
+    "ts": "2026-11-17T04:03:07Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "29badfe7c346723b",
+    "hash": "2c875348480d6e88"
+  },
+  {
+    "id": 238,
+    "ts": "2026-11-17T04:16:57Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "clasificacion_xai",
+    "detalle": "veredicto=SIN_PROPONENTE acto=act_calificacion fuente=keywords modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/clasificar"
+    ],
+    "prev_hash": "2c875348480d6e88",
+    "hash": "f939b7b10d0b44be"
+  },
+  {
+    "id": 239,
+    "ts": "2026-11-17T04:56:41Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "analisis_procesal_xai",
+    "detalle": "causa=01332202400455 analizadas=14/14 aceptadas=0 rechazadas=0 sin_proponente=14 modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/analisis-procesal"
+    ],
+    "prev_hash": "f939b7b10d0b44be",
+    "hash": "3df7855337f842c1"
+  },
+  {
+    "id": 240,
+    "ts": "2026-11-17T05:06:27Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "analisis_procesal_xai",
+    "detalle": "causa=01332202400455 analizadas=14/14 aceptadas=0 rechazadas=0 sin_proponente=14 modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/analisis-procesal"
+    ],
+    "prev_hash": "3df7855337f842c1",
+    "hash": "e150210f4664f1c6"
+  },
+  {
+    "id": 241,
+    "ts": "2026-11-17T05:21:49Z",
+    "tipo": "sistema",
+    "actor": "sistema/xai",
+    "accion": "analisis_procesal_xai",
+    "detalle": "causa=01332202400455 analizadas=14/14 aceptadas=0 rechazadas=0 sin_proponente=14 modelo=claude-haiku-5-5 config=9426ef1cac91 kb=848714513d96",
+    "refs": [
+      "/api/xai/analisis-procesal"
+    ],
+    "prev_hash": "e150210f4664f1c6",
+    "hash": "edc47593edbb581d"
   }
 ]

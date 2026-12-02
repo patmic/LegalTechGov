@@ -1,0 +1,151 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "06335202406072",
+ "cabecera": {
+  "Juicio": "06335202406072",
+  "IdMovimientoJuicioIncidente": "27045741",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-29 10:59:27.250",
+  "IdJudicatura": "06335",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "06335202406072",
+   "IdMovimientoJuicioIncidente": "27045741",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-29 10:59:27.250",
+   "IdJudicatura": "06335",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 6,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "06335202406072",
+   "IdProvidencia": "222523291",
+   "FechaProvidencia": "2024-12-02 09:23:01.923",
+   "HoraProvidencia": "2024-12-02 09:23:01.923",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "06335",
+   "NombreProvidencia": "RAZON",
+   "Login": "andres.lara",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27045741",
+   "Providencia": "<p><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">Presentado el d&iacute;a 2 de diciembre&nbsp; del 2024&nbsp; en 44 fojas de Ley,&nbsp; anexo. Certifico.-</span><br /> &nbsp;</p>  <p>&nbsp;</p>  <p><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">RAZ&Oacute;N: La demanda que antecede consta desde esta fecha en el libro copiador respectivo.</span><br /> &nbsp;</p>  <p>&nbsp;</p>  <p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">CERTIFICO: Se&ntilde;ora Jueza siento por tal. Conforme lo establecido en el Inciso Tercero del Art. 327 del C&oacute;digo Org&aacute;nico de la Funci&oacute;n Judicial, verificada la credencial del Abogado, FRANCISCO DIAZ Y JOSE LUIS DIAZ cuyo original corresponde a la presente copia fotost&aacute;tica de la credencial respectiva al Foro de abogados.</span></p>  <p>&nbsp;</p>  <p style=\"text-align:right\"><br /> <span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">Riobamba, 2 de diciembre del 2024</span></p>",
+   "ProvidenciaTexto": "Presentado el día 2 de diciembre del 2024 en 44 fojas de Ley, anexo. Certifico.-\n\nRAZÓN: La demanda que antecede consta desde esta fecha en el libro copiador respectivo.\n\nCERTIFICO: Señora Jueza siento por tal. Conforme lo establecido en el Inciso Tercero del Art. 327 del Código Orgánico de la Función Judicial, verificada la credencial del Abogado, FRANCISCO DIAZ Y JOSE LUIS DIAZ cuyo original corresponde a la presente copia fotostática de la credencial respectiva al Foro de abogados.\n\nRiobamba, 2 de diciembre del 2024"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "06335202406072",
+   "IdProvidencia": "222737013",
+   "FechaProvidencia": "2024-12-05 15:59:41.323",
+   "HoraProvidencia": "2024-12-05 15:59:41.323",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "06335",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "LUISA.MIRANDAC",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27045741",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:13pt\">VISTOS: Doctora Luisa Miranda Avoco conocimiento de la presente causa, en calidad de Jueza Titular de esta Unidad,&nbsp; mediante acci&oacute;n de personal Nro. 2470-DNTH-2017-JB, de fecha 28 de Abril de 2017.&nbsp;</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">1.- Previo a calificar la demanda, se ordena que en el T&Eacute;RMINO DE CINCO d&iacute;as, bajo prevenciones de archivo, conforme lo dispone el Art. 146 inciso segundo del C&oacute;digo Org&aacute;nico General de Procesos y REFORMA Publicada en el Registro Oficial No. 517 de fecha 26 de junio del 2019, la parte accionante, aclare y complete su demanda, en cuanto a los requisitos del art&iacute;culo 142 numeral 9&nbsp; del C&oacute;digo Org&aacute;nico General de Procesos, ib&iacute;dem esto es:</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">La pretensi&oacute;n clara y precisa que se exige.</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">De manera que se d&eacute; cumpliendo a lo previsto en las normas antes indicadas, bajo prevenciones de ley.</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">2.-T&oacute;mense en cuenta el correo electr&oacute;nico se&ntilde;alado para recibir notificaciones y la autorizaci&oacute;n conferida a su patrocinador.&nbsp;</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">3.-. Actu&eacute; en calidad de Secretario Titular el Abogado Andr&eacute;s Lara Calder&oacute;n.- NOTIF&Iacute;QUESE.</span></p>",
+   "ProvidenciaTexto": "VISTOS: Doctora Luisa Miranda Avoco conocimiento de la presente causa, en calidad de Jueza Titular de esta Unidad, mediante acción de personal Nro. 2470-DNTH-2017-JB, de fecha 28 de Abril de 2017.\n1.- Previo a calificar la demanda, se ordena que en el TÉRMINO DE CINCO días, bajo prevenciones de archivo, conforme lo dispone el Art. 146 inciso segundo del Código Orgánico General de Procesos y REFORMA Publicada en el Registro Oficial No. 517 de fecha 26 de junio del 2019, la parte accionante, aclare y complete su demanda, en cuanto a los requisitos del artículo 142 numeral 9 del Código Orgánico General de Procesos, ibídem esto es:\nLa pretensión clara y precisa que se exige.\nDe manera que se dé cumpliendo a lo previsto en las normas antes indicadas, bajo prevenciones de ley.\n2.-Tómense en cuenta el correo electrónico señalado para recibir notificaciones y la autorización conferida a su patrocinador.\n3.-. Actué en calidad de Secretario Titular el Abogado Andrés Lara Calderón.- NOTIFÍQUESE."
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "06335202406072",
+   "IdProvidencia": "222869419",
+   "FechaProvidencia": "2024-12-10 10:02:15.360",
+   "HoraProvidencia": "2024-12-10 10:02:15.360",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "06335",
+   "NombreProvidencia": "ATENDER PETICION",
+   "Login": "LUISA.MIRANDAC",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-bd40d630-aa43-4228-b46d-c46e0febfe37",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27045741",
+   "Providencia": "<p>VISTOS: S&uacute;mese a los autos el escrito presentado por la parte actora, s&iacute;rvase el se&ntilde;or secretario de la judicatura sentar raz&oacute;n respecto a que la parte demandada no ha sido citada; cumplido vuelvan los autos para resolver.- NOTIFIQUESE.-</p>",
+   "ProvidenciaTexto": "VISTOS: Súmese a los autos el escrito presentado por la parte actora, sírvase el señor secretario de la judicatura sentar razón respecto a que la parte demandada no ha sido citada; cumplido vuelvan los autos para resolver.- NOTIFIQUESE.-"
+  },
+  {
+   "Secuencia": "4",
+   "IdJuicio": "06335202406072",
+   "IdProvidencia": "222872171",
+   "FechaProvidencia": "2024-12-10 10:24:40.613",
+   "HoraProvidencia": "2024-12-10 10:24:40.613",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "06335",
+   "NombreProvidencia": "RAZON",
+   "Login": "andres.lara",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27045741",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:Comfortaa,cursive; font-size:12pt\">RAZ&Oacute;N.- Siento por tal que, revisado el expediente y sistema SATJE consta que no se ha citado a la parte demandada ORNA RODRIGUEZ MIGUEL EDUARDO. Certifico</span></p>  <p><br /> &nbsp;</p>  <p style=\"text-align:right\"><span style=\"background-color:transparent; color:#000000; font-family:Comfortaa,cursive; font-size:12pt\">Riobamba 10 de diciembre del 2024</span></p>",
+   "ProvidenciaTexto": "RAZÓN.- Siento por tal que, revisado el expediente y sistema SATJE consta que no se ha citado a la parte demandada ORNA RODRIGUEZ MIGUEL EDUARDO. Certifico\n\nRiobamba 10 de diciembre del 2024"
+  },
+  {
+   "Secuencia": "5",
+   "IdJuicio": "06335202406072",
+   "IdProvidencia": "222876172",
+   "FechaProvidencia": "2024-12-10 11:45:25.777",
+   "HoraProvidencia": "2024-12-10 11:45:25.777",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "06335",
+   "NombreProvidencia": "ARCHIVO POR RETIRO DE LA DEMANDA",
+   "Login": "LUISA.MIRANDAC",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-54bee78b-72ae-414a-808a-caf2c56c1b8c",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27045741",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:13pt\">VISTOS: Del escrito de retiro de demanda presentado por el se&ntilde;or RODR&Iacute;GUEZ ALCOCER GALO ANIBAL, se establece:&nbsp;</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">1.- El accionante&nbsp; comparece a fojas 48 de los autos de los autos manifiesta: Con fecha 29 de noviembre del 2024, present&eacute; la respectiva demanda en esta causa, sin embargo mi arrendatario abandon&oacute; el departamento dado en arrendamiento, frente a este acontecimiento en m&eacute;rito el Art. 236 del COGEP, retiro mi demanda, s&iacute;rvase disponer el desglose de toda la documentaci&oacute;n entregada sin necesidad de dejar copias.&nbsp;</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">2.- De la raz&oacute;n sentada por el se&ntilde;or secretario de esta unidad, en la que se verifica: &ldquo; RAZ&Oacute;N: Siento como tal, que revisado el expediente y el sistem SATJE, consta que no se ha citado a la parte demandada ORNA RODRIGUEZ MIGUEL EDUARDO. Certifico Riobamba 10 de diciembre del&nbsp; 2024&rdquo;.&nbsp; Al tenor de lo dispuesto en el art&iacute;culo 236 del C&oacute;digo Org&aacute;nico General de Procesos (COGEP), se acepta la petici&oacute;n planteada y con el retiro de la demanda las cosas vuelven al estado en que ten&iacute;an antes de haberse propuesto la misma, disponiendo el archivo del proceso y la devoluci&oacute;n de la documentaci&oacute;n al accionante sin necesidad de dejar copias.-&nbsp; NOTIF&Iacute;QUESE Y C&Uacute;MPLASE..-</span></p>",
+   "ProvidenciaTexto": "VISTOS: Del escrito de retiro de demanda presentado por el señor RODRÍGUEZ ALCOCER GALO ANIBAL, se establece:\n1.- El accionante comparece a fojas 48 de los autos de los autos manifiesta: Con fecha 29 de noviembre del 2024, presenté la respectiva demanda en esta causa, sin embargo mi arrendatario abandonó el departamento dado en arrendamiento, frente a este acontecimiento en mérito el Art. 236 del COGEP, retiro mi demanda, sírvase disponer el desglose de toda la documentación entregada sin necesidad de dejar copias.\n2.- De la razón sentada por el señor secretario de esta unidad, en la que se verifica: “ RAZÓN: Siento como tal, que revisado el expediente y el sistem SATJE, consta que no se ha citado a la parte demandada ORNA RODRIGUEZ MIGUEL EDUARDO. Certifico Riobamba 10 de diciembre del 2024”. Al tenor de lo dispuesto en el artículo 236 del Código Orgánico General de Procesos (COGEP), se acepta la petición planteada y con el retiro de la demanda las cosas vuelven al estado en que tenían antes de haberse propuesto la misma, disponiendo el archivo del proceso y la devolución de la documentación al accionante sin necesidad de dejar copias.- NOTIFÍQUESE Y CÚMPLASE..-"
+  },
+  {
+   "Secuencia": "6",
+   "IdJuicio": "06335202406072",
+   "IdProvidencia": "224767081",
+   "FechaProvidencia": "2025-01-31 13:48:59.813",
+   "HoraProvidencia": "2025-01-31 13:48:59.813",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "06335",
+   "NombreProvidencia": "DESGLOSE DE DOCUMENTOS",
+   "Login": "andres.lara",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-98137c79-15fe-439d-9025-e32f425854c2",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27045741",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:13pt\">En esta fecha se procede a dar cumplimiento a lo ordenado en auto de archivo, esto es la entrega de los documentos originales de fs. 1 a 41 al Abogado de la parte actora FRANCISCO JAVIER DIAZ VALLEJO quien para constancia firma conjuntamente con el se&ntilde;or Secretario que certifica.&nbsp;</span></p>  <p><br /> &nbsp;</p>  <p style=\"text-align:right\"><span style=\"font-size:13pt\">Riobamba 31 de enero del 2025</span></p>  <p>&nbsp;</p>  <p><span style=\"font-size:13pt\">&nbsp;</span></p>  <p><br /> <br /> &nbsp;</p>  <p><span style=\"font-size:13pt\">FRANCISCO JAVIER DIAZ VALLEJO&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; AB. ANDRES LARA C</span></p>  <p><span style=\"font-size:13pt\">C.C. 0603165853<span style=\"font-size:13pt\"> </span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; EL SECRETARIO&nbsp;</span></p>",
+   "ProvidenciaTexto": "En esta fecha se procede a dar cumplimiento a lo ordenado en auto de archivo, esto es la entrega de los documentos originales de fs. 1 a 41 al Abogado de la parte actora FRANCISCO JAVIER DIAZ VALLEJO quien para constancia firma conjuntamente con el señor Secretario que certifica.\n\nRiobamba 31 de enero del 2025\n\nFRANCISCO JAVIER DIAZ VALLEJO AB. ANDRES LARA C\nC.C. 0603165853 EL SECRETARIO"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

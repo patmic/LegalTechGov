@@ -1,0 +1,100 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "09332202419183",
+ "cabecera": {
+  "Juicio": "09332202419183",
+  "IdMovimientoJuicioIncidente": "27046258",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-29 11:36:10.877",
+  "IdJudicatura": "09332",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "09332202419183",
+   "IdMovimientoJuicioIncidente": "27046258",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-29 11:36:10.877",
+   "IdJudicatura": "09332",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 3,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "09332202419183",
+   "IdProvidencia": "222680300",
+   "FechaProvidencia": "2024-12-04 16:03:15.813",
+   "HoraProvidencia": "2024-12-04 16:03:15.813",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "RAZON",
+   "Login": "MARIO.VILLACIS",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27046258",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">RAZ&Oacute;N: Siento como tal y para los fines de ley, que pongo en la presente fecha&nbsp; la causa No. 09332-2024-19183 en&nbsp; conocimiento de la Dra. Generys Burgos Triana, Jueza de la Unidad Judicial de lo Civil de Guayaquil dispuesto mediante acci&oacute;n de personal No. 3799-DP09-2021-AA,&nbsp; para que se sirva disponer lo que en derecho corresponda. Lo certifico.- Guayaquil 04 de Diciembre del 2024.- Ab. Mario Jefferson Villac&iacute;s L&oacute;pez&nbsp; Secretario de la Unidad Judicial Civil de Guayaquil.-</span></span></p>  <p>&nbsp;</p>",
+   "ProvidenciaTexto": "RAZÓN: Siento como tal y para los fines de ley, que pongo en la presente fecha la causa No. 09332-2024-19183 en conocimiento de la Dra. Generys Burgos Triana, Jueza de la Unidad Judicial de lo Civil de Guayaquil dispuesto mediante acción de personal No. 3799-DP09-2021-AA, para que se sirva disponer lo que en derecho corresponda. Lo certifico.- Guayaquil 04 de Diciembre del 2024.- Ab. Mario Jefferson Villacís López Secretario de la Unidad Judicial Civil de Guayaquil.-"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "09332202419183",
+   "IdProvidencia": "222781983",
+   "FechaProvidencia": "2024-12-06 16:46:53.313",
+   "HoraProvidencia": "2024-12-06 16:46:53.313",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "09332",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "GENERYS.BURGOS",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27046258",
+   "Providencia": "<p style=\"margin-left:0cm; margin-right:0cm; text-align:justify\">Abg. Mg. Generys Burgos Triana, en mi calidad de Jueza de la Unidad Judicial Civil con sede en el cant&oacute;n Guayaquil, en m&eacute;rito de la Acci&oacute;n de Personal No. 1077-DNP de fecha 11 de abril de 2012, expedida por el Consejo de la Judicatura, con traslado administrativo # <u>03799-DP09-2021-AA</u>, en uso de las facultades que me confiere el Art.9 del COGEP en concordancia con los arts. 171, 239 y 240 del&nbsp; C&oacute;digo&nbsp;Org&aacute;nico de&nbsp; la Funci&oacute;n&nbsp; Judicial, y puesto a mi despacho el d&iacute;a de hoy,&nbsp; avoco conocimiento de la presente causa. Revisada &eacute;sta, se observa que &eacute;sta no cumple los requisitos se&ntilde;alados en el art&iacute;culo 142 numerales 2, 5, 6, 9, 10 y 11 del C&oacute;digo Org&aacute;nico General de Procesos (COGEP) en concordancia con lo dispuesto en el art. 56 del mismo cuerpo de ley. Por lo expuesto, previo a admitir la demanda a tr&aacute;mite, de acuerdo a lo establecido en el art&iacute;culo 146 del COGEP, inciso segundo, se dispone que dentro del t&eacute;rmino de cinco d&iacute;as, el accionante la complete y aclare, espec&iacute;ficamente en los siguientes requisitos: A) establezca las generales de ley de los accionados B) La narraci&oacute;n de los hechos detallados y pormenorizados que sirven de fundamento a las pretensiones, debidamente clasificados y numerados; C) Determine los fundamentos de derecho que justifican el ejercicio de la acci&oacute;n, expuestos con claridad y precisi&oacute;n los mismos; D) Aclare su pretensi&oacute;n; E) Aclare la cuant&iacute;a de la presente acci&oacute;n; F) Aclare la especificaci&oacute;n del procedimiento en que debe sustanciarse la causa.-Cumplido el t&eacute;rmino legal antes establecido, el actuario del despacho vuelva los Autos para proveer lo que fuera pertinente en derecho.-T&oacute;mese en cuenta la casilla judicial y correo electr&oacute;nico se&ntilde;alado para sus notificaciones.-Intervenga el Abg. Mario Villacis, en calidad de secretario titular &nbsp;de este despacho judicial.-<strong>NOTIF&Iacute;QUESE Y C&Uacute;MPLASE</strong>.</p>",
+   "ProvidenciaTexto": "Abg. Mg. Generys Burgos Triana, en mi calidad de Jueza de la Unidad Judicial Civil con sede en el cantón Guayaquil, en mérito de la Acción de Personal No. 1077-DNP de fecha 11 de abril de 2012, expedida por el Consejo de la Judicatura, con traslado administrativo # 03799-DP09-2021-AA, en uso de las facultades que me confiere el Art.9 del COGEP en concordancia con los arts. 171, 239 y 240 del Código Orgánico de la Función Judicial, y puesto a mi despacho el día de hoy, avoco conocimiento de la presente causa. Revisada ésta, se observa que ésta no cumple los requisitos señalados en el artículo 142 numerales 2, 5, 6, 9, 10 y 11 del Código Orgánico General de Procesos (COGEP) en concordancia con lo dispuesto en el art. 56 del mismo cuerpo de ley. Por lo expuesto, previo a admitir la demanda a trámite, de acuerdo a lo establecido en el artículo 146 del COGEP, inciso segundo, se dispone que dentro del término de cinco días, el accionante la complete y aclare, específicamente en los siguientes requisitos: A) establezca las generales de ley de los accionados B) La narración de los hechos detallados y pormenorizados que sirven de fundamento a las pretensiones, debidamente clasificados y numerados; C) Determine los fundamentos de derecho que justifican el ejercicio de la acción, expuestos con claridad y precisión los mismos; D) Aclare su pretensión; E) Aclare la cuantía de la presente acción; F) Aclare la especificación del procedimiento en que debe sustanciarse la causa.-Cumplido el término legal antes establecido, el actuario del despacho vuelva los Autos para proveer lo que fuera pertinente en derecho.-Tómese en cuenta la casilla judicial y correo electrónico señalado para sus notificaciones.-Intervenga el Abg. Mario Villacis, en calidad de secretario titular de este despacho judicial.-NOTIFÍQUESE Y CÚMPLASE."
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "09332202419183",
+   "IdProvidencia": "GENERYS.BURGOS",
+   "FechaProvidencia": "2024-12-20 13:27:25.387",
+   "HoraProvidencia": "2024-12-20 13:27:25.387",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "TERMINADO",
+   "NombreProvidencia": "INADMISION DE LA DEMANDA ART. 147 # 2",
+   "Login": "<li style=\"text-align: justify;\">La acci&oacute;n de amparo posesorio debe tramitarse bajo el procedimiento sumario, conforme lo estipula el COGEP.</li>",
+   "Estado": "<li style=\"text-align: justify;\">La reparaci&oacute;n de da&ntilde;os y perjuicios debe tramitarse bajo el procedimiento ordinario.</li> </ul>  <p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">Por lo tanto, al ser las pretensiones incompatibles respecto al mismo tr&aacute;mite procesal, estas devienen en improcedentes por incompatibilidad procesal, conforme lo establece el art&iacute;culo 145 del COGEP.</span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">En cuanto a la inadmisi&oacute;n de la demanda, el art&iacute;culo 147 del COGEP, en su inciso 2, establece que: </span></span>&ldquo;La o el juzgador inadmitir&aacute; la demanda cuando: 2. Contenga una indebida acumulaci&oacute;n de pretensiones.&rdquo;</p>  <p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">El legislador ha dispuesto que la estructura de los escritos de demanda y contestaci&oacute;n est&aacute; sujeta a reglas preestablecidas que deben cumplirse para una correcta interposici&oacute;n de las pretensiones, garantizando la recta administraci&oacute;n de justicia. En este sentido, se ha se&ntilde;alado en reiterada jurisprudencia que es obligaci&oacute;n del juez, al calificar la demanda, cerciorarse de que la misma sea clara, completa y re&uacute;na todos los requisitos legales, a fin de evitar que los justiciables pierdan tiempo y la administraci&oacute;n de justicia sea eficiente, en cumplimiento de los principios de econom&iacute;a procesal y celeridad, elementos fundamentales para un debido proceso judicial. Por todo lo expuesto, y conforme a lo dispuesto en el art&iacute;culo 147.2 del COGEP, se INADMITE a tr&aacute;mite la presente acci&oacute;n, orden&aacute;ndose la devoluci&oacute;n de los documentos anexados a la misma y el archivo del expediente.-</span></span>Intervenga la Abg. Mario Villac&iacute;s, en calidad de secretario titular de este despacho judicial.-NOTIF&Iacute;QUESE Y C&Uacute;MPLASE.</p>  <p style=\"text-align:justify\">&nbsp;</p>",
+   "IdGrafoFlujoEstructura": "4375",
+   "IdTipoActividad": "",
+   "IdMovimientoJuicioIncidente": "",
+   "Providencia": "<p style=\"text-align:justify\"><strong>VISTOS:</strong> Abg. Mg. Generys Burgos Triana, en mi calidad de Jueza de la Unidad Judicial Civil con sede en el cant&oacute;n Guayaquil, dispongo que se agreguen al proceso los escritos presentados por la parte accionante, con la finalidad de completar la demanda. En lo principal:&nbsp;</p>  <p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">De la redacci&oacute;n de la demanda y de los escritos presentados, se desprende que el accionante Z</span></span> LEMA SANTILLAN LUIS FABIAN&nbsp; Y&nbsp; SANTELLAN AMAGUA&Ntilde;A MARIA FABIOLA <span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">demandan </span></span>amparo posesorio <span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">en contra de </span></span> CEDE&Ntilde;O CADENA ANGELA GUADALUPE &nbsp;<span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\"> y la reparaci&oacute;n de da&ntilde;os y perjuicios, fundamentando su demanda en los art&iacute;culos 332 del C&oacute;digo Org&aacute;nico General de Procesos (COGEP) para el tr&aacute;mite sumario.</span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">Al respecto, es preciso se&ntilde;alar que, si bien es cierto que, con la finalidad de abreviar los procesos, se pueden proponer acciones con pluralidad de pretensiones, tambi&eacute;n es cierto que, para que prospere una acci&oacute;n con diversas pretensiones, estas deben cumplir con los par&aacute;metros establecidos en el art&iacute;culo 145 del COGEP, que se&ntilde;ala:&nbsp; </span></span>&ldquo;La o el juzgador ser&aacute; competente para conocer de todas. Las pretensiones no ser&aacute;n contrarias ni incompatibles entre s&iacute;. Todas las pretensiones se podr&aacute;n sustanciar por un mismo procedimiento.&rdquo;. <span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">En el caso que nos ocupa, se advierte que las pretensiones de la parte accionante deben ser sustanciadas en procedimientos distintos, ya que:</span></span></p>  <ul>",
+   "ProvidenciaTexto": "VISTOS: Abg. Mg. Generys Burgos Triana, en mi calidad de Jueza de la Unidad Judicial Civil con sede en el cantón Guayaquil, dispongo que se agreguen al proceso los escritos presentados por la parte accionante, con la finalidad de completar la demanda. En lo principal:\nDe la redacción de la demanda y de los escritos presentados, se desprende que el accionante Z LEMA SANTILLAN LUIS FABIAN Y SANTELLAN AMAGUAÑA MARIA FABIOLA demandan amparo posesorio en contra de CEDEÑO CADENA ANGELA GUADALUPE y la reparación de daños y perjuicios, fundamentando su demanda en los artículos 332 del Código Orgánico General de Procesos (COGEP) para el trámite sumario.\nAl respecto, es preciso señalar que, si bien es cierto que, con la finalidad de abreviar los procesos, se pueden proponer acciones con pluralidad de pretensiones, también es cierto que, para que prospere una acción con diversas pretensiones, estas deben cumplir con los parámetros establecidos en el artículo 145 del COGEP, que señala: “La o el juzgador será competente para conocer de todas. Las pretensiones no serán contrarias ni incompatibles entre sí. Todas las pretensiones se podrán sustanciar por un mismo procedimiento.”. En el caso que nos ocupa, se advierte que las pretensiones de la parte accionante deben ser sustanciadas en procedimientos distintos, ya que:"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

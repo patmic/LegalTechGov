@@ -1,0 +1,100 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "07333202403442",
+ "cabecera": {
+  "Juicio": "07333202403442",
+  "IdMovimientoJuicioIncidente": "27037598",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-27 15:52:33.603",
+  "IdJudicatura": "07333",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "07333202403442",
+   "IdMovimientoJuicioIncidente": "27037598",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-27 15:52:33.603",
+   "IdJudicatura": "07333",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 3,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "07333202403442",
+   "IdProvidencia": "223154557",
+   "FechaProvidencia": "2024-12-17 05:52:42.630",
+   "HoraProvidencia": "2024-12-17 05:52:42.630",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "07333",
+   "NombreProvidencia": "RAZON",
+   "Login": "kenly.sanchez",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27037598",
+   "Providencia": "<p style=\"text-align:right\"><strong><span style=\"font-size:13pt\">CAUSA NRO. 07333202403442&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong></p>  <p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">RECIBIDA LA CAUSA Nro. </span><span style=\"font-size:13pt\">07333202403442</span><span style=\"font-size:13pt\"> &nbsp; </span><span style=\"font-size:13pt\">&nbsp;</span><span style=\"font-size:13pt\">&nbsp;</span><span style=\"font-size:13pt\">DE LA UNIDAD DE INGRESO DE CAUSAS DE ESTE DISTRITO, </span><span style=\"font-size:13pt\">A LOS DIECISIETE D&Iacute;AS</span><span style=\"font-size:13pt\"> DEL MES DE DICIEMBRE </span><span style=\"font-size:13pt\">DEL DOS MIL VEINTICUATRO</span><span style=\"font-size:13pt\">, EN LA OFICINA DE SECRETARIA DE ESTA UNIDAD JUDICIAL, PROCESO QUE LO PONGO EN EL DESPACHO DEL SE&Ntilde;OR JUEZ (A) PARA LOS FINES DE LEY.-</span><span style=\"font-size:13pt\"> </span><span style=\"font-size:13pt\">LO CERTIFICO.- &nbsp; Machala, 17 de diciembre de 2024</span></strong></p>",
+   "ProvidenciaTexto": "CAUSA NRO. 07333202403442\nRECIBIDA LA CAUSA Nro. 07333202403442 DE LA UNIDAD DE INGRESO DE CAUSAS DE ESTE DISTRITO, A LOS DIECISIETE DÍAS DEL MES DE DICIEMBRE DEL DOS MIL VEINTICUATRO, EN LA OFICINA DE SECRETARIA DE ESTA UNIDAD JUDICIAL, PROCESO QUE LO PONGO EN EL DESPACHO DEL SEÑOR JUEZ (A) PARA LOS FINES DE LEY.- LO CERTIFICO.- Machala, 17 de diciembre de 2024"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "07333202403442",
+   "IdProvidencia": "223230870",
+   "FechaProvidencia": "2024-12-18 10:34:07.130",
+   "HoraProvidencia": "2024-12-18 10:34:07.130",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "07333",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "FRANCISCO.PAUTE",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27037598",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">VISTOS:</span></strong><span style=\"font-size:13pt\"> Avoco conocimiento de la presente causa en legal y debida forma, en mi calidad de juez titular de la unidad judicial civil con sede en el cant&oacute;n Machala provincia de El Oro, en virtud de aquello, dispongo: Revisada la demanda, se observa que no cumple los requisitos se&ntilde;alado en el art&iacute;culo 142 numeral 9 del C&oacute;digo Org&aacute;nico General de Procesos (COGEP). Por lo expuesto, previo a admitir la demanda a tr&aacute;mite, de acuerdo a lo establecido en el art&iacute;culo 146 del COGEP, inciso segundo, <strong>se dispone que dentro del </strong></span><strong><span style=\"font-size:13pt\">t&eacute;rmino de cinco d&iacute;as</span></strong><span style=\"font-size:13pt\"><strong>, la parte accionante la complete/aclare, espec&iacute;ficamente en cuanto a </strong>l</span><strong>a pretensi&oacute;n clara y precisa que se exige</strong><span style=\"font-size:13pt\">, de manera que se d&eacute; cumpliendo a lo previsto en las normas antes indicadas, bajo prevenciones de ley. Se deja expresa constancia, que por parte de secretar&iacute;a con fecha 17 de diciembre del 2024 se pone a mi despacho la presente causa, conforme se evidencia de la raz&oacute;n actuarial que antecede. </span><strong><span style=\"font-size:13pt\">NOTIF&Iacute;QUESE Y C&Uacute;MPLASE.-</span></strong></p>",
+   "ProvidenciaTexto": "VISTOS: Avoco conocimiento de la presente causa en legal y debida forma, en mi calidad de juez titular de la unidad judicial civil con sede en el cantón Machala provincia de El Oro, en virtud de aquello, dispongo: Revisada la demanda, se observa que no cumple los requisitos señalado en el artículo 142 numeral 9 del Código Orgánico General de Procesos (COGEP). Por lo expuesto, previo a admitir la demanda a trámite, de acuerdo a lo establecido en el artículo 146 del COGEP, inciso segundo, se dispone que dentro del término de cinco días, la parte accionante la complete/aclare, específicamente en cuanto a la pretensión clara y precisa que se exige, de manera que se dé cumpliendo a lo previsto en las normas antes indicadas, bajo prevenciones de ley. Se deja expresa constancia, que por parte de secretaría con fecha 17 de diciembre del 2024 se pone a mi despacho la presente causa, conforme se evidencia de la razón actuarial que antecede. NOTIFÍQUESE Y CÚMPLASE.-"
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "07333202403442",
+   "IdProvidencia": "224305835",
+   "FechaProvidencia": "2025-01-22 09:55:40.003",
+   "HoraProvidencia": "2025-01-22 09:55:40.003",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "07333",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "FRANCISCO.PAUTE",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27037598",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">JUEZ PONENTE:</span></strong><span style=\"font-size:13pt\"> Dr. Francisco Rosendo Paute Quinche, Juez de la Unidad Judicial Civil con sede en el cant&oacute;n Machala El Oro.</span></p>  <p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">IDENTIFICACI&Oacute;N DE LAS PARTES:</span></strong></p>  <p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">PARTE ACTORA: </span></strong><span style=\"font-size:13pt\">Dayana Mishel Sol&oacute;rzano Leones, con c&eacute;dula de ciudadan&iacute;a n&uacute;mero 0706725348.</span></p>  <p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">PARTE DEMANDADA</span></strong><span style=\"font-size:13pt\"><strong>:</strong> Jorge Armando Garc&iacute;a Serrano, con c&eacute;dula de ciudadan&iacute;a N&deg; 0703393587.</span></p>  <p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">ANTECEDENTES</span></strong><span style=\"font-size:13pt\"><strong>:</strong> La se&ntilde;ora Dayana Mishel Sol&oacute;rzano Leones, con c&eacute;dula de ciudadan&iacute;a n&uacute;mero 0706725348, por sus propios derechos comparece ante la Unidad Judicial Civil con sede en el cant&oacute;n Machala, basado en los hechos f&aacute;cticos de su libelo y en la normativa jur&iacute;dica invocada en su libelo, demandando en procedimiento sumario al se&ntilde;or Jorge Armando Garc&iacute;a Serrano, con c&eacute;dula de ciudadan&iacute;a N&deg; 0703393587, con la pretensi&oacute;n jur&iacute;dica de que en sentencia se declare el amparo posesorio a favor de la demandante sobre el bien inmueble detallado en la demanda, porque indica que lo viene manteniendo en posesi&oacute;n pac&iacute;fica, tranquila e ininterrumpida, con &aacute;nimo de se&ntilde;ora y due&ntilde;a desde el 27 de febrero del 2023, hasta la fecha.&nbsp;</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">Con sujeci&oacute;n a lo previsto en el Art. 146 del C&oacute;digo Org&aacute;nico General de Procesos se examina la demanda y se advierte que la misma no cumple con los requisitos que exige la ley de la materia, en este caso los requisitos de admisibilidad del Art. 142 numeral 9 del COGEP, motivo por el cual mediante auto de sustanciaci&oacute;n anterior se dispuso, que previo a admitir la demanda a tr&aacute;mite, de acuerdo a lo establecido en el art&iacute;culo 146 del COGEP, inciso segundo, la parte actora complete/aclare la demanda en el t&eacute;rmino de cinco d&iacute;as, espec&iacute;ficamente en cuanto a la pretensi&oacute;n clara y precisa que se exige, de manera que se d&eacute; cumpliendo a lo previsto en las normas antes indicadas, bajo prevenciones de ley; sin embargo la parte demandante no lo cumple en el t&eacute;rmino concedido. Siendo as&iacute; las cosas como quedan explicadas, se evidencia que la demanda formulada por la demandante no cumple con todos y cada uno de los requisitos generales de admisibilidad, ubic&aacute;ndose en tal sentido el presente caso en la situaci&oacute;n jur&iacute;dica del Art. 146 inciso 2do del COGEP, lo cual conlleva a disponer el archivo de la demanda por falta de requisitos de admisibilidad que exige nuestro ordenamiento jur&iacute;dico.&nbsp;</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">Es importante dejar sentado, que el suscrito juez con sustento constitucional y legal lo que pretende es poner en vigencia la seguridad jur&iacute;dica que consagra nuestra Carta Magna, tendiente a propender y asegurar un correcto y debido proceso en pro de la tutela judicial efectiva, expedita e imparcial a la que tenemos todas las personas sujetas de derechos. Sobre el tema de seguridad jur&iacute;dica, la Corte Constitucional se pronuncia sobre lo siguiente: Sentencia No. 0016-13-SEP-CC del 16 de mayo de 2013: </span><span style=\"font-size:13pt\">&ldquo;El art&iacute;culo 82 de la Constituci&oacute;n de la Rep&uacute;blica del Ecuador determina el derecho a la seguridad jur&iacute;dica el mismo que tiene relaci&oacute;n con el cumplimiento de los mandatos constitucionales, estableci&eacute;ndose mediante aquel postulado una verdadera supremac&iacute;a material del contenido de la Carta Fundamental del Estado ecuatoriano. Para tener certeza respecto a una aplicaci&oacute;n normativa, acorde a la Constituci&oacute;n, se prev&eacute; que las normas que formen parte del ordenamiento jur&iacute;dico se encuentren determinadas previamente; adem&aacute;s deben ser claras y p&uacute;blicas; solo de esta manera se logra conformar una certeza de que la normativa existente en la legislaci&oacute;n ser&aacute; aplicada cumpliendo ciertos lineamientos que generan la confianza acerca del respeto de los derechos consagrados en el texto constitucional</span><span style=\"font-size:13pt\"><span style=\"font-size:13pt\">&rdquo;</span></span><span style=\"font-size:13pt\"><span style=\"font-size:13pt\">. S</span></span><span style=\"font-size:13pt\">entencia No. 227-12-EP, caso No. 1212-11-EP: </span><span style=\"font-size:13pt\">&ldquo;Dado que la seguridad jur&iacute;dica implica la preexistencia de cualquier norma, constituye en s&iacute; misma la reivindicaci&oacute;n de las normas y los mecanismos judiciales establecidos como formas de garant&iacute;a de la tutela judicial efectiva de los derechos, tanto si nacen de una norma contenida en la Carta Suprema, como en la legislaci&oacute;n secundaria&rdquo;</span><span style=\"font-size:13pt\">; con lo cual se evidencia que al suscrito juez le corresponde aplicar la normativa jur&iacute;dica vigente, en este caso, lo que legisla el Art. 146 del COGEP, por ser una disposici&oacute;n jur&iacute;dica previa, clara, p&uacute;blica y aplicable por autoridad jurisdiccional competente.</span></p>  <p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">Por lo expuesto,</span><span style=\"font-size:13pt\"> y con base legal del Art.&nbsp; 146 del C&oacute;digo Org&aacute;nico General de Procesos&nbsp; y Art. 82 de la Carta Magna, que trata sobre la seguridad jur&iacute;dica, </span><span style=\"font-size:13pt\">el suscrito Juez ordena el archivo de la demanda</span></strong><span style=\"font-size:13pt\"><strong>,</strong> disponiendo la devoluci&oacute;n de la documentaci&oacute;n aparejada a la misma sin necesidad de dejar constancia en autos, </span><span style=\"font-size:13pt\">quedando la parte demandante en plena libertad de ejercer su derecho de acci&oacute;n que le garantiza la Constituci&oacute;n vigente, siempre y cuando al formular su demanda cumpla con todos y cada uno de los requisitos de admisibilidad que prev&eacute; la ley de la materia</span><span style=\"font-size:13pt\">. </span><strong><span style=\"font-size:13pt\">NOTIF&Iacute;QUESE Y C&Uacute;MPLASE.</span> </strong></p>",
+   "ProvidenciaTexto": "JUEZ PONENTE: Dr. Francisco Rosendo Paute Quinche, Juez de la Unidad Judicial Civil con sede en el cantón Machala El Oro.\nIDENTIFICACIÓN DE LAS PARTES:\nPARTE ACTORA: Dayana Mishel Solórzano Leones, con cédula de ciudadanía número 0706725348.\nPARTE DEMANDADA: Jorge Armando García Serrano, con cédula de ciudadanía N° 0703393587.\nANTECEDENTES: La señora Dayana Mishel Solórzano Leones, con cédula de ciudadanía número 0706725348, por sus propios derechos comparece ante la Unidad Judicial Civil con sede en el cantón Machala, basado en los hechos fácticos de su libelo y en la normativa jurídica invocada en su libelo, demandando en procedimiento sumario al señor Jorge Armando García Serrano, con cédula de ciudadanía N° 0703393587, con la pretensión jurídica de que en sentencia se declare el amparo posesorio a favor de la demandante sobre el bien inmueble detallado en la demanda, porque indica que lo viene manteniendo en posesión pacífica, tranquila e ininterrumpida, con ánimo de señora y dueña desde el 27 de febrero del 2023, hasta la fecha.\nCon sujeción a lo previsto en el Art. 146 del Código Orgánico General de Procesos se examina la demanda y se advierte que la misma no cumple con los requisitos que exige la ley de la materia, en este caso los requisitos de admisibilidad del Art. 142 numeral 9 del COGEP, motivo por el cual mediante auto de sustanciación anterior se dispuso, que previo a admitir la demanda a trámite, de acuerdo a lo establecido en el artículo 146 del COGEP, inciso segundo, la parte actora complete/aclare la demanda en el término de cinco días, específicamente en cuanto a la pretensión clara y precisa que se exige, de manera que se dé cumpliendo a lo previsto en las normas antes indicadas, bajo prevenciones de ley; sin embargo la parte demandante no lo cumple en el término concedido. Siendo así las cosas como quedan explicadas, se evidencia que la demanda formulada por la demandante no cumple con todos y cada uno de los requisitos generales de admisibilidad, ubicándose en tal sentido el presente caso en la situación jurídica del Art. 146 inciso 2do del COGEP, lo cual conlleva a disponer el archivo de la demanda por falta de requisitos de admisibilidad que exige nuestro ordenamiento jurídico.\nEs importante dejar sentado, que el suscrito juez con sustento constitucional y legal lo que pretende es poner en vigencia la seguridad jurídica que consagra nuestra Carta Magna, tendiente a propender y asegurar un correcto y debido proceso en pro de la tutela judicial efectiva, expedita e imparcial a la que tenemos todas las personas sujetas de derechos. Sobre el tema de seguridad jurídica, la Corte Constitucional se pronuncia sobre lo siguiente: Sentencia No. 0016-13-SEP-CC del 16 de mayo de 2013: “El artículo 82 de la Constitución de la República del Ecuador determina el derecho a la seguridad jurídica el mismo que tiene relación con el cumplimiento de los mandatos constitucionales, estableciéndose mediante aquel postulado una verdadera supremacía material del contenido de la Carta Fundamental del Estado ecuatoriano. Para tener certeza respecto a una aplicación normativa, acorde a la Constitución, se prevé que las normas que formen parte del ordenamiento jurídico se encuentren determinadas previamente; además deben ser claras y públicas; solo de esta manera se logra conformar una certeza de que la normativa existente en la legislación será aplicada cumpliendo ciertos lineamientos que generan la confianza acerca del respeto de los derechos consagrados en el texto constitucional”. Sentencia No. 227-12-EP, caso No. 1212-11-EP: “Dado que la seguridad jurídica implica la preexistencia de cualquier norma, constituye en sí misma la reivindicación de las normas y los mecanismos judiciales establecidos como formas de garantía de la tutela judicial efectiva de los derechos, tanto si nacen de una norma contenida en la Carta Suprema, como en la legislación secundaria”; con lo cual se evidencia que al suscrito juez le corresponde aplicar la normativa jurídica vigente, en este caso, lo que legisla el Art. 146 del COGEP, por ser una disposición jurídica previa, clara, pública y aplicable por autoridad jurisdiccional competente.\nPor lo expuesto, y con base legal del Art. 146 del Código Orgánico General de Procesos y Art. 82 de la Carta Magna, que trata sobre la seguridad jurídica, el suscrito Juez ordena el archivo de la demanda, disponiendo la devolución de la documentación aparejada a la misma sin necesidad de dejar constancia en autos, quedando la parte demandante en plena libertad de ejercer su derecho de acción que le garantiza la Constitución vigente, siempre y cuando al formular su demanda cumpla con todos y cada uno de los requisitos de admisibilidad que prevé la ley de la materia. NOTIFÍQUESE Y CÚMPLASE."
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}

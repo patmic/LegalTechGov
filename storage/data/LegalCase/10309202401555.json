@@ -1,0 +1,151 @@
+{
+ "@context": "https://maltg.arch/onto#",
+ "@type": "CausaJudicial",
+ "fuente": "Juicios.xlsx",
+ "juicio": "10309202401555",
+ "cabecera": {
+  "Juicio": "10309202401555",
+  "IdMovimientoJuicioIncidente": "27047706",
+  "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+  "Tipo Accion": "SUMARIO",
+  "FechaIngreso": "2024-11-29 14:48:01.920",
+  "IdJudicatura": "10309",
+  "IdFlujo": "141",
+  "IdProcedimiento": "16",
+  "Estado": "A"
+ },
+ "instancias": [
+  {
+   "Juicio": "10309202401555",
+   "IdMovimientoJuicioIncidente": "27047706",
+   "Tipo Sorteo": "SORTEO_PRIMERA_VEZ",
+   "Tipo Accion": "SUMARIO",
+   "FechaIngreso": "2024-11-29 14:48:01.920",
+   "IdJudicatura": "10309",
+   "IdFlujo": "141",
+   "IdProcedimiento": "16",
+   "Estado": "A"
+  }
+ ],
+ "totalActividades": 6,
+ "actividades": [
+  {
+   "Secuencia": "1",
+   "IdJuicio": "10309202401555",
+   "IdProvidencia": "222584337",
+   "FechaProvidencia": "2024-12-03 09:55:32.527",
+   "HoraProvidencia": "2024-12-03 09:55:32.527",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "10309",
+   "NombreProvidencia": "RAZON",
+   "Login": "maria.moran",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27047706",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">RAZ&Oacute;N: Siento por diligencia que el d&iacute;a de hoy, he recibido el presente proceso y los documentos habilitantes que se especifican en la fe de presente, constantes en el sistema STAJE de la presente causa, la misma que se pone a despacho de la Autoridad Judicial.- CERTIFICO.-</span></strong></p>",
+   "ProvidenciaTexto": "RAZÓN: Siento por diligencia que el día de hoy, he recibido el presente proceso y los documentos habilitantes que se especifican en la fe de presente, constantes en el sistema STAJE de la presente causa, la misma que se pone a despacho de la Autoridad Judicial.- CERTIFICO.-"
+  },
+  {
+   "Secuencia": "2",
+   "IdJuicio": "10309202401555",
+   "IdProvidencia": "223692109",
+   "FechaProvidencia": "2025-01-09 12:03:30.957",
+   "HoraProvidencia": "2025-01-09 12:03:30.957",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "10309",
+   "NombreProvidencia": "COMPLETAR Y/O ACLARAR LA SOLICITUD Y/O DEMANDA",
+   "Login": "jamil.salcedo",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-aed9ad10-370b-401e-b2ef-386cdf5c2a0d",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27047706",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">VISTOS:</span></strong><span style=\"font-size:16px\"><span style=\"background-color:transparent; color:#000000; font-family:&quot;Times New Roman&quot;,serif\"> </span>Avoco conocimiento de la presente causa en mi calidad de Juez encargado del despacho de la Dra. Zoila Martinez en la Unidad Judicial Multicompetente de Imbabura con asiento en el Cant&oacute;n Antonio Ante, de conformidad a la acci&oacute;n de personal No. 3035-DP10-2024-PD, de fecha 30 de diciembre del 2024, el Art. 178 de la Constituci&oacute;n de la Rep&uacute;blica del Ecuador, Art. 213, 244 y 245 del C&oacute;digo Org&aacute;nico de la Funci&oacute;n Judicial. En lo principal asumo la competencia sobre la demanda de COBRO DE CHEQUE, en contra de VEGA BOLA&Ntilde;OS NELLY GUADALUPE, para lo cual es necesario realizar las siguientes consideraciones:&nbsp;</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"background-color:transparent; color:#000000; font-family:&quot;Times New Roman&quot;,serif\">PRIMERO: Revisada la demanda y a efectos de direccionar de forma adecuada la presente causa, al ser el Juez el contralor de los actos de proposici&oacute;n, precautelando el Principio del Acceso a la Justicia Efectiva, previo admitir la demanda a tr&aacute;mite, de acuerdo a lo establecido en el art&iacute;culo 146 del C&oacute;digo Org&aacute;nico General de Procesos, inciso segundo, se dispone que dentro del t&eacute;rmino de cinco d&iacute;as, la parte actora complete y/o aclare como a continuaci&oacute;n se detalla.&nbsp;</span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"background-color:transparent; color:#000000; font-family:&quot;Times New Roman&quot;,serif\">SEGUNDO: En lo principal, en relaci&oacute;n a lo que dispone el Art. 142 del COGEP. Numeral 4.&nbsp; Justifique la legitimaci&oacute;n pasiva conforme a los fundamentos f&aacute;cticos, contra quien va dirigida la misma, debiendo para el efecto considerar que se hace referencia a una persona juridica.</span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"background-color:transparent; color:#000000; font-family:&quot;Times New Roman&quot;,serif\">TERCERO: En consecuencia de lo antes expuesto, bajo prevenciones legales de disponer el ARCHIVO de la causa en caso de incumplimiento, y la devoluci&oacute;n de los documentos adjuntos a la presente, acorde con lo que dispone el Art. 146.2 ib&iacute;dem.</span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:16px\"><span style=\"background-color:transparent; color:#000000; font-family:&quot;Times New Roman&quot;,serif\">CUARTO.- T&eacute;ngase en cuenta la designaci&oacute;n de su Abogado Patrocinador, la facultad a &eacute;l concedida y el se&ntilde;alamiento de casillero judicial para sus futuras notificaciones. Actu&eacute; en esta causa la Abg. Maria Fernanda Moran Teran en calidad de Secretaria Titular de esta Judicatura.-</span></span><strong><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\"> NOTIF&Iacute;QUESE</span></strong></p>",
+   "ProvidenciaTexto": "VISTOS: Avoco conocimiento de la presente causa en mi calidad de Juez encargado del despacho de la Dra. Zoila Martinez en la Unidad Judicial Multicompetente de Imbabura con asiento en el Cantón Antonio Ante, de conformidad a la acción de personal No. 3035-DP10-2024-PD, de fecha 30 de diciembre del 2024, el Art. 178 de la Constitución de la República del Ecuador, Art. 213, 244 y 245 del Código Orgánico de la Función Judicial. En lo principal asumo la competencia sobre la demanda de COBRO DE CHEQUE, en contra de VEGA BOLAÑOS NELLY GUADALUPE, para lo cual es necesario realizar las siguientes consideraciones:\nPRIMERO: Revisada la demanda y a efectos de direccionar de forma adecuada la presente causa, al ser el Juez el contralor de los actos de proposición, precautelando el Principio del Acceso a la Justicia Efectiva, previo admitir la demanda a trámite, de acuerdo a lo establecido en el artículo 146 del Código Orgánico General de Procesos, inciso segundo, se dispone que dentro del término de cinco días, la parte actora complete y/o aclare como a continuación se detalla.\nSEGUNDO: En lo principal, en relación a lo que dispone el Art. 142 del COGEP. Numeral 4. Justifique la legitimación pasiva conforme a los fundamentos fácticos, contra quien va dirigida la misma, debiendo para el efecto considerar que se hace referencia a una persona juridica.\nTERCERO: En consecuencia de lo antes expuesto, bajo prevenciones legales de disponer el ARCHIVO de la causa en caso de incumplimiento, y la devolución de los documentos adjuntos a la presente, acorde con lo que dispone el Art. 146.2 ibídem.\nCUARTO.- Téngase en cuenta la designación de su Abogado Patrocinador, la facultad a él concedida y el señalamiento de casillero judicial para sus futuras notificaciones. Actué en esta causa la Abg. Maria Fernanda Moran Teran en calidad de Secretaria Titular de esta Judicatura.- NOTIFÍQUESE"
+  },
+  {
+   "Secuencia": "3",
+   "IdJuicio": "10309202401555",
+   "IdProvidencia": "224618729",
+   "FechaProvidencia": "2025-01-29 14:41:51.023",
+   "HoraProvidencia": "2025-01-29 14:41:51.023",
+   "TipoProvidencia": "AUTO INTERLOCUTORIO",
+   "IdJudicatura": "10309",
+   "NombreProvidencia": "ARCHIVO POR NO COMPLETAR DEMANDA",
+   "Login": "jamil.salcedo",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-633efaf8-e1f7-4335-bf3e-d8671051d942",
+   "IdTipoActividad": "12",
+   "IdMovimientoJuicioIncidente": "27047706",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">VISTOS.- </span><span style=\"font-size:13pt\">Dra. Zoila Martinez Ceron, en mi calidad de Jueza Titular de la Unidad Judicial Multicompetente del cant&oacute;n Antonio Ante, provincia de Imbabura: Avoco conocimiento y asumo la competencia de la presente causa e</span><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">n la demanda&nbsp; Nro. 10309-2024-01555.- Mediante Auto de sustanciaci&oacute;n de fecha jueves 9 de enero del 2025, a las 12h03 el suscrito juez, dispuso que el accionante complete su demanda, dentro del t&eacute;rmino de cinco d&iacute;as, toda vez que se verific&oacute; que la demanda no cumple con los requisitos establecido en el Art. 142 numerales 2, 4 y 5 del C&oacute;digo Org&aacute;nico General de Procesos, siendo que el actor no ha dado cumplimiento con lo ordenado en auto que antecede, es decir &ldquo; </span><em>SEGUNDO: En lo principal, en relaci&oacute;n a lo que dispone el Art. 142 del COGEP. Numeral 4. Justifique la legitimaci&oacute;n pasiva conforme a los fundamentos f&aacute;cticos, contra quien va dirigida la misma, debiendo para el efecto considerar que se hace referencia a una persona jur&iacute;dica.</em><span style=\"background-color:transparent; color:#000000; font-family:'Times New Roman',serif; font-size:12pt\">&rdquo; La Constituci&oacute;n de la Rep&uacute;blica del Ecuador en el Literal l) del Art. 76, indica que todas las resoluciones de los poderes p&uacute;blico deber&aacute;n ser motivadas. El Art. 169 manifiesta que el sistema procesal es un medio para la realizaci&oacute;n de la justicia. Las normas procesales consagran los Principios de simplificaci&oacute;n, uniformidad, eficacia, inmediaci&oacute;n, celeridad y econom&iacute;a procesal, har&aacute;n efectivas las garant&iacute;as del debido proceso, norma que guarda relaci&oacute;n con lo establecido en el numeral 4 del Art. 130 del C&oacute;digo Org&aacute;nico de la Funci&oacute;n Judicial, por lo que al no haber completado o aclarado la demanda conforme lo dispuesto en el auto antes referido, de conformidad a lo que establece el Art. 146 inc. 2 y en los art&iacute;culos antes mencionados, se ordena el archivo de la demanda y devoluci&oacute;n de los documentos adjuntados.- Act&uacute;e el Ab. Maria Fernanda Moran, secretaria del despacho.- H&Aacute;GASE SABER Y C&Uacute;MPLASE y NOT</span><span style=\"font-size:13pt\">IF&Iacute;QUESE</span></p>",
+   "ProvidenciaTexto": "VISTOS.- Dra. Zoila Martinez Ceron, en mi calidad de Jueza Titular de la Unidad Judicial Multicompetente del cantón Antonio Ante, provincia de Imbabura: Avoco conocimiento y asumo la competencia de la presente causa en la demanda Nro. 10309-2024-01555.- Mediante Auto de sustanciación de fecha jueves 9 de enero del 2025, a las 12h03 el suscrito juez, dispuso que el accionante complete su demanda, dentro del término de cinco días, toda vez que se verificó que la demanda no cumple con los requisitos establecido en el Art. 142 numerales 2, 4 y 5 del Código Orgánico General de Procesos, siendo que el actor no ha dado cumplimiento con lo ordenado en auto que antecede, es decir “ SEGUNDO: En lo principal, en relación a lo que dispone el Art. 142 del COGEP. Numeral 4. Justifique la legitimación pasiva conforme a los fundamentos fácticos, contra quien va dirigida la misma, debiendo para el efecto considerar que se hace referencia a una persona jurídica.” La Constitución de la República del Ecuador en el Literal l) del Art. 76, indica que todas las resoluciones de los poderes público deberán ser motivadas. El Art. 169 manifiesta que el sistema procesal es un medio para la realización de la justicia. Las normas procesales consagran los Principios de simplificación, uniformidad, eficacia, inmediación, celeridad y economía procesal, harán efectivas las garantías del debido proceso, norma que guarda relación con lo establecido en el numeral 4 del Art. 130 del Código Orgánico de la Función Judicial, por lo que al no haber completado o aclarado la demanda conforme lo dispuesto en el auto antes referido, de conformidad a lo que establece el Art. 146 inc. 2 y en los artículos antes mencionados, se ordena el archivo de la demanda y devolución de los documentos adjuntados.- Actúe el Ab. Maria Fernanda Moran, secretaria del despacho.- HÁGASE SABER Y CÚMPLASE y NOTIFÍQUESE"
+  },
+  {
+   "Secuencia": "4",
+   "IdJuicio": "10309202401555",
+   "IdProvidencia": "229799452",
+   "FechaProvidencia": "2025-06-03 08:44:17.243",
+   "HoraProvidencia": "2025-06-03 08:44:17.243",
+   "TipoProvidencia": "AUTO DE SUSTANCIACION",
+   "IdJudicatura": "10309",
+   "NombreProvidencia": "ATENDER PETICION",
+   "Login": "JAIME.SIZA",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-bd40d630-aa43-4228-b46d-c46e0febfe37",
+   "IdTipoActividad": "11",
+   "IdMovimientoJuicioIncidente": "27047706",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">VISTOS.- </span></strong><span style=\"font-size:13pt\">Incorp&oacute;rese al proceso el escrito presentado por la parte actora; el cual cumple con los procedimientos establecidos en el Art. 14 de la Ley de Comercio Electr&oacute;nico, Firmas Electr&oacute;nicas y Mensaje de Datos; en concordancia con el Art. 147 del C&oacute;digo Org&aacute;nico de la Funci&oacute;n Judicial, por lo que se procede a materializarlo y agregarlo en f&iacute;sico al presente expediente; atento al mismo, se dispone:</span></p>  <p style=\"text-align:justify\"><span style=\"font-size:13pt\">1.- Entr&eacute;guese el desglose de la documentaci&oacute;n acompa&ntilde;ada a la demanda, por intermedio de Secretar&iacute;a de esta Unidad Judicial, de conformidad con lo establecido en el Art. 193 del C&oacute;digo Org&aacute;nico General de Procesos, sin necesidad de dejar constancia en autos; para dicho efecto, t&eacute;ngase en cuenta la autorizaci&oacute;n realizada por la parte actora en favor de los se&ntilde;ores Kevin David Juna Juca con c&eacute;dula de ciudadan&iacute;a No. 1724929318; y, Mathias Esteban S&aacute;nchez Flores c&eacute;dula de ciudadan&iacute;a No. </span><strong><span style=\"font-size:13pt\">1721229274 .- NOTIF&Iacute;QUESE.- </span></strong></p>",
+   "ProvidenciaTexto": "VISTOS.- Incorpórese al proceso el escrito presentado por la parte actora; el cual cumple con los procedimientos establecidos en el Art. 14 de la Ley de Comercio Electrónico, Firmas Electrónicas y Mensaje de Datos; en concordancia con el Art. 147 del Código Orgánico de la Función Judicial, por lo que se procede a materializarlo y agregarlo en físico al presente expediente; atento al mismo, se dispone:\n1.- Entréguese el desglose de la documentación acompañada a la demanda, por intermedio de Secretaría de esta Unidad Judicial, de conformidad con lo establecido en el Art. 193 del Código Orgánico General de Procesos, sin necesidad de dejar constancia en autos; para dicho efecto, téngase en cuenta la autorización realizada por la parte actora en favor de los señores Kevin David Juna Juca con cédula de ciudadanía No. 1724929318; y, Mathias Esteban Sánchez Flores cédula de ciudadanía No. 1721229274 .- NOTIFÍQUESE.-"
+  },
+  {
+   "Secuencia": "5",
+   "IdJuicio": "10309202401555",
+   "IdProvidencia": "239914291",
+   "FechaProvidencia": "2026-01-28 11:23:16.507",
+   "HoraProvidencia": "2026-01-28 11:23:16.507",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "10309",
+   "NombreProvidencia": "RAZON",
+   "Login": "JAIME.SIZA",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27047706",
+   "Providencia": "<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">En la Unidad Judicial Multicompetente del cant&oacute;n Antonio Ante, el d&iacute;a de hoy 28 de enero de 2026, se entrega al se&ntilde;or. Juna Junca Kevin David, con cedula de ciudadan&iacute;a 1724929318, el desglose de los siguientes documentos:</span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">1) C&Eacute;DULAS&nbsp; DE IDENTIDAD EN UNA FOJA (COPIA SIMPLE)<br /> 2) CREDENCIAL EN DOS FOJA&nbsp; (COPIA SIMPLE)<br /> 3) CROQUIS EN UNA FOJA &Uacute;TIL (COPIA SIMPLE)<br /> 4) NOMBRAMIENTO EN DOS FOJAS (COPIAS CERTIFICADAS)<br /> 5) RUC EN DOS FOJAS (COPIAS CERTIFICADAS)<br /> 6) DOCUMENTOS MATERIALIZADOS EN TRES FOJAS (COPIAS CERTIFICADAS/COMPULSA)<br /> 7) CHEQUE 8524; 8523; 8341; 8342; 8380; 8381; 8382; 8383; 8435;8436;8437;8475 EN DOCE FOJAS (COPIA SIMPLE)<br /> 8) CERTIFICADO DE CHEQUES EN UNA FOJA (ORIGINAL)<br /> Total de fojas: 24</span></span></p>  <p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">En total VEINTE Y CUATRO fojas desglosadas, para constancia de lo expuesto firma el acta de entrega con la secretaria que certifica.-</span></span></p>  <p style=\"text-align:justify\">&nbsp;</p>  <p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:Times New Roman,Times,serif\">Recib&iacute; conforme:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Abg. Mar&iacute;a Fernanda Mor&aacute;n<br /> Juna Junca Kevin David&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Secretaria&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br /> C:C. 1724929318</span></span></p>  <p style=\"text-align:justify\">&nbsp;</p>",
+   "ProvidenciaTexto": "En la Unidad Judicial Multicompetente del cantón Antonio Ante, el día de hoy 28 de enero de 2026, se entrega al señor. Juna Junca Kevin David, con cedula de ciudadanía 1724929318, el desglose de los siguientes documentos:\n1) CÉDULAS DE IDENTIDAD EN UNA FOJA (COPIA SIMPLE)\n2) CREDENCIAL EN DOS FOJA (COPIA SIMPLE)\n3) CROQUIS EN UNA FOJA ÚTIL (COPIA SIMPLE)\n4) NOMBRAMIENTO EN DOS FOJAS (COPIAS CERTIFICADAS)\n5) RUC EN DOS FOJAS (COPIAS CERTIFICADAS)\n6) DOCUMENTOS MATERIALIZADOS EN TRES FOJAS (COPIAS CERTIFICADAS/COMPULSA)\n7) CHEQUE 8524; 8523; 8341; 8342; 8380; 8381; 8382; 8383; 8435;8436;8437;8475 EN DOCE FOJAS (COPIA SIMPLE)\n8) CERTIFICADO DE CHEQUES EN UNA FOJA (ORIGINAL)\nTotal de fojas: 24\nEn total VEINTE Y CUATRO fojas desglosadas, para constancia de lo expuesto firma el acta de entrega con la secretaria que certifica.-\n\nRecibí conforme: Abg. María Fernanda Morán\nJuna Junca Kevin David Secretaria\nC:C. 1724929318"
+  },
+  {
+   "Secuencia": "6",
+   "IdJuicio": "10309202401555",
+   "IdProvidencia": "239947769",
+   "FechaProvidencia": "2026-01-28 16:21:28.053",
+   "HoraProvidencia": "2026-01-28 16:21:28.053",
+   "TipoProvidencia": "RAZON",
+   "IdJudicatura": "10309",
+   "NombreProvidencia": "RAZON",
+   "Login": "maria.moran",
+   "Estado": "TERMINADO",
+   "IdGrafoFlujoEstructura": "141-7770649b-9008-41f7-95ae-19bf8d906e5c",
+   "IdTipoActividad": "6",
+   "IdMovimientoJuicioIncidente": "27047706",
+   "Providencia": "<p style=\"text-align:justify\"><strong><span style=\"font-size:13pt\">RAZ&Oacute;N.- Siento por tal y para los fines legales de conformidad con lo ordenado en el auto que antecede, que en esta fecha&nbsp; entrega de&nbsp; 12 doce&nbsp; cheques, emitidos por el Banco Produbanco, constante en fs. 12 AL 23 del proceso, al se&ntilde;or AB. JUNA JUNCA KEVIN DAVID, sin necesidad de dejar copias en su lugar, quien para constancia firma conjuntamente con la secretaria que certifica.- CERTIFICO.-</span></strong></p>  <p>&nbsp;</p>  <p><strong><span style=\"font-size:13pt\">Nombre:&nbsp;</span></strong></p>  <p><strong><span style=\"font-size:13pt\">Cedula:</span></strong></p>  <p><strong><span style=\"font-size:13pt\">Firma:</span></strong></p>",
+   "ProvidenciaTexto": "RAZÓN.- Siento por tal y para los fines legales de conformidad con lo ordenado en el auto que antecede, que en esta fecha entrega de 12 doce cheques, emitidos por el Banco Produbanco, constante en fs. 12 AL 23 del proceso, al señor AB. JUNA JUNCA KEVIN DAVID, sin necesidad de dejar copias en su lugar, quien para constancia firma conjuntamente con la secretaria que certifica.- CERTIFICO.-\n\nNombre:\nCedula:\nFirma:"
+  }
+ ],
+ "procedencia": {
+  "archivo_origen": "Juicios.xlsx",
+  "sha256_origen": "c7897956fb8767abb020b3b80677fc15288715733d3ba6b2e34921ba88bb1648",
+  "extraido": "2026-11-16",
+  "campos_derivados": {
+   "Tipo Accion": "derivado de IdFlujo=141 (SUMARIO en cogep_kb.json)",
+   "ProvidenciaTexto": "texto plano extraído del HTML de la columna Providencia",
+   "Secuencia": "asignada por orden cronológico de FechaProvidencia"
+  },
+  "campos_no_disponibles": [
+   "Materia",
+   "Delito",
+   "NombreJudicatura",
+   "IDCANTON"
+  ]
+ }
+}
